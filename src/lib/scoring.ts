@@ -8,24 +8,18 @@ import type {
   ScoreBreakdown,
   SiteOrigin,
   StateCard,
-  StateProfile,
 } from "./types";
 import stateNames from "@data/state-names.json";
 import { projectLatLng } from "./geo";
+import { computeEvidence, evidenceLine } from "./metrics";
 
-/** 거점 상태별 가중치를 합산해 가장 많은 주를 100으로 맞춘 점수 */
-function clusterScores(data: CompassData, sitesByState: Record<string, KoreanSite[]>): Record<string, number> {
-  const raw: Record<string, number> = {};
-  for (const s of data.states) {
-    const sites = sitesByState[s.id] ?? [];
-    raw[s.id] = sites.reduce((sum, site) => sum + (data.koreanStatusWeights[site.status] ?? 0), 0);
-  }
-  const max = Math.max(...Object.values(raw), 1);
-  return Object.fromEntries(Object.entries(raw).map(([id, v]) => [id, Math.round((v / max) * 100)]));
-}
+const clusterFrom = (data: CompassData, cid: "korean" | "us") => {
+  const ev = computeEvidence(data);
+  return Object.fromEntries(Object.entries(ev).map(([id, e]) => [id, e[cid].score])) as Record<string, number>;
+};
 
-export const koreanClusterScores = (data: CompassData) => clusterScores(data, data.koreanSites);
-export const usClusterScores = (data: CompassData) => clusterScores(data, data.usSites);
+export const koreanClusterScores = (data: CompassData) => clusterFrom(data, "korean");
+export const usClusterScores = (data: CompassData) => clusterFrom(data, "us");
 
 function describeSites(sites: KoreanSite[], who: string): string {
   if (sites.length === 0) return `조사된 ${who} 기업 거점 없음`;
@@ -43,13 +37,9 @@ export function rankStates(
   industryId: IndustryId,
   selected: CriterionId[],
 ): RankedState[] {
-  const korean = koreanClusterScores(data);
-  const us = usClusterScores(data);
+  const ev = computeEvidence(data);
   const industry = data.industries.find((i) => i.id === industryId);
   const w = data.industryWeight;
-
-  const criterionScore = (s: StateProfile, id: CriterionId) =>
-    id === "korean" ? korean[s.id] : id === "us" ? us[s.id] : s.scores[id];
 
   const rows = data.states.map((state) => {
     const sites = data.koreanSites[state.id] ?? [];
@@ -62,13 +52,14 @@ export function rankStates(
         .map((c) => ({
           id: c.id,
           label: c.label,
-          score: criterionScore(state, c.id),
+          score: ev[state.id][c.id].score,
           basis:
             c.id === "korean"
               ? describeSites(sites, "한국")
               : c.id === "us"
                 ? describeSites(usSites, "미국")
-                : state.basis[c.id],
+                : `${ev[state.id][c.id].value} — ${ev[state.id][c.id].detail}`,
+          hint: evidenceLine(ev[state.id][c.id]),
         })),
     ];
     const critScores = breakdown.slice(1).map((b) => b.score);

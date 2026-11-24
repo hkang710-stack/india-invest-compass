@@ -36,7 +36,7 @@ export default function RecommendationCard({ top }: { top: RankedState }) {
 
       <div className="bars">
         {breakdown.map((b) => (
-          <ScoreBar key={b.id} label={b.label} score={b.score} />
+          <ScoreBar key={b.id} label={b.label} score={b.score} hint={b.hint} />
         ))}
       </div>
 

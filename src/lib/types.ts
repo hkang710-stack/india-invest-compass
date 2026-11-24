@@ -25,8 +25,8 @@ export interface StateProfile {
   region: string;
   type: string;
   summary: string;
-  scores: Record<ManualCriterionId, number>;
   industryFit: Record<IndustryId, number>;
+  /** 정성 메모 (점수 계산에는 쓰지 않음) */
   basis: Record<ManualCriterionId, string>;
 }
 
@@ -65,6 +65,8 @@ export interface ScoreBreakdown {
   label: string;
   score: number;
   basis: string;
+  /** 마우스를 올렸을 때 보이는 근거 한 줄 */
+  hint?: string;
 }
 
 export interface RankedState {

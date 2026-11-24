@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "updatedAt": "2026-11-24",
+    "floor": 20,
+    "formula": "점수 = 20 + 80 × (이 주의 값 − 8개 주 최저값) ÷ (최고값 − 최저값). 낮을수록 좋은 지표(인건비·항만 거리)는 거꾸로 계산합니다.",
+    "note": "점수는 저장하지 않습니다. 이 파일의 원래 숫자로 src/lib/metrics.ts가 매번 자동 계산합니다. 새 통계가 나오면 숫자만 바꾸세요."
+  },
+  "laborCost": {
+    "metric": "제조업 근로자 1인당 연간 보수",
+    "unit": "₹/년",
+    "direction": "lower",
+    "year": "2023-24",
+    "source": "인도 공업통계(ASI), 통계부(MoSPI) — RBI 인도 주 통계 핸드북 2024-25 표 124(총보수)·표 122(근로자 수)",
+    "sourceUrls": [
+      "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23573",
+      "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23571"
+    ],
+    "how": "공장 부문 총보수 ÷ 근로자 수 (직접 나눗셈)",
+    "values": {
+      "tamil-nadu": { "emolumentsLakh": 9431535, "workers": 2475675 },
+      "andhra-pradesh": { "emolumentsLakh": 2641227, "workers": 635844 },
+      "gujarat": { "emolumentsLakh": 9405891, "workers": 1978830 },
+      "maharashtra": { "emolumentsLakh": 12527127, "workers": 1849633 },
+      "karnataka": { "emolumentsLakh": 5487694, "workers": 968922 },
+      "uttar-pradesh": { "emolumentsLakh": 5455047, "workers": 1280760 },
+      "telangana": { "emolumentsLakh": 2624058, "workers": 772749 },
+      "haryana": { "emolumentsLakh": 4829095, "workers": 946914 }
+    }
+  },
+  "finance": {
+    "metric": "외국인 직접투자(FDI) 지분 유입액",
+    "unit": "₹ crore",
+    "direction": "higher",
+    "year": "2024-25",
+    "source": "인도 산업국내교역진흥부(DPIIT) FDI 팩트시트 2025년 6월 (주별 누적 2024.4~2025.3)",
+    "sourceUrls": [
+      "https://dpiit.gov.in/sites/default/files/FDI%20Factsheet%20June_2025.pdf",
+      "https://analyticsindiamag.com/ai-trends/the-states-behind-indias-record-fdi-surge-in-2024-25"
+    ],
+    "how": "주별 FDI 지분 유입액 그대로 사용",
+    "values": {
+      "tamil-nadu": 31103,
+      "andhra-pradesh": null,
+      "gujarat": 47947,
+      "maharashtra": 164875,
+      "karnataka": 56030,
+      "uttar-pradesh": 3700,
+      "telangana": 25351,
+      "haryana": 26600
+    },
+    "nationalTotal": 421929,
+    "missingNote": "DPIIT 상위 10개 주 목록에 없음(10위 미만) — 수치 확인 전까지 최저점 처리"
+  },
+  "port": {
+    "metric": "주요 공업지대 → 가장 가까운 큰 항구 거리",
+    "unit": "km",
+    "direction": "lower",
+    "year": "좌표 기준",
+    "source": "공업지대·항만 좌표로 직선거리(대권거리) 자동 계산. 항만 목록은 인도 항만해운부 주요항(Major Ports) + 대형 민간항",
+    "sourceUrls": ["https://shipmin.gov.in/en/division/ports-wing"],
+    "how": "좌표 두 개 사이 직선거리. 다른 주 항구도 후보에 포함 (바다 없는 주도 공평하게)",
+    "ports": [
+      { "name": "첸나이항", "lat": 13.098, "lng": 80.292 },
+      { "name": "카마라자르(엔노르)항", "lat": 13.258, "lng": 80.333 },
+      { "name": "V.O.C.(투투쿠디)항", "lat": 8.75, "lng": 78.2 },
+      { "name": "크리슈나파트남항", "lat": 14.25, "lng": 80.12 },
+      { "name": "비샤카파트남항", "lat": 17.69, "lng": 83.29 },
+      { "name": "JNPA(나바셰바)항", "lat": 18.95, "lng": 72.95 },
+      { "name": "뭄바이항", "lat": 18.94, "lng": 72.84 },
+      { "name": "디나다얄(칸들라)항", "lat": 23.03, "lng": 70.22 },
+      { "name": "문드라항", "lat": 22.74, "lng": 69.7 },
+      { "name": "피파바브항", "lat": 20.92, "lng": 71.5 },
+      { "name": "하지라항", "lat": 21.1, "lng": 72.63 },
+      { "name": "뉴망갈로르항", "lat": 12.92, "lng": 74.81 },
+      { "name": "코친항", "lat": 9.97, "lng": 76.26 },
+      { "name": "파라딥항", "lat": 20.26, "lng": 86.67 },
+      { "name": "콜카타·할디아항", "lat": 22.03, "lng": 88.06 }
+    ],
+    "hubs": {
+      "tamil-nadu": { "name": "스리페룸부두르", "lat": 12.97, "lng": 79.95 },
+      "andhra-pradesh": { "name": "스리시티", "lat": 13.55, "lng": 79.99 },
+      "gujarat": { "name": "사난드(아마다바드)", "lat": 22.99, "lng": 72.38 },
+      "maharashtra": { "name": "차칸(푸네)", "lat": 18.76, "lng": 73.86 },
+      "karnataka": { "name": "벵갈루루", "lat": 12.97, "lng": 77.59 },
+      "uttar-pradesh": { "name": "그레이터 노이다", "lat": 28.47, "lng": 77.5 },
+      "telangana": { "name": "하이데라바드", "lat": 17.39, "lng": 78.49 },
+      "haryana": { "name": "마네사르(구루그람)", "lat": 28.36, "lng": 76.94 }
+    }
+  },
+  "incentive": {
+    "metric": "인센티브 체크리스트",
+    "unit": "개",
+    "direction": "higher",
+    "year": "2026-11 확인",
+    "source": "각 주 정부 산업정책 문서·투자 포털",
+    "how": "8개 주 모두에 같은 질문 6개를 던져 '예'인 개수 비율 × 100",
+    "verified": false,
+    "questions": [
+      { "id": "policy", "label": "2020년 이후 발표된 종합 산업정책이 있나?" },
+      { "id": "electronics", "label": "전자·반도체 전용 정책이 있나?" },
+      { "id": "ev", "label": "전기차(EV) 전용 정책이 있나?" },
+      { "id": "capital", "label": "설비투자 보조금(자본 보조금)이 있나?" },
+      { "id": "tax", "label": "주 부가세(SGST) 환급형 인센티브가 있나?" },
+      { "id": "window", "label": "온라인 단일창구 인허가 시스템이 있나?" }
+    ],
+    "answers": {
+      "tamil-nadu": {
+        "portal": "https://investingintamilnadu.com",
+        "policy": { "yes": true, "doc": "TN Industrial Policy 2021" },
+        "electronics": { "yes": true, "doc": "TN Electronics Hardware Manufacturing Policy 2020" },
+        "ev": { "yes": true, "doc": "TN Electric Vehicles Policy 2023" },
+        "capital": { "yes": true, "doc": "TN Industrial Policy 2021 — 투자 보조금" },
+        "tax": { "yes": true, "doc": "TN Industrial Policy 2021 — SGST 환급 선택형" },
+        "window": { "yes": true, "doc": "TN Single Window Portal (Guidance TN)" }
+      },
+      "andhra-pradesh": {
+        "portal": "https://apiic.in",
+        "policy": { "yes": true, "doc": "AP Industrial Development Policy 2024-29" },
+        "electronics": { "yes": true, "doc": "AP Electronics Component Manufacturing Policy 2024-29" },
+        "ev": { "yes": true, "doc": "AP Integrated Clean Energy Policy 2024 (EV 포함)" },
+        "capital": { "yes": true, "doc": "AP Industrial Development Policy 2024-29 — 자본 보조금" },
+        "tax": { "yes": true, "doc": "AP Industrial Development Policy 2024-29 — Net SGST 환급" },
+        "window": { "yes": true, "doc": "AP Single Desk Portal" }
+      },
+      "gujarat": {
+        "portal": "https://ifp.gujarat.gov.in",
+        "policy": { "yes": true, "doc": "Gujarat Industrial Policy 2020" },
+        "electronics": { "yes": true, "doc": "Gujarat Semiconductor Policy 2022-27" },
+        "ev": { "yes": true, "doc": "Gujarat EV Policy 2021" },
+        "capital": { "yes": true, "doc": "Gujarat Industrial Policy 2020 — 자본 보조금" },
+        "tax": { "yes": true, "doc": "Aatmanirbhar Gujarat Scheme 2022 — Net SGST 환급" },
+        "window": { "yes": true, "doc": "Investor Facilitation Portal (IFP)" }
+      },
+      "maharashtra": {
+        "portal": "https://maitri.maharashtra.gov.in",
+        "policy": { "yes": false, "doc": "Maharashtra Industrial Policy 2019 (2020년 이전)" },
+        "electronics": { "yes": true, "doc": "Maharashtra Electronics Policy 2016" },
+        "ev": { "yes": true, "doc": "Maharashtra EV Policy 2025" },
+        "capital": { "yes": true, "doc": "Package Scheme of Incentives 2019" },
+        "tax": { "yes": true, "doc": "PSI 2019 — 산업진흥보조금(SGST 연동)" },
+        "window": { "yes": true, "doc": "MAITRI 단일창구" }
+      },
+      "karnataka": {
+        "portal": "https://www.investkarnataka.co.in",
+        "policy": { "yes": true, "doc": "Karnataka Industrial Policy 2025-30" },
+        "electronics": { "yes": true, "doc": "Karnataka ESDM Policy" },
+        "ev": { "yes": true, "doc": "Karnataka EV & Energy Storage Policy" },
+        "capital": { "yes": true, "doc": "Karnataka Industrial Policy — 투자 보조금" },
+        "tax": { "yes": false, "doc": "SGST 환급형 대신 투자 보조금 위주" },
+        "window": { "yes": true, "doc": "Karnataka Udyog Mitra 단일창구" }
+      },
+      "uttar-pradesh": {
+        "portal": "https://niveshmitra.up.nic.in",
+        "policy": { "yes": true, "doc": "UP Industrial Investment & Employment Promotion Policy 2022" },
+        "electronics": { "yes": true, "doc": "UP Semiconductor Policy 2024 · Electronics Manufacturing Policy" },
+        "ev": { "yes": true, "doc": "UP EV Manufacturing & Mobility Policy 2022" },
+        "capital": { "yes": true, "doc": "UP 산업정책 2022 — 자본 보조금" },
+        "tax": { "yes": false, "doc": "2022 정책은 자본 보조금 중심" },
+        "window": { "yes": true, "doc": "Nivesh Mitra 단일창구" }
+      },
+      "telangana": {
+        "portal": "https://invest.telangana.gov.in",
+        "policy": { "yes": false, "doc": "TS-iPASS·T-IDEA (2014~, 신규 종합정책 없음)" },
+        "electronics": { "yes": true, "doc": "Telangana Electronics Policy" },
+        "ev": { "yes": true, "doc": "Telangana EV & Energy Storage Policy 2020-30" },
+        "capital": { "yes": true, "doc": "T-IDEA — 투자 보조금" },
+        "tax": { "yes": true, "doc": "T-IDEA — SGST 환급" },
+        "window": { "yes": true, "doc": "TS-iPASS 단일창구" }
+      },
+      "haryana": {
+        "portal": "https://investharyana.in",
+        "policy": { "yes": true, "doc": "Haryana Enterprises & Employment Policy 2020" },
+        "electronics": { "yes": false, "doc": "전자 전용 정책 미확인" },
+        "ev": { "yes": true, "doc": "Haryana EV Policy 2022" },
+        "capital": { "yes": true, "doc": "HEEP 2020 — 자본 보조금" },
+        "tax": { "yes": true, "doc": "HEEP 2020 — Net SGST 환급" },
+        "window": { "yes": true, "doc": "HEPC 단일창구" }
+      }
+    }
+  },
+  "clusters": {
+    "metric": "기업 거점 가중 합계",
+    "unit": "점",
+    "direction": "higher",
+    "source": "korean-sites.json · us-sites.json (거점 상태별 가중치: 가동 1, 건설 중 0.8, 본사·R&D 0.5, 협력 0.4, 계획·검토 0.3)",
+    "how": "거점마다 상태 가중치를 더한 값"
+  }
+}

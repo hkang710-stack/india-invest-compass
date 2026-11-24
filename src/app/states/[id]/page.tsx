@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import CompanySites, { type TaggedSite } from "@/components/CompanySites";
+import CriteriaBoard from "@/components/CriteriaBoard";
 import KotraNews from "@/components/KotraNews";
 import NewsList from "@/components/NewsList";
 import ScoreBar from "@/components/ScoreBar";
@@ -9,7 +10,7 @@ import { loadCompassData } from "@/lib/data";
 import { buildStateMap } from "@/lib/geo";
 import { kotraForState, loadKotra } from "@/lib/kotra";
 import { loadNews, newsForState } from "@/lib/news";
-import { koreanClusterScores, usClusterScores } from "@/lib/scoring";
+import { computeEvidence, scoringFloor, scoringFormula } from "@/lib/metrics";
 
 const STATUS_ORDER = ["가동", "건설 중", "본사·R&D", "협력", "계획·검토", "중단"];
 
@@ -31,8 +32,7 @@ export default async function StatePage({ params }: PageProps<"/states/[id]">) {
 
   const state = data.states[index];
   const news = loadNews();
-  const korean = koreanClusterScores(data)[state.id];
-  const us = usClusterScores(data)[state.id];
+  const evidence = computeEvidence(data)[state.id];
   const byStatus = (a: { status: string }, b: { status: string }) =>
     STATUS_ORDER.indexOf(a.status) - STATUS_ORDER.indexOf(b.status);
   const sites = [...(data.koreanSites[state.id] ?? [])].sort(byStatus);
@@ -42,14 +42,6 @@ export default async function StatePage({ params }: PageProps<"/states/[id]">) {
     ...usSites.map((s) => ({ ...s, origin: "us" as const })),
   ];
   const industries = [...data.industries].sort((a, b) => state.industryFit[b.id] - state.industryFit[a.id]);
-  const criterionScore = (cid: string) =>
-    cid === "korean" ? korean : cid === "us" ? us : state.scores[cid as keyof typeof state.scores];
-  const criterionBasis = (cid: string) =>
-    cid === "korean"
-      ? `한국 기업 거점 ${sites.length}곳 (위 목록)`
-      : cid === "us"
-        ? `미국 기업 거점 ${usSites.length}곳 (위 목록)`
-        : state.basis[cid as keyof typeof state.basis];
   const prev = data.states[(index - 1 + data.states.length) % data.states.length];
   const next = data.states[(index + 1) % data.states.length];
 
@@ -77,30 +69,21 @@ export default async function StatePage({ params }: PageProps<"/states/[id]">) {
         <p className="summary">{state.summary}</p>
       </article>
 
+      <CriteriaBoard
+        stateName={state.nameKo}
+        criteria={data.criteria}
+        evidence={evidence}
+        formula={scoringFormula}
+        floor={scoringFloor}
+        total={data.states.length}
+      />
+
       <CompanySites sites={allSites} map={buildStateMap(state.nameEn, allSites)} />
 
-      <div className="detail-grid">
-        <section className="card">
-          <h2 className="section-title">조건별 점수</h2>
-          <div className="bars">
-            {data.criteria.map((c) => (
-              <ScoreBar key={c.id} label={c.label} score={criterionScore(c.id)} />
-            ))}
-          </div>
-          <table className="detail">
-            <tbody>
-              {data.criteria.map((c) => (
-                <tr key={c.id}>
-                  <th scope="row">{c.label}</th>
-                  <td>{criterionBasis(c.id)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </section>
-
+      <div className="detail-grid one">
         <section className="card">
           <h2 className="section-title">산업 적합도</h2>
+          <p className="muted">산업 적합도는 아직 공식 통계가 아닌 정성 평가입니다.</p>
           <div className="bars">
             {industries.map((i) => (
               <ScoreBar key={i.id} label={i.label} score={state.industryFit[i.id]} />
