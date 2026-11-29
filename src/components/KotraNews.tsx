@@ -43,10 +43,10 @@ export default function KotraNews({
   return (
     <section className="card news kotra">
       <header className="news-head">
-        <h2 className="section-title">KOTRA 인도 시장뉴스</h2>
+        <h2 className="section-title">KOTRA 해외시장뉴스</h2>
         <p className="muted">
-          현지 무역관 보고서 최근 {store.retentionDays}일 {store.items.length}건
-          {store.updatedAt && <> · 마지막 수집 {kstDay(store.updatedAt)}</>} · 출처: {store.source}
+          인도 무역관 · 최근 {store.retentionDays}일 · {store.items.length}건
+          {store.updatedAt && <> · {kstDay(store.updatedAt)} 업데이트</>}
         </p>
       </header>
 
@@ -56,17 +56,17 @@ export default function KotraNews({
           {stateItems.length ? (
             <Items items={stateItems} />
           ) : (
-            <p className="muted">최근 기사 중 제목에 이 주(州)나 주요 도시 이름이 나온 기사는 없습니다.</p>
+            <p className="muted">관련 기사가 없습니다.</p>
           )}
         </div>
       )}
 
       <div className="news-day">
-        <h3>{stateItems ? "인도 전체 최신" : "최신 기사"}</h3>
+        <h3>{stateItems ? "인도 전체" : "최신 기사"}</h3>
         <Items items={rest.slice(0, first)} />
         {rest.length > first && (
           <details className="news-more">
-            <summary>나머지 {rest.length - first}건 더 보기</summary>
+            <summary>더보기 ({rest.length - first})</summary>
             <Items items={rest.slice(first)} />
           </details>
         )}

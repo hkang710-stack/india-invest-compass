@@ -46,20 +46,20 @@ export default function NewsList({
   return (
     <section className="card news">
       <header className="news-head">
-        <h2 className="section-title">최근 뉴스 정리</h2>
+        <h2 className="section-title">최근 뉴스</h2>
         <p className="muted">
-          최근 {retentionDays}일 {items.length}건
-          {updatedAt && <> · 마지막 수집 {kstDay(updatedAt)}</>} · 제목은 한국어 번역, 원문은 각 언론사 링크
+          최근 {retentionDays}일 · {items.length}건
+          {updatedAt && <> · {kstDay(updatedAt)} 업데이트</>}
         </p>
       </header>
       {items.length === 0 ? (
-        <p className="muted">아직 수집된 뉴스가 없습니다. 터미널에서 npm run news 를 실행하세요.</p>
+        <p className="muted">최근 뉴스가 없습니다.</p>
       ) : (
         <>
           <Group items={items.slice(0, FIRST)} />
           {items.length > FIRST && (
             <details className="news-more">
-              <summary>나머지 {items.length - FIRST}건 더 보기</summary>
+              <summary>더보기 ({items.length - FIRST})</summary>
               <Group items={items.slice(FIRST)} />
             </details>
           )}

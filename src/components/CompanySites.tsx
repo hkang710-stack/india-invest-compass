@@ -77,7 +77,7 @@ export default function CompanySites({ sites, map }: { sites: TaggedSite[]; map:
   return (
     <section className="card sites">
       <div className="sites-head">
-        <h2 className="section-title">한국·미국 기업 거점</h2>
+        <h2 className="section-title">진출 기업 현황</h2>
         <div className="seg" role="tablist" aria-label="거점 국적 선택">
           {(
             [
@@ -103,7 +103,7 @@ export default function CompanySites({ sites, map }: { sites: TaggedSite[]; map:
         </div>
       </div>
       {sites.length === 0 ? (
-        <p className="muted">조사된 한국·미국 기업 거점이 없습니다.</p>
+        <p className="muted">등록된 진출 기업이 없습니다.</p>
       ) : (
         <div className="sites-layout">
           <figure className="site-map">
@@ -158,7 +158,7 @@ export default function CompanySites({ sites, map }: { sites: TaggedSite[]; map:
                   <span className="sm-legend plan">건설·계획</span>
                   <span className="sm-legend hq">본사·R&amp;D·협력</span>
                   <span className="sm-legend stop">중단</span>
-                  <small>모양은 국적, 색은 상태 · 숫자는 가까이 모인 거점 수 · 위치는 도시 단위 근사값</small>
+                  <small>숫자는 인근 거점 수 · 위치는 도시 단위 기준</small>
                 </>
               )}
             </figcaption>
@@ -203,7 +203,7 @@ export default function CompanySites({ sites, map }: { sites: TaggedSite[]; map:
               </tbody>
             </table>
             {filter !== "all" && counts[filter] === 0 && (
-              <p className="muted">조사된 {ORIGIN_LABEL[filter]} 기업 거점이 없습니다.</p>
+              <p className="muted">등록된 {ORIGIN_LABEL[filter]} 기업이 없습니다.</p>
             )}
           </div>
         </div>

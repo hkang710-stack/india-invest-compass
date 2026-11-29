@@ -158,10 +158,10 @@ export function computeEvidence(data: CompassData): Record<string, Record<Criter
       out[id].incentive = {
         score: Math.round((raw[id] / I.questions.length) * 100), rank: rk[id],
         value: `${raw[id]} / ${I.questions.length}개 해당`,
-        detail: "같은 질문 6개를 8개 주 모두에 적용",
+        detail: "6개 항목 기준",
         metric: I.metric, source: I.source, year: I.year, how: I.how, sourceUrls: [],
         checklist: rows[id], portal: answers[id].portal as string,
-        flag: I.verified ? undefined : "정책 문서 대조 검증 전",
+        flag: I.verified ? undefined : "검토 중",
       };
     }
   }

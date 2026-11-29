@@ -16,30 +16,16 @@ export default function CriteriaBoard({ stateName, criteria, evidence, formula, 
     <section className="card criteria-board" aria-labelledby="criteria-title">
       <header className="cb-head">
         <div>
-          <p className="eyebrow">평가 기준</p>
-          <h2 id="criteria-title">{stateName} 점수는 이렇게 나왔습니다</h2>
-          <p className="cb-motto">
-            <b>같은 통계</b>로 재고, <b>같은 공식</b>으로 점수 내고, <b>근거</b>를 보여 줍니다.
+          <p className="eyebrow">투자 환경</p>
+          <h2 id="criteria-title">{stateName} 항목별 평가</h2>
+          <p className="muted">
+            비교 대상 {total}개 주의 공식 통계를 기준으로 {floor}~100점으로 환산했습니다.
           </p>
         </div>
-        <ol className="cb-steps">
-          <li>
-            <b>① 같은 통계</b>
-            <span>조건마다 공식 통계 하나, 8개 주 모두 같은 연도</span>
-          </li>
-          <li>
-            <b>② 같은 공식</b>
-            <span>8개 주 중 최고 100점, 최저 {floor}점, 나머지는 비율대로</span>
-          </li>
-          <li>
-            <b>③ 체크리스트</b>
-            <span>숫자로 재기 어려운 인센티브는 같은 질문 6개</span>
-          </li>
-        </ol>
       </header>
 
       <p className="cb-formula">
-        <span>계산 공식</span> {formula}
+        <span>산출 방식</span> {formula}
       </p>
 
       <div className="cb-grid">
@@ -52,7 +38,7 @@ export default function CriteriaBoard({ stateName, criteria, evidence, formula, 
                 <p className="cb-score">
                   <strong>{e.score}</strong>
                   <span>
-                    점 · {total}개 주 중 {e.rank}위
+                    점 · {e.rank}위/{total}
                   </span>
                 </p>
               </header>
@@ -83,10 +69,10 @@ export default function CriteriaBoard({ stateName, criteria, evidence, formula, 
                 <span>
                   출처: {e.source} ({e.year})
                 </span>
-                <span>방법: {e.how}</span>
+                <span>산출: {e.how}</span>
                 {e.sourceUrls.map((u, i) => (
                   <a key={u} href={u} target="_blank" rel="noopener noreferrer">
-                    원문 {i + 1} ↗
+                    자료 {i + 1} ↗
                   </a>
                 ))}
                 {e.portal && (

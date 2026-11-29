@@ -48,7 +48,7 @@ export default async function StatePage({ params }: PageProps<"/states/[id]">) {
   return (
     <main className="page">
       <nav className="crumbs">
-        <Link href="/">← 지도로 돌아가기</Link>
+        <Link href="/">← 전체 지도</Link>
         <span>
           <Link href={`/states/${prev.id}`}>‹ {prev.nameKo}</Link>
           <Link href={`/states/${next.id}`}>{next.nameKo} ›</Link>
@@ -63,8 +63,8 @@ export default async function StatePage({ params }: PageProps<"/states/[id]">) {
         <p className="tags">
           <span className="tag">{state.region}</span>
           <span className="tag">주도 {state.capital}</span>
-          <span className="tag">한국 기업 거점 {sites.length}곳</span>
-          <span className="tag">미국 기업 거점 {usSites.length}곳</span>
+          <span className="tag">한국 기업 {sites.length}곳</span>
+          <span className="tag">미국 기업 {usSites.length}곳</span>
         </p>
         <p className="summary">{state.summary}</p>
       </article>
@@ -83,14 +83,14 @@ export default async function StatePage({ params }: PageProps<"/states/[id]">) {
       <div className="detail-grid one">
         <section className="card">
           <h2 className="section-title">산업 적합도</h2>
-          <p className="muted">산업 적합도는 아직 공식 통계가 아닌 정성 평가입니다.</p>
+          <p className="muted">※ 정성 평가 기준</p>
           <div className="bars">
             {industries.map((i) => (
               <ScoreBar key={i.id} label={i.label} score={state.industryFit[i.id]} />
             ))}
           </div>
           <Link href="/recommend" className="cta inline">
-            산업·조건을 골라 다른 주와 비교하기 →
+            다른 주와 비교하기 →
           </Link>
         </section>
       </div>
@@ -101,8 +101,7 @@ export default async function StatePage({ params }: PageProps<"/states/[id]">) {
 
       <footer className="foot">
         <p>
-          데이터 상태: {data.meta.status} (v{data.meta.version}, {data.meta.updatedAt}) · 한국 기업 거점:{" "}
-          {data.koreanSitesSource} · 미국 기업 거점: {data.usSitesSource}
+          최종 업데이트 {data.meta.updatedAt} · 기업 거점: 언론 보도 및 기업 공시 자료 기준
         </p>
       </footer>
     </main>

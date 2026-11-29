@@ -2,7 +2,7 @@
   "meta": {
     "updatedAt": "2026-11-24",
     "floor": 20,
-    "formula": "점수 = 20 + 80 × (이 주의 값 − 8개 주 최저값) ÷ (최고값 − 최저값). 낮을수록 좋은 지표(인건비·항만 거리)는 거꾸로 계산합니다.",
+    "formula": "20 + 80 × (해당 주 값 − 최저값) ÷ (최고값 − 최저값). 인건비·항만 거리는 낮을수록 높은 점수.",
     "note": "점수는 저장하지 않습니다. 이 파일의 원래 숫자로 src/lib/metrics.ts가 매번 자동 계산합니다. 새 통계가 나오면 숫자만 바꾸세요."
   },
   "laborCost": {
@@ -15,7 +15,7 @@
       "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23573",
       "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23571"
     ],
-    "how": "공장 부문 총보수 ÷ 근로자 수 (직접 나눗셈)",
+    "how": "공장 부문 총보수 ÷ 근로자 수",
     "values": {
       "tamil-nadu": { "emolumentsLakh": 9431535, "workers": 2475675 },
       "andhra-pradesh": { "emolumentsLakh": 2641227, "workers": 635844 },
@@ -37,7 +37,7 @@
       "https://dpiit.gov.in/sites/default/files/FDI%20Factsheet%20June_2025.pdf",
       "https://analyticsindiamag.com/ai-trends/the-states-behind-indias-record-fdi-surge-in-2024-25"
     ],
-    "how": "주별 FDI 지분 유입액 그대로 사용",
+    "how": "주별 FDI 지분 유입액",
     "values": {
       "tamil-nadu": 31103,
       "andhra-pradesh": null,
@@ -49,16 +49,16 @@
       "haryana": 26600
     },
     "nationalTotal": 421929,
-    "missingNote": "DPIIT 상위 10개 주 목록에 없음(10위 미만) — 수치 확인 전까지 최저점 처리"
+    "missingNote": "DPIIT 상위 10개 주 미포함 — 최저점 적용"
   },
   "port": {
     "metric": "주요 공업지대 → 가장 가까운 큰 항구 거리",
     "unit": "km",
     "direction": "lower",
     "year": "좌표 기준",
-    "source": "공업지대·항만 좌표로 직선거리(대권거리) 자동 계산. 항만 목록은 인도 항만해운부 주요항(Major Ports) + 대형 민간항",
+    "source": "인도 항만해운부 주요항(Major Ports) 및 대형 민간항",
     "sourceUrls": ["https://shipmin.gov.in/en/division/ports-wing"],
-    "how": "좌표 두 개 사이 직선거리. 다른 주 항구도 후보에 포함 (바다 없는 주도 공평하게)",
+    "how": "주요 공업지대에서 가장 가까운 항구까지 직선거리 (타 주 항구 포함)",
     "ports": [
       { "name": "첸나이항", "lat": 13.098, "lng": 80.292 },
       { "name": "카마라자르(엔노르)항", "lat": 13.258, "lng": 80.333 },
@@ -93,15 +93,15 @@
     "direction": "higher",
     "year": "2026-11 확인",
     "source": "각 주 정부 산업정책 문서·투자 포털",
-    "how": "8개 주 모두에 같은 질문 6개를 던져 '예'인 개수 비율 × 100",
+    "how": "정책 6개 항목 충족 비율 × 100",
     "verified": false,
     "questions": [
-      { "id": "policy", "label": "2020년 이후 발표된 종합 산업정책이 있나?" },
-      { "id": "electronics", "label": "전자·반도체 전용 정책이 있나?" },
-      { "id": "ev", "label": "전기차(EV) 전용 정책이 있나?" },
-      { "id": "capital", "label": "설비투자 보조금(자본 보조금)이 있나?" },
-      { "id": "tax", "label": "주 부가세(SGST) 환급형 인센티브가 있나?" },
-      { "id": "window", "label": "온라인 단일창구 인허가 시스템이 있나?" }
+      { "id": "policy", "label": "종합 산업정책 (2020년 이후)" },
+      { "id": "electronics", "label": "전자·반도체 정책" },
+      { "id": "ev", "label": "전기차(EV) 정책" },
+      { "id": "capital", "label": "설비투자 보조금" },
+      { "id": "tax", "label": "SGST 환급" },
+      { "id": "window", "label": "온라인 단일창구" }
     ],
     "answers": {
       "tamil-nadu": {
@@ -182,7 +182,7 @@
     "metric": "기업 거점 가중 합계",
     "unit": "점",
     "direction": "higher",
-    "source": "korean-sites.json · us-sites.json (거점 상태별 가중치: 가동 1, 건설 중 0.8, 본사·R&D 0.5, 협력 0.4, 계획·검토 0.3)",
-    "how": "거점마다 상태 가중치를 더한 값"
+    "source": "언론 보도 및 기업 공시 (상태별 가중치: 가동 1, 건설 중 0.8, 본사·R&D 0.5, 협력 0.4, 계획·검토 0.3)",
+    "how": "거점별 상태 가중치 합계"
   }
 }
