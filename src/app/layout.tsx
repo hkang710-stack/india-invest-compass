@@ -25,6 +25,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <span>
             <Link href="/">지도</Link>
             <Link href="/recommend">주 추천</Link>
+            <Link href="/compare">주 비교</Link>
           </span>
         </nav>
         {children}

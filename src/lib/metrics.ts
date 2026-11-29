@@ -56,7 +56,8 @@ function ranks(raw: Record<string, number | null>, lower: boolean): Record<strin
     if (vb === null) return -1;
     return lower ? va - vb : vb - va;
   });
-  return Object.fromEntries(ids.map((id, i) => [id, i + 1]));
+  // 같은 값은 같은 순위 (1, 1, 3 …)
+  return Object.fromEntries(ids.map((id) => [id, ids.findIndex((x) => raw[x] === raw[id]) + 1]));
 }
 
 function km(a: { lat: number; lng: number }, b: { lat: number; lng: number }): number {

@@ -89,7 +89,10 @@ export default async function StatePage({ params }: PageProps<"/states/[id]">) {
               <ScoreBar key={i.id} label={i.label} score={state.industryFit[i.id]} />
             ))}
           </div>
-          <Link href="/recommend" className="cta inline">
+          <Link
+            href={`/compare?a=${state.id}&b=${state.id === "gujarat" ? "tamil-nadu" : "gujarat"}`}
+            className="cta inline"
+          >
             다른 주와 비교하기 →
           </Link>
         </section>
