@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "updatedAt": "2026-12-03",
+    "note": "내 산업 진단하기에 쓰는 중앙정부 정책과 설문 산업 목록. policies[].industries는 아래 industries의 id. source가 비어 있으면 화면에 '출처 확인 필요'로 나옵니다. emerging: true인 산업은 '언젠가 볼 산업'으로 판정됩니다. certs는 '먼저 확인할 것'에 보여 줄 인증 예시입니다."
+  },
+  "industries": [
+    { "id": "auto", "label": "자동차·부품", "emerging": false, "certs": "BIS·AIS(자동차 부품 표준)" },
+    { "id": "electronics", "label": "전자·반도체", "emerging": false, "certs": "BIS 의무등록(CRS), 무선기기는 WPC 승인" },
+    { "id": "chemical", "label": "화학", "emerging": false, "certs": "BIS 품질관리명령(QCO) 대상 여부" },
+    { "id": "shipbuilding", "label": "조선·해양", "emerging": false, "certs": "선급·해운총국(DG Shipping) 요건" },
+    { "id": "beauty", "label": "화장품·뷰티", "emerging": false, "certs": "CDSCO 화장품 수입 등록" },
+    { "id": "food", "label": "식품", "emerging": false, "certs": "FSSAI 수입 허가·라벨 규정" },
+    { "id": "petcare", "label": "펫케어", "emerging": true, "certs": "동물 사료 검역·수입 허가" },
+    { "id": "it", "label": "IT·소프트웨어", "emerging": false, "certs": "데이터 보호법(DPDP) 등 규정" },
+    { "id": "finance", "label": "금융", "emerging": false, "certs": "RBI·SEBI·IFSCA 인가" },
+    { "id": "textile", "label": "섬유", "emerging": false, "certs": "BIS 품질관리명령(QCO) 대상 여부" },
+    { "id": "construction", "label": "건설·인프라", "emerging": false, "certs": "입찰 자격·현지 건설 면허" },
+    { "id": "other", "label": "기타(바이오·제약 등)", "emerging": false, "certs": "CDSCO 등 해당 품목 인허가" }
+  ],
+  "policies": [
+    {
+      "id": "ecms",
+      "name": "ECMS 전자부품 제조 지원",
+      "summary": "부품 국산화 지원 (리튬이온 셀·PCB·디스플레이 모듈)",
+      "industries": ["electronics"],
+      "source": ""
+    },
+    {
+      "id": "shipbuilding-package",
+      "name": "조선 패키지 ₹69,725크로르",
+      "summary": "친환경·특수선 보조, 한국 조선사 유치",
+      "industries": ["shipbuilding"],
+      "source": ""
+    },
+    {
+      "id": "ism2",
+      "name": "ISM 2.0 반도체 미션",
+      "summary": "반도체 팹·패키징 투자 지원",
+      "industries": ["electronics"],
+      "source": ""
+    },
+    {
+      "id": "infra",
+      "name": "인프라 투자·고속철 회랑",
+      "summary": "인프라 투자 확대와 고속철 회랑 건설",
+      "industries": ["construction"],
+      "source": ""
+    },
+    {
+      "id": "datacenter-tax",
+      "name": "데이터센터 외국 클라우드 세금 면제",
+      "summary": "인도 데이터센터를 쓰는 외국 클라우드 사업자 세금 면제 (2047년까지)",
+      "industries": ["it"],
+      "source": ""
+    },
+    {
+      "id": "biopharma-shakti",
+      "name": "바이오파마 SHAKTI",
+      "summary": "바이오·제약 산업 육성",
+      "industries": ["other"],
+      "source": ""
+    },
+    {
+      "id": "city-courier",
+      "name": "2·3급 도시 City Economic Regions, 쿠리어 수출 한도 폐지",
+      "summary": "중소도시 경제권 육성, 소포(쿠리어) 수출 금액 한도 폐지",
+      "industries": ["beauty", "food", "petcare"],
+      "source": ""
+    }
+  ]
+}

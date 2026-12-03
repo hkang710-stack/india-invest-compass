@@ -5,12 +5,18 @@ import CompanySites, { type TaggedSite } from "@/components/CompanySites";
 import CriteriaBoard from "@/components/CriteriaBoard";
 import KotraNews from "@/components/KotraNews";
 import NewsList from "@/components/NewsList";
-import ScoreBar from "@/components/ScoreBar";
+import IndustryDiagnosis from "@/components/IndustryDiagnosis";
 import { loadCompassData } from "@/lib/data";
 import { buildStateMap } from "@/lib/geo";
 import { kotraForState, loadKotra } from "@/lib/kotra";
 import { loadNews, newsForState } from "@/lib/news";
 import { computeEvidence, scoringFloor, scoringFormula } from "@/lib/metrics";
+import type { CentralPolicy, DiagnosisIndustry, StateIndustryData } from "@/lib/diagnosis";
+import stateIndustryJson from "@data/state-industry.json";
+import centralPoliciesJson from "@data/central-policies.json";
+
+const stateIndustry = stateIndustryJson.states as Record<string, StateIndustryData>;
+const centralPolicies = centralPoliciesJson as { industries: DiagnosisIndustry[]; policies: CentralPolicy[] };
 
 const STATUS_ORDER = ["가동", "건설 중", "본사·R&D", "협력", "계획·검토", "중단"];
 
@@ -41,7 +47,6 @@ export default async function StatePage({ params }: PageProps<"/states/[id]">) {
     ...sites.map((s) => ({ ...s, origin: "kr" as const })),
     ...usSites.map((s) => ({ ...s, origin: "us" as const })),
   ];
-  const industries = [...data.industries].sort((a, b) => state.industryFit[b.id] - state.industryFit[a.id]);
   const prev = data.states[(index - 1 + data.states.length) % data.states.length];
   const next = data.states[(index + 1) % data.states.length];
 
@@ -81,14 +86,14 @@ export default async function StatePage({ params }: PageProps<"/states/[id]">) {
       <CompanySites sites={allSites} map={buildStateMap(state.nameEn, allSites)} />
 
       <div className="detail-grid one">
-        <section className="card">
-          <h2 className="section-title">산업 적합도</h2>
-          <p className="muted">※ 정성 평가 기준</p>
-          <div className="bars">
-            {industries.map((i) => (
-              <ScoreBar key={i.id} label={i.label} score={state.industryFit[i.id]} />
-            ))}
-          </div>
+        <IndustryDiagnosis
+          stateName={state.nameKo}
+          stateData={stateIndustry[state.id]}
+          industries={centralPolicies.industries}
+          policies={centralPolicies.policies}
+          compareHref={`/compare?a=${state.id}&b=${state.id === "gujarat" ? "tamil-nadu" : "gujarat"}`}
+        />
+        <section className="dx-compare">
           <Link
             href={`/compare?a=${state.id}&b=${state.id === "gujarat" ? "tamil-nadu" : "gujarat"}`}
             className="cta inline"

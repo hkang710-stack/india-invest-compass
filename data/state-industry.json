@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "updatedAt": "2026-12-03",
+    "note": "내 산업 진단하기에 쓰는 주별 자료. 주 → 산업 → { clusters, statePolicies, koreanCases, sources }. 'common'은 그 주의 모든 산업에 공통인 정책(결과 화면에 보여 주기만 하고, 판정의 '주 지원'으로는 세지 않음). 산업 키는 central-policies.json의 industries id와 같아야 합니다. 비어 있는 주·산업은 화면에 '조사 중'으로 나옵니다."
+  },
+  "states": {
+    "gujarat": {
+      "common": {
+        "clusters": [],
+        "statePolicies": ["Viksit Gujarat Industrial Policy 2026 (2026.6 발표, 5년)"],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "KOTRA 「인도 경제의 미래 구자라트 주」",
+            "url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=80&CONTENTS_NO=2&bbsGbn=242&bbsSn=242&pNttSn=220938"
+          }
+        ]
+      },
+      "chemical": {
+        "clusters": ["바도다라 화학 클러스터"],
+        "statePolicies": [],
+        "koreanCases": ["국도화학 다헤지 생산법인"],
+        "sources": [
+          {
+            "label": "KOTRA 「인도 경제의 미래 구자라트 주」",
+            "url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=80&CONTENTS_NO=2&bbsGbn=242&bbsSn=242&pNttSn=220938"
+          }
+        ]
+      },
+      "auto": {
+        "clusters": ["마루티 스즈키 한살푸르, 타타모터스 사난드"],
+        "statePolicies": [],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "KOTRA 「인도 경제의 미래 구자라트 주」",
+            "url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=80&CONTENTS_NO=2&bbsGbn=242&bbsSn=242&pNttSn=220938"
+          }
+        ]
+      },
+      "electronics": {
+        "clusters": ["사난드·돌레라 반도체 단지, 마이크론 사난드 ATMP(2026.2 가동)"],
+        "statePolicies": [],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "KOTRA 「인도 경제의 미래 구자라트 주」",
+            "url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=80&CONTENTS_NO=2&bbsGbn=242&bbsSn=242&pNttSn=220938"
+          }
+        ]
+      },
+      "finance": {
+        "clusters": ["GIFT CITY(간디나가르, 법인세·GST 혜택)"],
+        "statePolicies": [],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "KOTRA 「인도 경제의 미래 구자라트 주」",
+            "url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=80&CONTENTS_NO=2&bbsGbn=242&bbsSn=242&pNttSn=220938"
+          }
+        ]
+      }
+    },
+    "tamil-nadu": {},
+    "andhra-pradesh": {},
+    "maharashtra": {},
+    "karnataka": {},
+    "uttar-pradesh": {},
+    "telangana": {},
+    "haryana": {}
+  }
+}
