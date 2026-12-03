@@ -98,15 +98,35 @@ function buildQuestions(industries: DiagnosisIndustry[]): Question[] {
   ];
 }
 
+const isPortal = (s: Source) => s.label.includes("투자 포털");
+const isKorean = (s: Source) => s.label.startsWith("한국 기업");
+
+/** 항목 종류에 맞는 출처만 고르기 (클러스터 ↔ 조사 자료, 정책 ↔ 투자 포털, 한국 사례 ↔ 진출 현황) */
+function pick(sources: Source[], kind: "cluster" | "policy" | "case"): Source[] {
+  const by =
+    kind === "policy"
+      ? sources.filter((s) => isPortal(s))
+      : kind === "case"
+        ? sources.filter((s) => isKorean(s))
+        : sources.filter((s) => !isPortal(s) && !isKorean(s));
+  return by.length ? by : sources.filter((s) => !isKorean(s));
+}
+
 function Sources({ sources }: { sources: Source[] }) {
   if (!sources.length) return <span className="dx-src pending">출처 확인 필요</span>;
   return (
     <>
-      {sources.map((s) => (
-        <a key={s.url} className="dx-src" href={s.url} target="_blank" rel="noopener noreferrer">
-          출처: {s.label} ↗
-        </a>
-      ))}
+      {sources.map((s) =>
+        s.url ? (
+          <a key={s.label} className="dx-src" href={s.url} target="_blank" rel="noopener noreferrer">
+            출처: {s.label} ↗
+          </a>
+        ) : (
+          <span key={s.label} className="dx-src plain">
+            출처: {s.label}
+          </span>
+        ),
+      )}
     </>
   );
 }
@@ -217,27 +237,32 @@ export default function IndustryDiagnosis({
 
       <div className="dx-block">
         <h3>{stateName}주는 이런 곳입니다</h3>
-        {se ? (
+        {se && se.clusters.length + se.statePolicies.length > 0 ? (
           <ul className="dx-list">
             {se.clusters.map((c) => (
               <li key={c}>
-                <span className="dx-kind">클러스터</span> {c} <Sources sources={se.sources} />
+                <span className="dx-kind">클러스터</span> {c} <Sources sources={pick(se.sources, "cluster")} />
               </li>
             ))}
             {se.statePolicies.map((p) => (
               <li key={p}>
-                <span className="dx-kind">주정부 정책</span> {p} <Sources sources={se.sources} />
+                <span className="dx-kind">주정부 정책</span> {p} <Sources sources={pick(se.sources, "policy")} />
               </li>
             ))}
           </ul>
         ) : (
           <p className="dx-empty">{stateName}주의 이 산업 자료는 아직 조사 중이에요.</p>
         )}
-        {ce && ce.statePolicies.length > 0 && (
+        {ce && ce.clusters.length + ce.statePolicies.length > 0 && (
           <ul className="dx-list">
+            {ce.clusters.map((c) => (
+              <li key={c}>
+                <span className="dx-kind">주 전체 거점</span> {c} <Sources sources={pick(ce.sources, "cluster")} />
+              </li>
+            ))}
             {ce.statePolicies.map((p) => (
               <li key={p}>
-                <span className="dx-kind">주 전체 정책</span> {p} <Sources sources={ce.sources} />
+                <span className="dx-kind">주 전체 정책</span> {p} <Sources sources={pick(ce.sources, "policy")} />
               </li>
             ))}
           </ul>
@@ -266,7 +291,7 @@ export default function IndustryDiagnosis({
           <ul className="dx-list">
             {se.koreanCases.map((k) => (
               <li key={k}>
-                {k} <Sources sources={se.sources} />
+                {k} <Sources sources={pick(se.sources, "case")} />
               </li>
             ))}
           </ul>

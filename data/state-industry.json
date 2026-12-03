@@ -1,13 +1,15 @@
 {
   "meta": {
     "updatedAt": "2026-12-03",
-    "note": "내 산업 진단하기에 쓰는 주별 자료. 주 → 산업 → { clusters, statePolicies, koreanCases, sources }. 'common'은 그 주의 모든 산업에 공통인 정책(결과 화면에 보여 주기만 하고, 판정의 '주 지원'으로는 세지 않음). 산업 키는 central-policies.json의 industries id와 같아야 합니다. 비어 있는 주·산업은 화면에 '조사 중'으로 나옵니다."
+    "note": "내 산업 진단하기에 쓰는 주별 자료. 주 → 산업 → { clusters, statePolicies, koreanCases, sources }. 'common'은 그 주의 모든 산업에 공통인 정책·거점(화면에 보여 주기만 하고 판정의 '주 지원'으로는 세지 않음). 산업 키는 central-policies.json의 industries id. 자료가 없는 산업은 화면에 '조사 중'. 주정부 정책 이름은 metrics.json 인센티브 체크리스트(검증 전)에서, 클러스터는 Invest India·주 투자 포털·PIB 등에서, 한국 기업 사례는 korean-sites.json에서 옮김. sources의 url이 비어 있으면 링크 없이 이름만 표시."
   },
   "states": {
     "gujarat": {
       "common": {
         "clusters": [],
-        "statePolicies": ["Viksit Gujarat Industrial Policy 2026 (2026.6 발표, 5년)"],
+        "statePolicies": [
+          "Viksit Gujarat Industrial Policy 2026 (2026.6 발표, 5년)"
+        ],
         "koreanCases": [],
         "sources": [
           {
@@ -17,9 +19,13 @@
         ]
       },
       "chemical": {
-        "clusters": ["바도다라 화학 클러스터"],
+        "clusters": [
+          "바도다라 화학 클러스터"
+        ],
         "statePolicies": [],
-        "koreanCases": ["국도화학 다헤지 생산법인"],
+        "koreanCases": [
+          "국도화학 다헤지 생산법인"
+        ],
         "sources": [
           {
             "label": "KOTRA 「인도 경제의 미래 구자라트 주」",
@@ -28,18 +34,53 @@
         ]
       },
       "auto": {
-        "clusters": ["마루티 스즈키 한살푸르, 타타모터스 사난드"],
-        "statePolicies": [],
-        "koreanCases": [],
+        "clusters": [
+          "마루티 스즈키 한살푸르, 타타모터스 사난드"
+        ],
+        "statePolicies": [
+          "Gujarat EV Policy 2021"
+        ],
+        "koreanCases": [
+          "현대차 제3공장 후보지 사난드 (승용차 연 약 50만 대 검토, 계획·검토)"
+        ],
         "sources": [
           {
             "label": "KOTRA 「인도 경제의 미래 구자라트 주」",
             "url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=80&CONTENTS_NO=2&bbsGbn=242&bbsSn=242&pNttSn=220938"
+          },
+          {
+            "label": "구자라트 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://ifp.gujarat.gov.in"
+          },
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
           }
         ]
       },
       "electronics": {
-        "clusters": ["사난드·돌레라 반도체 단지, 마이크론 사난드 ATMP(2026.2 가동)"],
+        "clusters": [
+          "사난드·돌레라 반도체 단지, 마이크론 사난드 ATMP(2026.2 가동)"
+        ],
+        "statePolicies": [
+          "Gujarat Semiconductor Policy 2022-27"
+        ],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "KOTRA 「인도 경제의 미래 구자라트 주」",
+            "url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=80&CONTENTS_NO=2&bbsGbn=242&bbsSn=242&pNttSn=220938"
+          },
+          {
+            "label": "구자라트 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://ifp.gujarat.gov.in"
+          }
+        ]
+      },
+      "finance": {
+        "clusters": [
+          "GIFT CITY(간디나가르, 법인세·GST 혜택)"
+        ],
         "statePolicies": [],
         "koreanCases": [],
         "sources": [
@@ -49,24 +90,727 @@
           }
         ]
       },
-      "finance": {
-        "clusters": ["GIFT CITY(간디나가르, 법인세·GST 혜택)"],
+      "shipbuilding": {
+        "clusters": [],
         "statePolicies": [],
-        "koreanCases": [],
+        "koreanCases": [
+          "삼성중공업 × 스완 디펜스 피파바브 조선소 (상선·특수선 설계·생산관리 협력)"
+        ],
         "sources": [
           {
-            "label": "KOTRA 「인도 경제의 미래 구자라트 주」",
-            "url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=80&CONTENTS_NO=2&bbsGbn=242&bbsSn=242&pNttSn=220938"
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "food": {
+        "clusters": [],
+        "statePolicies": [],
+        "koreanCases": [
+          "롯데웰푸드(하브모어) 아마다바드 아이스크림 공장"
+        ],
+        "sources": [
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
           }
         ]
       }
     },
-    "tamil-nadu": {},
-    "andhra-pradesh": {},
-    "maharashtra": {},
-    "karnataka": {},
-    "uttar-pradesh": {},
-    "telangana": {},
-    "haryana": {}
+    "tamil-nadu": {
+      "common": {
+        "clusters": [],
+        "statePolicies": [
+          "TN Industrial Policy 2021 (투자 보조금·SGST 환급 선택)",
+          "Guidance TN 단일창구"
+        ],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "타밀나두 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://investingintamilnadu.com"
+          }
+        ]
+      },
+      "auto": {
+        "clusters": [
+          "첸나이 자동차 클러스터 (스리페룸부두르·오라가담, 인도 자동차·부품 생산 약 35%)",
+          "호수르 자동차 거점 (TVS·아쇼크 레이랜드)"
+        ],
+        "statePolicies": [
+          "TN Electric Vehicles Policy 2023"
+        ],
+        "koreanCases": [
+          "현대자동차 첸나이 제1·2공장 (승용차·엔진, 연 약 82만 대)",
+          "현대모비스·현대트랜시스·현대위아·HL만도 첸나이 부품 공장"
+        ],
+        "sources": [
+          {
+            "label": "Invest India 「타밀나두 주 프로필」",
+            "url": "https://www.investindia.gov.in/state/tamil-nadu"
+          },
+          {
+            "label": "India Briefing 「Sriperumbudur 산업 회랑」",
+            "url": "https://www.india-briefing.com/news/sriperumbudur-industrial-corridor-investment-guide-42723.html/"
+          },
+          {
+            "label": "타밀나두 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://investingintamilnadu.com"
+          },
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "electronics": {
+        "clusters": [
+          "스리페룸부두르 전자 제조 회랑 (폭스콘·페가트론·타타 일렉트로닉스)"
+        ],
+        "statePolicies": [
+          "TN Electronics Hardware Manufacturing Policy 2020"
+        ],
+        "koreanCases": [
+          "삼성전자 스리페룸부두르 가전 공장 (TV·냉장고·세탁기·에어컨)"
+        ],
+        "sources": [
+          {
+            "label": "Invest India 「타밀나두 주 프로필」",
+            "url": "https://www.investindia.gov.in/state/tamil-nadu"
+          },
+          {
+            "label": "India Briefing 「Sriperumbudur 산업 회랑」",
+            "url": "https://www.india-briefing.com/news/sriperumbudur-industrial-corridor-investment-guide-42723.html/"
+          },
+          {
+            "label": "타밀나두 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://investingintamilnadu.com"
+          },
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "textile": {
+        "clusters": [
+          "티루푸르 니트웨어·코임바토르 섬유 클러스터 (기성복·면사 수출 1위 주)"
+        ],
+        "statePolicies": [],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "Invest India 「타밀나두 주 프로필」",
+            "url": "https://www.investindia.gov.in/state/tamil-nadu"
+          }
+        ]
+      },
+      "shipbuilding": {
+        "clusters": [],
+        "statePolicies": [],
+        "koreanCases": [
+          "HD현대 투투쿠디 신규 조선소 (계획·검토)"
+        ],
+        "sources": [
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "food": {
+        "clusters": [],
+        "statePolicies": [],
+        "koreanCases": [
+          "롯데 인디아 첸나이 인근 제과 공장 (초코파이 등)"
+        ],
+        "sources": [
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "construction": {
+        "clusters": [],
+        "statePolicies": [],
+        "koreanCases": [
+          "두산밥캣 첸나이 굼미디푼디 공장 (백호로더·미니굴착기 등 건설장비)"
+        ],
+        "sources": [
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      }
+    },
+    "andhra-pradesh": {
+      "common": {
+        "clusters": [],
+        "statePolicies": [
+          "AP Industrial Development Policy 2024-29 (자본 보조금·Net SGST 환급)",
+          "AP Single Desk 단일창구"
+        ],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "안드라 프라데시 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://apiic.in"
+          }
+        ]
+      },
+      "auto": {
+        "clusters": [
+          "아난타푸르(페누콘다) 자동차 클러스터 (기아 공장 중심)"
+        ],
+        "statePolicies": [
+          "AP Integrated Clean Energy Policy 2024 (EV 포함)"
+        ],
+        "koreanCases": [
+          "기아 인디아 페누콘다 공장 (연 30만 대)",
+          "현대트랜시스 아난타푸르 변속기 공장"
+        ],
+        "sources": [
+          {
+            "label": "Invest India 「안드라 프라데시 주 프로필」",
+            "url": "https://www.investindia.gov.in/state/andhra-pradesh"
+          },
+          {
+            "label": "Deccan Chronicle 「AP 23개 산업 클러스터」",
+            "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-developing-23-sector-specific-clusters-to-drive-industrial-growth-lokesh-1990625"
+          },
+          {
+            "label": "안드라 프라데시 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://apiic.in"
+          },
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "electronics": {
+        "clusters": [
+          "스리시티·티루파티 전자 제조 클러스터 (에어컨 등 가전 집적)"
+        ],
+        "statePolicies": [
+          "AP Electronics Component Manufacturing Policy 2024-29"
+        ],
+        "koreanCases": [
+          "LG전자 스리시티 제3공장 (에어컨·냉장고·세탁기, 건설 중)"
+        ],
+        "sources": [
+          {
+            "label": "Invest India 「안드라 프라데시 주 프로필」",
+            "url": "https://www.investindia.gov.in/state/andhra-pradesh"
+          },
+          {
+            "label": "Deccan Chronicle 「AP 23개 산업 클러스터」",
+            "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-developing-23-sector-specific-clusters-to-drive-industrial-growth-lokesh-1990625"
+          },
+          {
+            "label": "안드라 프라데시 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://apiic.in"
+          },
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "chemical": {
+        "clusters": [],
+        "statePolicies": [],
+        "koreanCases": [
+          "LG화학 스리시티 엔지니어링플라스틱 공장 (ABS 컴파운드)"
+        ],
+        "sources": [
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "other": {
+        "clusters": [
+          "자와할랄 네루 파마시티 (비사카파트남, 제약 클러스터)"
+        ],
+        "statePolicies": [],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "Invest India 「안드라 프라데시 주 프로필」",
+            "url": "https://www.investindia.gov.in/state/andhra-pradesh"
+          },
+          {
+            "label": "Deccan Chronicle 「AP 23개 산업 클러스터」",
+            "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-developing-23-sector-specific-clusters-to-drive-industrial-growth-lokesh-1990625"
+          }
+        ]
+      }
+    },
+    "maharashtra": {
+      "common": {
+        "clusters": [
+          "AURIC 아우랑가바드 산업도시 (델리-뭄바이 산업회랑, 약 1만 에이커)"
+        ],
+        "statePolicies": [
+          "Package Scheme of Incentives 2019 (산업진흥보조금)",
+          "MAITRI 단일창구"
+        ],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "NICDC 「AURIC(셴드라·비드킨 산업지구)」",
+            "url": "https://nicdc.in/index.php/delhi-mumbai-industrial-corridor-dmic/shendra-bidkin-industrial-area-maharashtra.html"
+          },
+          {
+            "label": "마하라슈트라 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://maitri.maharashtra.gov.in"
+          }
+        ]
+      },
+      "auto": {
+        "clusters": [
+          "푸네 차칸·란잔가온·탈레가온 자동차 벨트 (타타·마힌드라·바자즈 등)",
+          "나시크·아우랑가바드·나그푸르 자동차 거점"
+        ],
+        "statePolicies": [
+          "Maharashtra EV Policy 2025"
+        ],
+        "koreanCases": [
+          "현대자동차 탈레가온 공장 (옛 GM, 1단계 연 17만 대)",
+          "현대차 제3공장 후보지 차트라파티 삼바지나가르 (계획·검토)"
+        ],
+        "sources": [
+          {
+            "label": "Invest India 「마하라슈트라 주 프로필」",
+            "url": "https://www.investindia.gov.in/state/maharashtra"
+          },
+          {
+            "label": "마하라슈트라 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://maitri.maharashtra.gov.in"
+          },
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "electronics": {
+        "clusters": [
+          "마하라슈트라 전자(ESDM) 제조 — 인도 생산 약 20%"
+        ],
+        "statePolicies": [
+          "Maharashtra Electronics Policy 2016"
+        ],
+        "koreanCases": [
+          "LG전자 란잔가온 공장 (푸네)",
+          "플렉트그룹(삼성전자 자회사) 푸네 데이터센터 냉각장비 공장"
+        ],
+        "sources": [
+          {
+            "label": "Invest India 「마하라슈트라 주 프로필」",
+            "url": "https://www.investindia.gov.in/state/maharashtra"
+          },
+          {
+            "label": "마하라슈트라 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://maitri.maharashtra.gov.in"
+          },
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "finance": {
+        "clusters": [
+          "뭄바이 — 인도 금융 수도 (주요 증권·상품거래소, 대기업 본사)"
+        ],
+        "statePolicies": [],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "Invest India 「마하라슈트라 주 프로필」",
+            "url": "https://www.investindia.gov.in/state/maharashtra"
+          }
+        ]
+      },
+      "it": {
+        "clusters": [],
+        "statePolicies": [
+          "Maharashtra IT/ITeS Policy 2023"
+        ],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "Invest India 「마하라슈트라 주 프로필」",
+            "url": "https://www.investindia.gov.in/state/maharashtra"
+          }
+        ]
+      },
+      "textile": {
+        "clusters": [],
+        "statePolicies": [],
+        "koreanCases": [
+          "효성 AURIC 스판덱스 공장 (연 1.8만 t)"
+        ],
+        "sources": [
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "food": {
+        "clusters": [],
+        "statePolicies": [],
+        "koreanCases": [
+          "롯데웰푸드(하브모어) 탈레가온 아이스크림 공장"
+        ],
+        "sources": [
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "construction": {
+        "clusters": [],
+        "statePolicies": [],
+        "koreanCases": [
+          "HD현대건설기계 차칸 공장 (굴착기·브레이커·지게차)"
+        ],
+        "sources": [
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      }
+    },
+    "karnataka": {
+      "common": {
+        "clusters": [],
+        "statePolicies": [
+          "Karnataka Industrial Policy 2025-30 (투자 보조금 위주)",
+          "Udyog Mitra 단일창구"
+        ],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "카르나타카 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://www.investkarnataka.co.in"
+          }
+        ]
+      },
+      "it": {
+        "clusters": [
+          "벵갈루루 IT 클러스터 (인도 IT 중심, 세계 4위권 기술 클러스터)"
+        ],
+        "statePolicies": [],
+        "koreanCases": [
+          "삼성전자 SRI-B 연구소 (벵갈루루, 해외 최대 R&D)",
+          "LG소프트인디아 벵갈루루 연구소"
+        ],
+        "sources": [
+          {
+            "label": "Invest India 「카르나타카 주 프로필」",
+            "url": "https://www.investindia.gov.in/state/karnataka"
+          },
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "electronics": {
+        "clusters": [],
+        "statePolicies": [
+          "Karnataka ESDM Policy"
+        ],
+        "koreanCases": [
+          "삼성반도체 SSIR 연구소 (반도체 설계 R&D)"
+        ],
+        "sources": [
+          {
+            "label": "카르나타카 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://www.investkarnataka.co.in"
+          },
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "auto": {
+        "clusters": [],
+        "statePolicies": [
+          "Karnataka EV & Energy Storage Policy"
+        ],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "카르나타카 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://www.investkarnataka.co.in"
+          }
+        ]
+      },
+      "other": {
+        "clusters": [
+          "벵갈루루 공항 인근 항공우주·방산 단지 (항공우주 SEZ 252에이커)"
+        ],
+        "statePolicies": [],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "Invest Karnataka 「항공우주·방산」",
+            "url": "https://investkarnataka.co.in/sectors/aerospace-and-defence"
+          }
+        ]
+      }
+    },
+    "uttar-pradesh": {
+      "common": {
+        "clusters": [],
+        "statePolicies": [
+          "UP Industrial Investment & Employment Promotion Policy 2022 (자본 보조금)",
+          "Nivesh Mitra 단일창구"
+        ],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "우타르 프라데시 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://niveshmitra.up.nic.in"
+          }
+        ]
+      },
+      "electronics": {
+        "clusters": [
+          "노이다·그레이터노이다 휴대폰·전자 제조 클러스터 (삼성·오포·비보)",
+          "제와르(YEIDA) 반도체 부지 — HCL·폭스콘 OSAT 승인 (2025.5)"
+        ],
+        "statePolicies": [
+          "UP Semiconductor Policy 2024",
+          "UP Electronics Component Manufacturing Policy 2025"
+        ],
+        "koreanCases": [
+          "삼성전자 노이다 공장 (스마트폰·태블릿 등)",
+          "삼성디스플레이 노이다 OLED 모듈 공장",
+          "LG전자 그레이터노이다 공장"
+        ],
+        "sources": [
+          {
+            "label": "Invest UP 「반도체」",
+            "url": "https://invest.up.gov.in/semiconductor-sector/"
+          },
+          {
+            "label": "Nivesh Mitra 「ESDM」",
+            "url": "https://niveshmitra.up.nic.in/ElectronicSector.aspx"
+          },
+          {
+            "label": "우타르 프라데시 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://niveshmitra.up.nic.in"
+          },
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "auto": {
+        "clusters": [],
+        "statePolicies": [
+          "UP EV Manufacturing & Mobility Policy 2022"
+        ],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "우타르 프라데시 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://niveshmitra.up.nic.in"
+          }
+        ]
+      }
+    },
+    "telangana": {
+      "common": {
+        "clusters": [],
+        "statePolicies": [
+          "TS-iPASS 단일창구",
+          "T-IDEA (투자 보조금·SGST 환급)"
+        ],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "텔랑가나 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://invest.telangana.gov.in"
+          }
+        ]
+      },
+      "it": {
+        "clusters": [
+          "하이데라바드 HITEC City·사이버라바드 IT 단지 (인도 2위 IT 수출)"
+        ],
+        "statePolicies": [],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "India Briefing 「하이데라바드 IT·제약」",
+            "url": "https://www.india-briefing.com/news/investing-in-hyderabad-it-and-pharmaceutical-industries-32393.html"
+          }
+        ]
+      },
+      "other": {
+        "clusters": [
+          "게놈밸리 (바이오·제약 200개사+)",
+          "그린 파마시티·의료기기 파크"
+        ],
+        "statePolicies": [
+          "Telangana Life Sciences Policy 2026-30"
+        ],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "Invest India 「텔랑가나 주 프로필」",
+            "url": "https://www.investindia.gov.in/state/telangana"
+          },
+          {
+            "label": "Deccan Herald 「텔랑가나 생명과학 정책」",
+            "url": "https://www.deccanherald.com/india/telangana/telangana-sets-sights-on-25-billion-life-sciences-investments-unveils-new-policy-in-davos-3869816"
+          }
+        ]
+      },
+      "electronics": {
+        "clusters": [],
+        "statePolicies": [
+          "Telangana Electronics Policy"
+        ],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "텔랑가나 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://invest.telangana.gov.in"
+          }
+        ]
+      },
+      "auto": {
+        "clusters": [],
+        "statePolicies": [
+          "Telangana EV & Energy Storage Policy 2020-30"
+        ],
+        "koreanCases": [
+          "현대차 인도 연구법인(HMIE) 하이데라바드 연구소 (차량 R&D)"
+        ],
+        "sources": [
+          {
+            "label": "텔랑가나 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://invest.telangana.gov.in"
+          },
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      }
+    },
+    "haryana": {
+      "common": {
+        "clusters": [],
+        "statePolicies": [
+          "Haryana Enterprises & Employment Policy 2020 (자본 보조금·Net SGST 환급)",
+          "HEPC 단일창구"
+        ],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "하리아나 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://investharyana.in"
+          }
+        ]
+      },
+      "auto": {
+        "clusters": [
+          "구루그람·마네사르·바왈 자동차 벨트 (마루티 스즈키·히어로 모토코프)",
+          "IMT 카르코다 (마루티 제3공장)"
+        ],
+        "statePolicies": [
+          "Haryana EV Policy 2022"
+        ],
+        "koreanCases": [
+          "현대자동차 인도법인 본사 (구루그람)"
+        ],
+        "sources": [
+          {
+            "label": "PIB 「하리아나 팩트시트」",
+            "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150316"
+          },
+          {
+            "label": "India Briefing 「하리아나 투자 프로필」",
+            "url": "https://www.india-briefing.com/news/haryana-india-investment-profile-economy-policies-29966.html/"
+          },
+          {
+            "label": "하리아나 투자 포털 (정책 이름, 검증 전)",
+            "url": "https://investharyana.in"
+          },
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "it": {
+        "clusters": [
+          "구루그람 IT·서비스 거점"
+        ],
+        "statePolicies": [],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "India Briefing 「하리아나 투자 프로필」",
+            "url": "https://www.india-briefing.com/news/haryana-india-investment-profile-economy-policies-29966.html/"
+          }
+        ]
+      },
+      "finance": {
+        "clusters": [
+          "구루그람 금융 서비스 거점"
+        ],
+        "statePolicies": [],
+        "koreanCases": [],
+        "sources": [
+          {
+            "label": "India Briefing 「하리아나 투자 프로필」",
+            "url": "https://www.india-briefing.com/news/haryana-india-investment-profile-economy-policies-29966.html/"
+          }
+        ]
+      },
+      "food": {
+        "clusters": [],
+        "statePolicies": [],
+        "koreanCases": [
+          "롯데웰푸드 로탁 공장 (제과·빼빼로)"
+        ],
+        "sources": [
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      },
+      "electronics": {
+        "clusters": [],
+        "statePolicies": [],
+        "koreanCases": [
+          "삼성전자 인도 본사 (구루그람)"
+        ],
+        "sources": [
+          {
+            "label": "한국 기업 인도 진출 현황 (2026.9 정리, 언론·기업 공시 기준)",
+            "url": ""
+          }
+        ]
+      }
+    }
   }
 }

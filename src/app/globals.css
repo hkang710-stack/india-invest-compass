@@ -612,6 +612,7 @@ b.b, .vs-legend .b { color: var(--vb); }
 .dx-kind { font-size: 0.75rem; color: var(--accent); background: var(--accent-soft); border-radius: 5px; padding: 1px 6px; margin-right: 2px; white-space: nowrap; }
 .dx-src { font-size: 0.75rem; margin-left: 4px; color: var(--accent); white-space: nowrap; }
 .dx-src.pending { color: var(--saffron); }
+.dx-src.plain { color: var(--muted); }
 .dx-empty { margin: 0; color: var(--muted); font-size: 0.92rem; }
 .dx-note { margin: 14px 0 0; font-size: 0.75rem; color: var(--muted); }
 .dx-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
