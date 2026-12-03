@@ -1,3 +1,4 @@
+import Fold from "@/components/Fold";
 import KotraNews from "@/components/KotraNews";
 import MapExplorer from "@/components/MapExplorer";
 import { loadCompassData } from "@/lib/data";
@@ -14,7 +15,7 @@ export default function Home() {
     <main className="page home">
       <header className="hero compact">
         <h1>인도 투자 지도</h1>
-        <p className="lead">주 위에 마우스를 올리면 요약이, 클릭하거나 위 검색창에서 찾으면 상세 정보가 나옵니다.</p>
+        <p className="lead">주를 클릭하면 상세 정보로 이동합니다.</p>
       </header>
 
       <MapExplorer
@@ -27,10 +28,13 @@ export default function Home() {
       <KotraNews store={loadKotra()} first={8} />
 
       <footer className="foot">
-        <p>
-          <b>데이터 상태: {data.meta.status}</b> (v{data.meta.version}, {data.meta.updatedAt}) · 한국 기업 거점:{" "}
-          {data.koreanSitesSource} · 미국 기업 거점: {data.usSitesSource}
-        </p>
+        <Fold label={`데이터 기준 · ${data.meta.updatedAt}`}>
+          <p>
+            <b>데이터 상태: {data.meta.status}</b> (v{data.meta.version})
+          </p>
+          <p>한국 기업 거점: {data.koreanSitesSource}</p>
+          <p>미국 기업 거점: {data.usSitesSource}</p>
+        </Fold>
       </footer>
     </main>
   );

@@ -316,7 +316,6 @@ export default function MapExplorer({
                   <p className="tip-name">
                     {tipCard.nameKo} <span>{tipCard.nameEn}</span>
                   </p>
-                  <p className="tip-summary">{tipCard.summary}</p>
                   <dl>
                     <dt>주도</dt>
                     <dd>{tipCard.capital}</dd>
@@ -330,10 +329,8 @@ export default function MapExplorer({
                     <dd>
                       운영 거점 {tipCard.usSiteCount}곳 · 클러스터 {tipCard.usScore}점
                     </dd>
-                    <dt>최근 뉴스</dt>
-                    <dd>{tipCard.newsCount}건 (30일)</dd>
                   </dl>
-                  <p className="tip-cta">클릭하면 상세 정보로 이동</p>
+                  <p className="tip-cta">클릭 → 상세 정보</p>
                 </>
               ) : (
                 <>
@@ -366,9 +363,12 @@ export default function MapExplorer({
                 </span>
               </label>
             ))}
-            <small className="pin-note">
-              ● 한국 · ◆ 미국 · 색은 상태(초록 가동, 주황 건설·계획, 파랑 본사·R&amp;D, 회색 중단) · 숫자는 모인 거점 수
-            </small>
+            <details className="fold pin-note">
+              <summary>범례</summary>
+              <div className="fold-body">
+                ● 한국 · ◆ 미국 · 초록 가동 · 주황 건설·계획 · 파랑 본사·R&amp;D · 회색 중단 · 숫자는 모인 거점 수
+              </div>
+            </details>
           </div>
         </div>
 
@@ -398,7 +398,7 @@ export default function MapExplorer({
               </li>
             ))}
           </ul>
-          <p className="side-note">숫자는 운영 중인 한국·미국 기업 거점 수</p>
+          <p className="side-note">운영 중인 기업 거점 수</p>
 
           <Link href="/recommend" className="cta">
             산업·조건으로 주 추천받기 →

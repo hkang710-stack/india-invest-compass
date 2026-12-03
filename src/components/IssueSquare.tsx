@@ -26,14 +26,13 @@ export default function IssueSquare({
         <b>{TONE[issue.tone]}</b> · {issue.category}
       </span>
       <span className="sq-title">{issue.title}</span>
-      <span className="sq-summary">{issue.summary}</span>
       <span className="sq-impact">
         <b>시사점</b> {issue.impact}
       </span>
       <span className="sq-foot">
         <span className="sq-state">{stateName}</span>
         <span>
-          {kstDay(issue.date)} · 원문 {issue.sources.length}건 · 자세히 ↓
+          {kstDay(issue.date)} · 자세히 ↓
         </span>
       </span>
     </a>

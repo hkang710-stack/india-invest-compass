@@ -38,7 +38,6 @@ export default function RankingList({ ranked }: { ranked: RankedState[] }) {
           </li>
         ))}
       </ol>
-      <p className="muted hint">각 주를 누르면 항목별 점수와 근거가 펼쳐집니다.</p>
     </section>
   );
 }

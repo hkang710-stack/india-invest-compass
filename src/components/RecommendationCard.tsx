@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { RankedState } from "@/lib/types";
+import Fold from "./Fold";
 import ScoreBar from "./ScoreBar";
 
 const ACTIVE = new Set(["가동", "건설 중", "본사·R&D"]);
@@ -49,33 +50,35 @@ export default function RecommendationCard({ top }: { top: RankedState }) {
         ))}
       </ul>
 
-      <h3>현지 한국 기업 거점 {activeSites.length > 0 && <small>({activeSites.length}곳 운영 중)</small>}</h3>
-      {activeSites.length === 0 ? (
-        <p className="muted">운영 중인 한국 기업 거점이 아직 없습니다 — 선점 기회이자 리스크입니다.</p>
-      ) : (
-        <ul className="sites">
-          {activeSites.slice(0, 6).map((s, i) => (
-            <li key={i}>
-              <b>{s.company}</b> {s.site} <span className="muted">· {s.product}</span>
-            </li>
-          ))}
-          {activeSites.length > 6 && <li className="muted">외 {activeSites.length - 6}곳</li>}
-        </ul>
-      )}
+      <Fold label={`현지 한국 기업 ${activeSites.length}곳 · 미국 기업 ${activeUs.length}곳 보기`}>
+        <h3>한국 기업 거점</h3>
+        {activeSites.length === 0 ? (
+          <p className="muted">운영 중인 거점 없음</p>
+        ) : (
+          <ul className="sites">
+            {activeSites.slice(0, 6).map((s, i) => (
+              <li key={i}>
+                <b>{s.company}</b> {s.site} <span className="muted">· {s.product}</span>
+              </li>
+            ))}
+            {activeSites.length > 6 && <li className="muted">외 {activeSites.length - 6}곳</li>}
+          </ul>
+        )}
 
-      <h3>현지 미국 기업 거점 {activeUs.length > 0 && <small>({activeUs.length}곳 운영 중)</small>}</h3>
-      {activeUs.length === 0 ? (
-        <p className="muted">운영 중인 미국 기업 거점이 조사되지 않았습니다.</p>
-      ) : (
-        <ul className="sites">
-          {activeUs.slice(0, 6).map((s, i) => (
-            <li key={i}>
-              <b>{s.company}</b> {s.site} <span className="muted">· {s.product}</span>
-            </li>
-          ))}
-          {activeUs.length > 6 && <li className="muted">외 {activeUs.length - 6}곳</li>}
-        </ul>
-      )}
+        <h3>미국 기업 거점</h3>
+        {activeUs.length === 0 ? (
+          <p className="muted">운영 중인 거점 없음</p>
+        ) : (
+          <ul className="sites">
+            {activeUs.slice(0, 6).map((s, i) => (
+              <li key={i}>
+                <b>{s.company}</b> {s.site} <span className="muted">· {s.product}</span>
+              </li>
+            ))}
+            {activeUs.length > 6 && <li className="muted">외 {activeUs.length - 6}곳</li>}
+          </ul>
+        )}
+      </Fold>
     </article>
   );
 }

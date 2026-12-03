@@ -1,6 +1,6 @@
 import { kstDay, type NewsItem } from "@/lib/news";
 
-const FIRST = 12;
+const FIRST = 5;
 
 function Group({ items }: { items: NewsItem[] }) {
   const days: [string, NewsItem[]][] = [];

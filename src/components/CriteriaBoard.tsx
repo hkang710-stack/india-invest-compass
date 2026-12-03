@@ -1,5 +1,6 @@
 import type { Criterion, CriterionId } from "@/lib/types";
 import type { Evidence } from "@/lib/metrics";
+import Fold from "./Fold";
 
 interface Props {
   stateName: string;
@@ -19,14 +20,14 @@ export default function CriteriaBoard({ stateName, criteria, evidence, formula, 
           <p className="eyebrow">투자 환경</p>
           <h2 id="criteria-title">{stateName} 항목별 평가</h2>
           <p className="muted">
-            비교 대상 {total}개 주의 공식 통계를 기준으로 {floor}~100점으로 환산했습니다.
+            {total}개 주 공식 통계 기준 · {floor}~100점
           </p>
         </div>
       </header>
 
-      <p className="cb-formula">
-        <span>산출 방식</span> {formula}
-      </p>
+      <Fold label="점수 산출 방식" className="cb-how">
+        <p className="cb-formula">{formula}</p>
+      </Fold>
 
       <div className="cb-grid">
         {criteria.map((c) => {
@@ -47,6 +48,9 @@ export default function CriteriaBoard({ stateName, criteria, evidence, formula, 
               </span>
               <p className="cb-metric">{e.metric}</p>
               <p className="cb-value">{e.value}</p>
+              {e.flag && <em className="cb-flag">⚠ {e.flag}</em>}
+
+              <Fold label={e.checklist ? "체크리스트·근거 보기" : "근거 보기"}>
               <p className="cb-detail">{e.detail}</p>
 
               {e.checklist && (
@@ -80,8 +84,8 @@ export default function CriteriaBoard({ stateName, criteria, evidence, formula, 
                     주 정부 투자 포털 ↗
                   </a>
                 )}
-                {e.flag && <em className="cb-flag">⚠ {e.flag}</em>}
               </footer>
+              </Fold>
             </article>
           );
         })}

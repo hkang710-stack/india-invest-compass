@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import Fold from "./Fold";
 import {
   diagnose,
   type CentralPolicy,
@@ -163,7 +164,7 @@ export default function IndustryDiagnosis({
       <section className="card dx">
         <h2 className="section-title">내 산업 진단하기</h2>
         <p className="dx-lead">
-          몇 가지 질문에 답하면, {stateName}주에서 당신의 산업이 어떤 유형인지 알려 드려요.
+          질문에 답하면 {stateName}주와 내 산업의 궁합을 알려 드려요.
         </p>
         <p className="muted dx-meta">질문 {total}개 · 1분</p>
         <button type="button" className="cta dx-start" onClick={() => setStep(0)}>
@@ -235,8 +236,7 @@ export default function IndustryDiagnosis({
         </ul>
       </div>
 
-      <div className="dx-block">
-        <h3>{stateName}주는 이런 곳입니다</h3>
+      <Fold className="dx-block" label={`${stateName}주는 이런 곳입니다`}>
         {se && se.clusters.length + se.statePolicies.length > 0 ? (
           <ul className="dx-list">
             {se.clusters.map((c) => (
@@ -267,10 +267,9 @@ export default function IndustryDiagnosis({
             ))}
           </ul>
         )}
-      </div>
+      </Fold>
 
-      <div className="dx-block">
-        <h3>중앙정부 정책</h3>
+      <Fold className="dx-block" label="중앙정부 정책">
         {result.centralPolicies.length ? (
           <ul className="dx-list">
             {result.centralPolicies.map((p) => (
@@ -283,11 +282,10 @@ export default function IndustryDiagnosis({
         ) : (
           <p className="dx-empty">이 산업에 걸린 중앙정부 정책은 아직 정리되지 않았어요.</p>
         )}
-      </div>
+      </Fold>
 
       {se && se.koreanCases.length > 0 && (
-        <div className="dx-block">
-          <h3>비슷한 한국 기업 사례</h3>
+        <Fold className="dx-block" label="비슷한 한국 기업 사례">
           <ul className="dx-list">
             {se.koreanCases.map((k) => (
               <li key={k}>
@@ -295,7 +293,7 @@ export default function IndustryDiagnosis({
               </li>
             ))}
           </ul>
-        </div>
+        </Fold>
       )}
 
       {result.checks.length > 0 && (

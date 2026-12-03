@@ -623,3 +623,42 @@ b.b, .vs-legend .b { color: var(--vb); }
   .dx-retry { flex: 1 1 100%; }
 }
 .dx-compare .cta.inline { margin-top: 0; }
+
+/* ---------- 펼치기 토글 (Fold) ---------- */
+.fold { margin-top: 6px; }
+.fold > summary {
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+  user-select: none;
+}
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.15s;
+}
+.fold[open] > summary::before { transform: rotate(45deg); }
+.fold > summary:hover { text-decoration: underline; }
+.fold > summary:focus-visible { outline: 2px solid var(--saffron); outline-offset: 2px; border-radius: 4px; }
+.fold-body { margin-top: 8px; display: flex; flex-direction: column; gap: 6px; }
+.cb-how { margin: 4px 0 16px; }
+.cb-how .cb-formula { margin: 0; }
+.cb-item .fold { margin-top: 4px; }
+.dx-block.fold > summary { font-size: 0.98rem; color: var(--text); }
+.dx-block.fold[open] > summary { color: var(--accent); }
+.foot .fold > summary { color: var(--muted); font-weight: 500; font-size: 0.8rem; }
+.pin-note.fold { flex-basis: 100%; }
+.pin-note.fold > summary { font-size: 0.78rem; color: var(--muted); }
+.pin-note .fold-body { font-size: 0.76rem; color: var(--muted); }
+.top .fold { margin-top: 14px; }
+.top .fold h3 { margin: 4px 0; }

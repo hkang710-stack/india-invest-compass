@@ -103,7 +103,7 @@ export default async function StatePage({ params }: PageProps<"/states/[id]">) {
         </section>
       </div>
 
-      <KotraNews store={loadKotra()} stateItems={kotraForState(state.id)} stateName={state.nameKo} first={5} />
+      <KotraNews store={loadKotra()} stateItems={kotraForState(state.id)} stateName={state.nameKo} first={3} />
 
       <NewsList items={newsForState(state.id)} retentionDays={news.retentionDays} updatedAt={news.updatedAt} />
 

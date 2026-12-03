@@ -53,7 +53,7 @@ export default function Compass({ data }: { data: CompassData }) {
             ))}
           </div>
           <button type="button" className="link" onClick={() => setSelected(suggested)}>
-            이 산업에서 흔히 중요한 조건으로 맞추기
+            추천 조건으로 맞추기
           </button>
         </fieldset>
 

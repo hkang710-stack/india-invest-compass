@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { IssueStore } from "@/lib/issues";
 import { kstDay } from "@/lib/news";
 import type { StateCard } from "@/lib/types";
+import Fold from "./Fold";
 
 const TONE = { chance: "기회", risk: "주의" } as const;
 
@@ -23,8 +24,8 @@ export default function IssueBoard({
           중요한 이슈
         </h2>
         <p className="muted">
-          {store.period} 뉴스 요약
-          {store.basedOn && <> · {kstDay(store.basedOn)} 수집분 기준</>} · 이슈에 마우스를 올리면 지도에 표시됩니다
+          {store.period}
+          {store.basedOn && <> · {kstDay(store.basedOn)} 기준</>}
         </p>
       </header>
 
@@ -43,7 +44,6 @@ export default function IssueBoard({
               <span>{kstDay(iss.date)}</span>
             </p>
             <h3>{iss.title}</h3>
-            <p className="issue-summary">{iss.summary}</p>
             <p className="issue-impact">
               <b>시사점</b> {iss.impact}
             </p>
@@ -54,8 +54,8 @@ export default function IssueBoard({
                 </Link>
               ))}
             </p>
-            <details className="issue-src">
-              <summary>원문 {iss.sources.length}건</summary>
+            <Fold label={`요약·원문 ${iss.sources.length}건`} className="issue-src">
+              <p className="issue-summary">{iss.summary}</p>
               <ul>
                 {iss.sources.map((s) => (
                   <li key={s.url}>
@@ -66,7 +66,7 @@ export default function IssueBoard({
                   </li>
                 ))}
               </ul>
-            </details>
+            </Fold>
           </li>
         ))}
       </ul>
