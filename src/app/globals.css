@@ -662,3 +662,47 @@ b.b, .vs-legend .b { color: var(--vb); }
 .pin-note .fold-body { font-size: 0.76rem; color: var(--muted); }
 .top .fold { margin-top: 14px; }
 .top .fold h3 { margin: 4px 0; }
+
+/* ---------- 진출러 (막대 인간 캐릭터) ---------- */
+:root { --stk-yellow: #d9a520; }
+@media (prefers-color-scheme: dark) { :root { --stk-yellow: #f2c94c; } }
+.stk { display: block; color: var(--text); overflow: visible; }
+.stk .stk-g { fill: var(--accent); }
+.stk .stk-y { fill: var(--stk-yellow); }
+.stk .stk-n { fill: var(--muted); }
+.stk .stk-bg { fill: var(--surface); }
+.stk .stk-dot { fill: currentColor; stroke: none; }
+.stk .stk-nostroke { stroke: none; }
+.stk .stk-dash { stroke: var(--muted); stroke-dasharray: 6 5; stroke-width: 2; }
+.stk .stk-ground { stroke: var(--line); }
+.stk.muted { color: var(--muted); opacity: 0.55; }
+.stk.muted .stk-sil { fill: var(--track); }
+.stk.muted .stk-dot { fill: var(--muted); }
+.stk-hero { display: grid; justify-items: center; gap: 4px; margin: 6px 0 8px; }
+.stk-cap { margin: 0; color: var(--muted); font-size: 0.92rem; text-align: center; }
+.stk-pop { animation: stk-pop 0.4s cubic-bezier(.3, 1.5, .6, 1) both; }
+@keyframes stk-pop {
+  0% { transform: translateY(14px) scale(.94); opacity: 0; }
+  60% { transform: translateY(-8px); opacity: 1; }
+  100% { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) { .stk-pop { animation: none; } }
+
+.stk-sum { margin: 8px 0 0; font-size: 0.88rem; }
+.stk-grid {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px;
+}
+@media (max-width: 560px) { .stk-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; } }
+.stk-card { display: grid; justify-items: center; align-content: start; gap: 8px; padding: 16px 14px; text-align: center; }
+.stk-card.me { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+.stk-card .dx-badge { justify-self: center; }
+.stk-card-head { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center; }
+.stk-name { font-weight: 700; color: var(--text); text-decoration: none; }
+.stk-name:hover { color: var(--accent); }
+.stk-me { font-size: 0.72rem; color: var(--accent); background: var(--accent-soft); border-radius: 5px; padding: 1px 6px; }
+.stk-reason { margin: 0; font-size: 0.85rem; line-height: 1.5; color: var(--muted); word-break: keep-all; overflow-wrap: anywhere; }
+.stk-card .dx-src { margin-left: 0; white-space: normal; }
+.stk-back { margin-top: 16px; }
+.stk-back .dx-retry { display: inline-block; text-decoration: none; }
+@media (max-width: 560px) { .stk-card { padding: 12px 8px; } .stk-reason { font-size: 0.8rem; } }

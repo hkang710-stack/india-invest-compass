@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import Fold from "./Fold";
+import Stickman from "./stickman/Stickman";
 import {
   diagnose,
   type CentralPolicy,
@@ -133,12 +134,14 @@ function Sources({ sources }: { sources: Source[] }) {
 }
 
 export default function IndustryDiagnosis({
+  stateId,
   stateName,
   stateData,
   industries,
   policies,
   compareHref,
 }: {
+  stateId: string;
   stateName: string;
   stateData: StateIndustryData | undefined;
   industries: DiagnosisIndustry[];
@@ -217,12 +220,23 @@ export default function IndustryDiagnosis({
   const industryLabel = industries.find((i) => i.id === answers.industry)?.label ?? "";
   const se = result.stateEntry;
   const ce = result.commonEntry;
+  const charactersHref = `/characters?${new URLSearchParams({ from: stateId, ...(answers as Record<string, string>) })}`;
 
   return (
     <section className="card dx dx-result">
       <p className="dx-for muted">
         {stateName}주 · {industryLabel}
       </p>
+      <div className="stk-hero">
+        <Stickman
+          verdict={result.type}
+          industry={answers.industry}
+          size={200}
+          className="stk-pop"
+          label={`진출러: ${info.badge}, ${industryLabel}`}
+        />
+        <p className="stk-cap">{stateName}주에서 당신의 사업은 이런 모습이에요</p>
+      </div>
       <span className={`dx-badge ${result.type}`}>{info.badge}</span>
       <h2 className="dx-title">{info.title(stateName)}</h2>
       <p className="dx-line">{info.line}</p>
@@ -310,6 +324,9 @@ export default function IndustryDiagnosis({
       <p className="dx-note">참고용 진단이며, 실제 진출 전에는 KOTRA 등 전문기관과 상담하세요.</p>
 
       <div className="dx-actions">
+        <Link href={charactersHref} className="cta">
+          캐릭터로 다른 주 비교하기
+        </Link>
         <Link href={compareHref} className="cta">
           다른 주와 비교해보시겠어요?
         </Link>

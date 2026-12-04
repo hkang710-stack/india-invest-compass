@@ -87,6 +87,7 @@ export default async function StatePage({ params }: PageProps<"/states/[id]">) {
 
       <div className="detail-grid one">
         <IndustryDiagnosis
+          stateId={state.id}
           stateName={state.nameKo}
           stateData={stateIndustry[state.id]}
           industries={centralPolicies.industries}
