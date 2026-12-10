@@ -430,6 +430,21 @@ a { color: var(--accent); }
 }
 .gsearch-clear:hover { background: var(--track); }
 .gsearch .results-list { border-radius: 18px; }
+.ask-row {
+  display: flex; flex-direction: column; width: 100%; padding: 8px 10px; border: 0; border-radius: 8px;
+  border-top: 1px solid var(--line); background: none; font: inherit; color: var(--accent); text-align: left; cursor: pointer;
+}
+.ask-row.active { background: var(--accent-soft); }
+.ask-row span { color: var(--muted); font-size: 0.8rem; }
+.ai-answer {
+  max-width: 620px; margin: -8px auto 20px; padding: 14px 18px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 18px;
+}
+.ai-q { position: relative; padding-right: 36px; font-weight: 500; }
+.ai-q .gsearch-clear { top: -6px; right: -8px; }
+.ai-answer p { margin: 8px 0 0; white-space: pre-line; line-height: 1.6; }
+.ai-answer .ai-muted { color: var(--muted); }
+.ai-answer small { display: block; margin-top: 8px; color: var(--muted); font-size: 0.72rem; }
 .side > .side-title:first-child { margin-top: 0; }
 
 /* ── 점수 막대 근거 툴팁 ── */

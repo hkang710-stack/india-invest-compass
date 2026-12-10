@@ -87,6 +87,7 @@ export default function MapExplorer({
   const [cursor, setCursor] = useState(0);
   const [showPins, setShowPins] = useState<Record<SiteOrigin, boolean>>({ kr: true, us: false });
   const [pinTip, setPinTip] = useState<PinTip | null>(null);
+  const [ai, setAi] = useState<{ q: string; loading: boolean; answer?: string; refused?: boolean; error?: string } | null>(null);
   const clusters = useMemo(() => clusterPins(pins.filter((p) => showPins[p.origin]), 9), [pins, showPins]);
   const pinCount = (o: SiteOrigin) => pins.filter((p) => p.origin === o).length;
   const pinStates = (o: SiteOrigin) => new Set(pins.filter((p) => p.origin === o).map((p) => p.stateId)).size;
@@ -153,15 +154,34 @@ export default function MapExplorer({
     setPinTip({ cluster, x, y: e.clientY - rect.top, flip: x > rect.width * 0.55 });
   };
 
+  const ask = async () => {
+    const q = query.trim();
+    if (!q || ai?.loading) return;
+    setQuery("");
+    setAi({ q, loading: true });
+    try {
+      const res = await fetch("/api/ask", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question: q }),
+      });
+      const data = await res.json();
+      setAi(data.error ? { q, loading: false, error: data.error } : { q, loading: false, answer: data.answer, refused: data.refused });
+    } catch {
+      setAi({ q, loading: false, error: "AI 응답을 받지 못했습니다." });
+    }
+  };
+
   const onKey = (e: React.KeyboardEvent) => {
     if (e.key === "ArrowDown") {
       e.preventDefault();
-      setCursor((c) => Math.min(c + 1, hits.length - 1));
+      setCursor((c) => Math.min(c + 1, hits.length));
     } else if (e.key === "ArrowUp") {
       e.preventDefault();
       setCursor((c) => Math.max(c - 1, 0));
-    } else if (e.key === "Enter" && hits[cursor]) {
-      go(hits[cursor].state.id);
+    } else if (e.key === "Enter") {
+      if (hits[cursor]) go(hits[cursor].state.id);
+      else ask();
     }
   };
 
@@ -176,7 +196,7 @@ export default function MapExplorer({
             <input
               id="search"
               type="search"
-              placeholder="주, 도시, 기업 이름으로 검색"
+              placeholder="주·도시·기업 검색, 또는 인도 경제 질문"
               aria-label="주·도시·한국·미국 기업 검색"
               autoComplete="off"
               value={query}
@@ -186,7 +206,7 @@ export default function MapExplorer({
               }}
               onKeyDown={onKey}
               role="combobox"
-              aria-expanded={hits.length > 0}
+              aria-expanded={!!query}
               aria-controls="search-results"
             />
             {query && (
@@ -194,7 +214,6 @@ export default function MapExplorer({
             )}
             {query && (
               <ul id="search-results" className="results-list" role="listbox">
-                {hits.length === 0 && <li className="empty">검색 결과가 없습니다</li>}
                 {hits.map((h, i) => (
                   <li key={`${h.state.id}-${h.label}`} role="option" aria-selected={i === cursor}>
                     <Link
@@ -211,9 +230,37 @@ export default function MapExplorer({
                     </Link>
                   </li>
                 ))}
+                <li role="option" aria-selected={cursor === hits.length}>
+                  <button
+                    type="button"
+                    className={`ask-row${cursor === hits.length ? " active" : ""}`}
+                    onMouseEnter={() => setCursor(hits.length)}
+                    onClick={ask}
+                  >
+                    <b>AI에게 묻기 · “{query.trim()}”</b>
+                    <span>인도 경제·투자 질문만 답합니다</span>
+                  </button>
+                </li>
               </ul>
             )}
           </div>
+
+          {ai && (
+            <section className="ai-answer" aria-live="polite">
+              <div className="ai-q">
+                <b>Q.</b> {ai.q}
+                <button type="button" className="gsearch-clear" aria-label="닫기" onClick={() => setAi(null)}>×</button>
+              </div>
+              {ai.loading ? (
+                <p className="ai-muted">답변을 정리하는 중…</p>
+              ) : ai.error ? (
+                <p className="ai-muted">{ai.error}</p>
+              ) : (
+                <p className={ai.refused ? "ai-muted" : undefined}>{ai.answer}</p>
+              )}
+              {!ai.loading && !ai.error && !ai.refused && <small>AI 답변 · 수치는 원문으로 확인하세요</small>}
+            </section>
+          )}
 
       <div className="explorer">
         <div
