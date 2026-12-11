@@ -14,7 +14,18 @@ export default function Home() {
   return (
     <main className="page home">
       <header className="hero compact">
-        <h1>인도 투자 지도</h1>
+        <div className="hero-row">
+          <h1>인도 투자 지도</h1>
+          <a
+            className="blog-link"
+            href="https://brunch.co.kr/@haegang710"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            더 많은 인사이트는 개발자 블로그에서
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
         <p className="lead">주를 클릭하면 상세 정보로 이동합니다.</p>
       </header>
 

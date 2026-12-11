@@ -199,6 +199,18 @@ a { color: var(--accent); }
 .home { padding-top: 20px; }
 .hero.compact { margin-bottom: 18px; }
 .hero.compact h1 { margin-bottom: 4px; }
+.hero-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.blog-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 14px 7px 12px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow);
+  color: var(--text); font-size: 0.88rem; font-weight: 600; text-decoration: none;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+}
+.blog-link::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--flag-saffron); box-shadow: 0 0 0 3px color-mix(in srgb, var(--flag-saffron) 25%, transparent); }
+.blog-link span { color: var(--accent); }
+.blog-link:hover { border-color: var(--accent); box-shadow: var(--shadow-hover); transform: translateY(-1px); }
+.blog-link:focus-visible { outline: 2px solid var(--saffron); outline-offset: 2px; }
 
 /* ── 지도 탐색 ── */
 .explorer { display: grid; grid-template-columns: 1fr 340px; gap: 24px; align-items: start; }
