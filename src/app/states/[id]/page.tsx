@@ -85,7 +85,7 @@ export default async function StatePage({ params }: PageProps<"/states/[id]">) {
 
       <CompanySites sites={allSites} map={buildStateMap(state.nameEn, allSites)} />
 
-      <div className="detail-grid one">
+      <div className="detail-grid one" id="diagnosis">
         <IndustryDiagnosis
           stateId={state.id}
           stateName={state.nameKo}

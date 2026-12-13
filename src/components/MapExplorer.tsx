@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useMemo, useRef, useState } from "react";
+import AskThread, { type ThreadTurn } from "@/components/AskThread";
 import IssueBoard from "@/components/IssueBoard";
 import IssueSquare from "@/components/IssueSquare";
 import type { MapData } from "@/lib/geo";
@@ -87,7 +88,9 @@ export default function MapExplorer({
   const [cursor, setCursor] = useState(0);
   const [showPins, setShowPins] = useState<Record<SiteOrigin, boolean>>({ kr: true, us: false });
   const [pinTip, setPinTip] = useState<PinTip | null>(null);
-  const [ai, setAi] = useState<{ q: string; loading: boolean; answer?: string; refused?: boolean; error?: string } | null>(null);
+  const [turns, setTurns] = useState<ThreadTurn[]>([]);
+  // 대화를 닫거나 새로 물으면 늦게 도착한 이전 답은 버립니다
+  const askId = useRef(0);
   const clusters = useMemo(() => clusterPins(pins.filter((p) => showPins[p.origin]), 9), [pins, showPins]);
   const pinCount = (o: SiteOrigin) => pins.filter((p) => p.origin === o).length;
   const pinStates = (o: SiteOrigin) => new Set(pins.filter((p) => p.origin === o).map((p) => p.stateId)).size;
@@ -154,22 +157,36 @@ export default function MapExplorer({
     setPinTip({ cluster, x, y: e.clientY - rect.top, flip: x > rect.width * 0.55 });
   };
 
-  const ask = async () => {
-    const q = query.trim();
-    if (!q || ai?.loading) return;
-    setQuery("");
-    setAi({ q, loading: true });
+  /** prev = 이어지는 지난 대화. 검색창에서 새로 물으면 빈 배열로 시작합니다. */
+  const ask = async (q: string, prev: ThreadTurn[]) => {
+    const id = ++askId.current;
+    setTurns([...prev, { q }]);
+    let done: ThreadTurn;
     try {
       const res = await fetch("/api/ask", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ question: q }),
+        body: JSON.stringify({
+          question: q,
+          history: prev.map((t) => ({ q: t.q, a: t.reply?.answer, followUp: t.reply?.followUp?.question })),
+        }),
       });
       const data = await res.json();
-      setAi(data.error ? { q, loading: false, error: data.error } : { q, loading: false, answer: data.answer, refused: data.refused });
+      done = data.error ? { q, error: data.error } : { q, reply: data };
     } catch {
-      setAi({ q, loading: false, error: "AI 응답을 받지 못했습니다." });
+      done = { q, error: "AI 응답을 받지 못했습니다." };
     }
+    if (id === askId.current) setTurns([...prev, done]);
+  };
+  const askFromSearch = () => {
+    const q = query.trim();
+    if (!q) return;
+    setQuery("");
+    ask(q, []);
+  };
+  const closeThread = () => {
+    askId.current++;
+    setTurns([]);
   };
 
   const onKey = (e: React.KeyboardEvent) => {
@@ -181,7 +198,7 @@ export default function MapExplorer({
       setCursor((c) => Math.max(c - 1, 0));
     } else if (e.key === "Enter") {
       if (hits[cursor]) go(hits[cursor].state.id);
-      else ask();
+      else askFromSearch();
     }
   };
 
@@ -235,7 +252,7 @@ export default function MapExplorer({
                     type="button"
                     className={`ask-row${cursor === hits.length ? " active" : ""}`}
                     onMouseEnter={() => setCursor(hits.length)}
-                    onClick={ask}
+                    onClick={askFromSearch}
                   >
                     <b>AI에게 묻기 · “{query.trim()}”</b>
                     <span>인도 경제·투자 질문만 답합니다</span>
@@ -245,21 +262,13 @@ export default function MapExplorer({
             )}
           </div>
 
-          {ai && (
-            <section className="ai-answer" aria-live="polite">
-              <div className="ai-q">
-                <b>Q.</b> {ai.q}
-                <button type="button" className="gsearch-clear" aria-label="닫기" onClick={() => setAi(null)}>×</button>
-              </div>
-              {ai.loading ? (
-                <p className="ai-muted">답변을 정리하는 중…</p>
-              ) : ai.error ? (
-                <p className="ai-muted">{ai.error}</p>
-              ) : (
-                <p className={ai.refused ? "ai-muted" : undefined}>{ai.answer}</p>
-              )}
-              {!ai.loading && !ai.error && !ai.refused && <small>AI 답변 · 수치는 원문으로 확인하세요</small>}
-            </section>
+          {turns.length > 0 && (
+            <AskThread
+              turns={turns}
+              // 답을 받은 대화만 이어 붙입니다 (거절·오류는 새로 시작하거나 다시 시도)
+              onAsk={(q) => ask(q, turns.filter((t) => t.reply && !t.reply.refused))}
+              onClose={closeThread}
+            />
           )}
 
       <div className="explorer">
