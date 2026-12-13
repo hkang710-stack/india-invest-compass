@@ -1,11 +1,171 @@
 {
-  "updatedAt": "2026-11-12T03:52:05.389Z",
+  "updatedAt": "2026-12-13T08:04:07.606Z",
   "retentionDays": 180,
   "source": "KOTRA 해외시장뉴스 (공공데이터포털)",
   "items": [
     {
+      "id": "245465",
+      "title": "2026년 인도 자동차산업 정보",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245465",
+      "date": "2026-12-10",
+      "office": "첸나이무역관",
+      "industry": "자동차/수송기기",
+      "kind": "국별 주요산업",
+      "states": []
+    },
+    {
+      "id": "245464",
+      "title": "첫 민간 로켓 궤도 진입한 인도 우주산업, 부품은 외국인 100% 투자 자동승인",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245464",
+      "date": "2026-12-09",
+      "office": "뉴델리무역관",
+      "industry": "기계류",
+      "kind": "투자진출",
+      "states": []
+    },
+    {
+      "id": "245117",
+      "title": "2026 디왈리로 본 인도 소비시장과 한국 소비재 기업의 진출 기회",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245117",
+      "date": "2026-12-07",
+      "office": "벵갈루루무역관",
+      "industry": "유통/물류",
+      "kind": "경제·무역",
+      "states": []
+    },
+    {
+      "id": "244482",
+      "title": "인도 경제를 움직이는 숨은 존재, 몬순(Monsoon)에 대해 알아보자",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=244482",
+      "date": "2026-12-07",
+      "office": "뭄바이무역관",
+      "industry": "농림수산식품,환경,기타,산업일반",
+      "kind": "경제·무역",
+      "states": []
+    },
+    {
+      "id": "244308",
+      "title": "넘치는 플라스틱 쓰레기, 인도의 바이오플라스틱이 해결한다",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=244308",
+      "date": "2026-12-03",
+      "office": "뭄바이무역관",
+      "industry": "화학,환경",
+      "kind": "경제·무역",
+      "states": []
+    },
+    {
+      "id": "245007",
+      "title": "인도, 글로벌 컨테이너 제조시장에 도전",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245007",
+      "date": "2026-12-02",
+      "office": "첸나이무역관",
+      "industry": "철강/금속,유통/물류",
+      "kind": "경제·무역",
+      "states": []
+    },
+    {
+      "id": "245310",
+      "title": "인도 식료품 소매시장 91% 점유…작지만 강한 구멍가게 '키라나'",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245310",
+      "date": "2026-12-01",
+      "office": "뭄바이무역관",
+      "industry": "생활소비재,유통/물류",
+      "kind": "트렌드",
+      "states": []
+    },
+    {
+      "id": "245307",
+      "title": "인도 대기오염 불명예…민관이 손잡고 씻어낸다",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245307",
+      "date": "2026-12-01",
+      "office": "뭄바이무역관",
+      "industry": "환경,기타",
+      "kind": "트렌드",
+      "states": []
+    },
+    {
+      "id": "245393",
+      "title": "주사제는 의약품·의료기기로, 인도 피부미용 시장이 제도권으로 들어온다",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245393",
+      "date": "2026-12-01",
+      "office": "뉴델리무역관",
+      "industry": "생활소비재,의료바이오",
+      "kind": "트렌드",
+      "states": []
+    },
+    {
+      "id": "245249",
+      "title": "도약하는 인도 항공우주 산업",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245249",
+      "date": "2026-11-23",
+      "office": "콜카타무역관",
+      "industry": "기계류",
+      "kind": "트렌드",
+      "states": []
+    },
+    {
+      "id": "245241",
+      "title": "인도 신흥부자도시 수랏 바이어가 말하는 K-뷰티 인도 공략법",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245241",
+      "date": "2026-11-23",
+      "office": "암다바드무역관",
+      "industry": "생활소비재",
+      "kind": "현장·인터뷰",
+      "states": []
+    },
+    {
+      "id": "245246",
+      "title": "인도 청정수소 시장의 부상과 우리 기업의 진출 전략",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245246",
+      "date": "2026-11-23",
+      "office": "암다바드무역관",
+      "industry": "광물/에너지",
+      "kind": "트렌드",
+      "states": []
+    },
+    {
+      "id": "245212",
+      "title": "가족이 된 반려동물, 인도 펫케어 시장은 고양이·프리미엄·펫테크로",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245212",
+      "date": "2026-11-20",
+      "office": "뉴델리무역관",
+      "industry": "농림수산식품,생활소비재",
+      "kind": "트렌드",
+      "states": []
+    },
+    {
+      "id": "245090",
+      "title": "청정에너지 국가로 한 걸음 더, 인도 수소산업 알아보기",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245090",
+      "date": "2026-11-18",
+      "office": "뭄바이무역관",
+      "industry": "광물/에너지,환경",
+      "kind": "트렌드",
+      "states": []
+    },
+    {
+      "id": "245110",
+      "title": "뜨거운 태양처럼...국내생산을 목표로 나아가는 인도의 태양광 발전 산업",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245110",
+      "date": "2026-11-18",
+      "office": "뭄바이무역관",
+      "industry": "광물/에너지",
+      "kind": "트렌드",
+      "states": []
+    },
+    {
+      "id": "245032",
+      "title": "인도 로봇산업 성장과 한국기업의 자동화 시장 기회",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245032",
+      "date": "2026-11-17",
+      "office": "벵갈루루무역관",
+      "industry": "기계류",
+      "kind": "트렌드",
+      "states": []
+    },
+    {
       "id": "245004",
-      "title": "인도 타밀나두주, 반도체 투자유치 본격화…중앙정부 미선정 기업도 지원",
+      "title": "인도 타밀나두주, 반도체 투자유치 본격화",
       "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245004",
       "date": "2026-11-10",
       "office": "첸나이무역관",
@@ -547,146 +707,6 @@
       "office": "첸나이무역관",
       "industry": "생활소비재",
       "kind": "트렌드",
-      "states": []
-    },
-    {
-      "id": "242029",
-      "title": "물 부족과 도시화가 이끄는 성장, 인도 수처리 시장의 새로운 기회",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=242029",
-      "date": "2026-06-09",
-      "office": "뉴델리무역관",
-      "industry": "환경",
-      "kind": "트렌드",
-      "states": []
-    },
-    {
-      "id": "241938",
-      "title": "13억 소비자를 만나는 열쇠, 인도 CDSCO 화장품 인증 완전 정복",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=241938",
-      "date": "2026-06-09",
-      "office": "뭄바이무역관",
-      "industry": "생활소비재",
-      "kind": "통상·규제",
-      "states": []
-    },
-    {
-      "id": "241881",
-      "title": "인도, 한국산 DOTP·DEHCH에 세이프가드 권고…CEPA 무관세 혜택 사실상 종료 위기",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=241881",
-      "date": "2026-06-09",
-      "office": "뉴델리무역관",
-      "industry": "화학",
-      "kind": "통상·규제",
-      "states": []
-    },
-    {
-      "id": "242028",
-      "title": "인도 식품 가공 산업의 도약, 2030년 7000억 달러 시장을 향해",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=242028",
-      "date": "2026-06-08",
-      "office": "뉴델리무역관",
-      "industry": "농림수산식품",
-      "kind": "트렌드",
-      "states": []
-    },
-    {
-      "id": "241972",
-      "title": "중동발 유가·물류 리스크, 인도 경제의 변수로 부상",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=241972",
-      "date": "2026-06-08",
-      "office": "벵갈루루무역관",
-      "industry": "산업일반",
-      "kind": "경제·무역",
-      "states": []
-    },
-    {
-      "id": "241882",
-      "title": "국제유가 급등에 휘청이는 인도, 루피화 가치 연일 최저치",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=241882",
-      "date": "2026-06-04",
-      "office": "뉴델리무역관",
-      "industry": "금융",
-      "kind": "경제·무역",
-      "states": []
-    },
-    {
-      "id": "241895",
-      "title": "인도, 핵심 광물 공급망 내재화 가속",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=241895",
-      "date": "2026-06-02",
-      "office": "뉴델리무역관",
-      "industry": "광물/에너지",
-      "kind": "경제·무역",
-      "states": []
-    },
-    {
-      "id": "241295",
-      "title": "14억 인구 품은 인도, ‘AI for All’ 전략으로 AI 강국 도전",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=241295",
-      "date": "2026-05-29",
-      "office": "뉴델리무역관",
-      "industry": "IT",
-      "kind": "트렌드",
-      "states": []
-    },
-    {
-      "id": "241578",
-      "title": "인도 토종 기업, 글로벌 웨어러블 기기 ‘TOP 5’ 진입",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=241578",
-      "date": "2026-05-27",
-      "office": "뭄바이무역관",
-      "industry": "생활소비재,전자/전기,IT",
-      "kind": "트렌드",
-      "states": []
-    },
-    {
-      "id": "241560",
-      "title": "전 세계 우유 24% 만든다…글로벌 우유 생산 1위 인도의 낙농업 시장",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=241560",
-      "date": "2026-05-26",
-      "office": "뭄바이무역관",
-      "industry": "농림수산식품",
-      "kind": "트렌드",
-      "states": []
-    },
-    {
-      "id": "241396",
-      "title": "인도, 금·은 수입관세 15%로 인상…외환방어와 귀금속 수입관리 강화",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=241396",
-      "date": "2026-05-21",
-      "office": "벵갈루루무역관",
-      "industry": "광물/에너지",
-      "kind": "통상·규제",
-      "states": []
-    },
-    {
-      "id": "241296",
-      "title": "인도, 디지털 공공 인프라(DPI)로 글로벌 디지털 질서 재편 주도",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=241296",
-      "date": "2026-05-18",
-      "office": "뉴델리무역관",
-      "industry": "IT",
-      "kind": "트렌드",
-      "states": []
-    },
-    {
-      "id": "241294",
-      "title": "인도 데이터센터 시장 급성장… 한국 기업에도 새로운 기회",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=241294",
-      "date": "2026-05-18",
-      "office": "뉴델리무역관",
-      "industry": "IT",
-      "kind": "트렌드",
-      "states": []
-    },
-    {
-      "id": "241356",
-      "title": "인도 반도체, 어디까지 왔나",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=241356",
-      "date": "2026-05-18",
-      "office": "첸나이무역관",
-      "industry": "기타",
-      "kind": "경제·무역",
       "states": []
     }
   ]
