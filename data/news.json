@@ -1,7 +1,392 @@
 {
-  "updatedAt": "2026-12-13T08:04:06.538Z",
+  "updatedAt": "2026-12-14T02:22:49.016Z",
   "retentionDays": 30,
   "items": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMG9YVGhkOWRNMEJ0OWFueDFRaGhmWFZhMlp3QkRFblFJUnhCUUh4WUlzOXVfbmRyUmZEcTVhaE92cFhDM2NaT3Bkd044U1JHSEJ4NW5iREQydW9fdWJ2RURXMElabjZDTm83UHYyMTN2V29iWTdGd1BUbFlIRzdjdjhicVBxck5vMFZIeFR3clpKbnBuLUNsei1UaUtkOVBRdE5aSFZHTklfTnc?oc=5",
+      "title": "Medicall Mumbai 2026 concludes; 10,000 professionals, industry leaders participate",
+      "domain": "Medical Buyer",
+      "date": "2026-12-14T02:14:56.000Z",
+      "image": null,
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdUZSUnhkSGdkRDBwRVpvMVFqN2JWNXpnbXJseTQxenFadE44MjJuNmhmWGMyZUxtei1qY1BmeUZRaThpU0FSQ0o3dmJVcE9IVl9veUVDMzJ1by1mWTl1V2xVcENhUUp1NUM1Tkg1TU96SHo5aXl5TVNtM1VBT1V5ZnMteVMtNHJ1eFpHYnE4YVdYbVZJZVhoLUh4Mi1obEhyRmZ2N3RqNnhpVXFXYlpRb0lQRzk3TTRLNmpSSNIBygFBVV95cUxNZEhTNDhUaFJMODJ1dGpJdldDY2t1WFUzZWo4VndiTmppNjU3dk9EZndidnZEMHpUNW5XT3VoNFY0cmNsamRLY2NfOWg2YUE0RHVvWXFBQ3JZSmNfSGpYR2RRYndSaWVibktERF9EMmtIaTExQzVSQzVtVHhtMlc4ZWo3cXJ3aUNkbWdOUW1PazdFam14aEN4QXJCclJtV3h1MVFpNGdBZGI1M1FpbHd5VWpZUXJndXRGMG1WenN1RnZQODVLMVlvaWlB?oc=5",
+      "title": "Rescued tigers in Vandalur cages expose TN policy failure",
+      "domain": "The New Indian Express",
+      "date": "2026-12-14T01:53:59.000Z",
+      "image": null,
+      "states": [
+        "tamil-nadu"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYWs4MktfdDRZNF85cE9TN0hMcl8zaU1XMlE2ZUJUaG13NjJ3UjFIbVBuc1ExaGstNS1EX1J4V3o1QnNaRHc3LUdSa0dlbE8tOGM0SGo2TVZMc29KXzg3Y2pab2JjNlhGUERVTXlzQktwSjZIa0ZoRkxMUi14WE41bnVpNEx6MjAwZTU5dHBkZEJpZGFsU2R4cnRwejlwd2ZfaGVtY0l4NzZfMjVzSlE?oc=5",
+      "title": "Aditya Infotech Starts Production at Camera Housing Plant in Andhra Pradesh",
+      "domain": "Machine Maker",
+      "date": "2026-12-14T00:56:03.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRjZaUVczZUpNLUFKcWtGdlkwSm93Q3NlMFc2UnhrQVZMS3Mwal9qNXVqOElpZXZ4TlFyd3R5Nlk1RjVsWVdicnJ3NFJYdlNyTzNnX25Ub1VfcEthX3AyYW5mQ1VyZlJCbktqMFpQamVITjUwTTI1MkVMX3VLX0RlbFpLQWdkRDRjbEZCQ2FfbXRFS29NX0FmbzhwcUZkeEFmR2hQMGE2MnRUeFhPaUdWOEJzMEpMOUhJN0FkS2VNLWh2a2NveXJmMlMtTVBHeXpkSXREdVU1d0FVdWtKZ3pzYjVKYWJ2ZktZNW4zWXBKaWo?oc=5",
+      "title": "JSW Infrastructure wins Ramayapatnam Port concession in Andhra Pradesh with INR 1,500 crore upfront premium",
+      "domain": "PropNewsTime",
+      "date": "2026-12-13T23:30:09.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTmNwM2RPUEljUUR0ajhvQndQTzR6V24zZjQ5ajMtTW0zWnNGcnM5NFRIWWd1dmY2bVBTTTVSV0VZY0tyTUVQN3NmRU5ZM256bVQzdF9NcDJDeFExQW1MOHV6eVBtb0VOeFE0WXpLTE1TbmNlNkJiSlhDVkNZdEVpTjk1SjBNUENGbHBVZzRJc2t2N0FXNTNiUDV3T0paSW9veUHSAaIBQVVfeXFMT05jcDNkT1BJY1FEdGo4b0J3UE80elduM2Y0OWozLU1tM1pzRnJzOTRUSFlndXZmNm1QU001UldFWWNLck1FUDdzZkVOWTNuem1UM3RfTXAyQ3hRMUFtTDh1enlQbW9FTnhRNFl6S0xNU25jZTZCYkpYQ1ZDWXRFaU45NUowTVBDRmxwVWc0SXNrdjdBVzUzYlA1d09KWklvb3lB?oc=5",
+      "title": "Haryana CM announces major development push in Hisar district",
+      "domain": "Social News XYZ",
+      "date": "2026-12-13T21:00:52.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWjdZN2VfNDlobXFqNmpSMUxsY1N2V3EzRlAyLTBBX185djlRM1gzRVcwUXFIaGdpeWhTdjdFUF9Sai1KaTNtTDI5OC02T2JnRHBzc24zVE5ELUNFYjREYkxRWDN3S1N4MU5uM3VzdVZ1NTNkOFJiQnFiaXNFeHNNTGJZc3lKM3k3d00zaXZkMm5JWDQxZTlhdlNLalRSQWE1dWRlQUpHazRaTVZodV9FZ2Z1b3R1ZzRMeWlENmE5VTJyb0ZwNF92TWFYWWdkSjBweThBN1ZyYTlBelZnSnhv0gHkAUFVX3lxTFB1WjRXSXB0bGpXMkI0ZVY0eVRhcTA5QzNPc3RMRUNQS2M3ZU82UEN6SlRqVU14ekN0X09DMmlPWXp2UWFYQVpmZDE2Tl9uUnEzM2hQOUhnaldyeXRGMGxLSVYwXzRtMHByVmpRVzY4bll3VVhCcS16eHhjelRZOU54REExQTZRTXNsdk5BY0Zod3U0YUhRdU5nVWxSTjh6emEyVGxYc0RjUjB3UGhLYTQ2TkJjak96SUVYNm10Y2tCTDFCNmM1YlUwbzFMSm91Z2NPN2VpNW9LUGZyeEdCdWE3TnBHUQ?oc=5",
+      "title": "Hampton by Hilton to add 75-room business resort at Haryana industrial park",
+      "domain": "ET TravelWorld",
+      "date": "2026-12-13T19:33:46.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONXk0SDF1RVI1d0hpM1VUUkNSYnFBMU9xWkRWdXBMTDExeGp5cGdSNVJZaE9Zd1RkbGhsbHRMaFdNQlVqLXpqak5hQ29qR2lHUXBPVEZ2Z3Y0RTNZT2JSY0kxZEVqcm5QUHFMNFE4Tk53R09GN2VIX1RTZ3RCcVhRb2lrdVhuemVoZ3FDekZYZ0g5U2FqN201QWpLbm9VWFMzYjUzbzZHcU5FVVZjRExlY0tISFhLeVpsZ2JENDhBUnVpTHE4LXhVbUU5X3lBYm4xWEZoTmEyNmpHRlNoUUk0ODNRbW9hMTJscWZMOUlyaXBTbXZVYzdiamxoLTN1YTlzYkHSAYcCQVVfeXFMTVhHUE9CNS1DYU1Ud3hnVVpMSEs3SHpPNk5pdlplOGFFTVI2YXI4UTg3V1NPMHhxVUJoSjBnSnlpbHpqRDdEckowd1RGaTRfWnV3RTZwYmg4OHU2dXRtb2N4Vk1NTHFobk56Y3NHTmVJeHpXTFdzMHVzLUo2YnlSeE9oaV9zUmpEeWRIV2FLdXI5RWl3OVBFWU9WUU82WGloLVdMcnJkVjZvTXJ4NzliQVlsenpxUGFjanVOdHN2ZGlGNVVNOVo4UUNpU3lkek1HcWgwOWVydVlFSzVuVjBLZXRsMGhTNzQwbGxKdldUdWhhWXcxWjkwaGlhNG5VMWpjaGx4TENXUUk?oc=5",
+      "title": "Kohler opens first AI lab in India at MIT-WPU Pune to drive industry-academia AI eesearch",
+      "domain": "The Times of India",
+      "date": "2026-12-13T18:28:00.000Z",
+      "image": null,
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcHJnXzVUcTY0VlExYnl3NF93RmhGM1Zjdy16eWpLRTBtT1VmU3EwMjZ3Y21TTmlSSk91UU5KclRyeklfTWxlbVJCTEh5d0JpeEU4QXF5Z2gtYi0wdzc4OTFTeC1hWi1yeFZpNHBpZ1htQm9nQ2pLX2ZwNkxCamE5MWx1bEJMTHlJN3NXNkxQMUlZOHd1S2VpRndVY2hxb2NqLXFpeWpzZWFma25tRGQ0d2xrajZsaDZ0OERVSVZuWjBKS0lOT0JzYnAydEItV3dXaU1JWjZZWUdGbE5IVlJDTFpEd1Zlb3ZhS0k0UWh6ckhJN3I0Tmx0a9IB_gFBVV95cUxOVHNGeC1hLS1xcnR2bDNJY0VuNjI1LWNwbTRISWpzLVB0OVlQR29NSF9LWW5UeUFIM2xYb2l2a095MGYxZGtydS00WTVIbHJlMUdKXzkzUm1VbHVfWWNQZWJtNngwZW9yYUdRQlQ0dF9CTUFRRzRST2JLQlg5cDB3dXJXRXNSdGJjdm1EZzlFLXgtUkd1cE9qa2xBS0lHZHlhLTFuWldNWWZiTWc4NEhxajJVWUtLNUY1VlBsS21rYlJaOWFDRHpqMzJBNUxLUldVNEduanRDOVQ0dERsX0VMdlVuci1Kd3ZvTlNFRlAwelRJTk5uZmRCb21sZk51dw?oc=5",
+      "title": "Gurugram Metro secures ₹2,000 crore loan from Germany’s KfW Bank: Why the 28.5-km corridor matters",
+      "domain": "Livemint",
+      "date": "2026-12-13T16:02:40.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPN1hsVWVkR2wxTU5MbVRQR3BWRU5kQnNNUlBaSjFMejdlWERwdmp3akk1SHZEUkoteWpuenBObllYOUg1ZzR4eEE1TzgxeXhzMjBpZmpOYjdnVFQxY0ZkUEh4aTRBbGZNcDJQSmhnUVF4YzZxZ2RFX3RQN2xOQ1doT0ptZmxfWDR3aDNLbjQtM2RGOWJaMml5RldaeE5ZMkJjV1lOODQyb0dCekUtcFE0UHVpcWsxcjZVUlMyVHp2OGgyc3pEWDhZeURrRkNFMjQ0Si15dHUyaFhhVjJadHpwaHlOSXI1cERja19RZ1I4NTYxR3prXzRsQVVubUt5RldHSkHSAYoCQVVfeXFMTVNJVVRvLXhUVUJ2X294SGdtaXlXSlRXaXJOX1N1dWpUeE1CR19OU0pueWwzSWprQklWU3d3ZURtLVBCeHYtMS1PNEZIeld3SXl5VmdfUy0yNG1XRHY1QTJ6czYyNkZsNjByQUNhWXRsVmRhZm95MmFhMUV1dDlRSEhMc3FOZXFYemhRYlU4dDNsejh2NjZ2TVZIWE9OcFhnNUd5NWxsZDhBYUNvVjh5OVlCYXVJemdXd1lZWUwtejc0cTExRzNrVXowNXNnbzZkcVN2ZUlaR2k0Ykp3ZGJTQlgzTUdXQk9Oa3Zld05pcU1QNzBWNlNHNVg3WDZGbk83aWcyemQ2Nk4wZ2c?oc=5",
+      "title": "Weekly News Wrap: Tata Motors Weighs Sanand Expansion, JSW to Become JSW MG's Largest Shareholder, Vehicle Makers Announce Price Increases",
+      "domain": "Autocar Professional",
+      "date": "2026-12-13T15:46:12.000Z",
+      "image": null,
+      "states": [
+        "gujarat"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQNWp0NWFBRXlHbjRwOVRGQVNubTJVYU9wR3l2Vm5UTFg5WUVsc1daV291NzRpVDdlS1cyTGVWVTh0M1M5Qkg3c1F4WGRNVkFvd0hvVjNobDFGaFJ1cDBlcVlUOUd4dlZzcXJMVThkTFJNUnNxbUFqclpQcEEtdUVoelVQdTBzSFlpQml3cDNmclluTXRtZjgwc3RfcTlNVEVIQ3VPaFlIVDJHMFIzbnN5eEpWR1BPWlc3T3U4Y3VYT2dNdHZLeXN6RXF2N0J6blFGU25YcmVVZjg5Tkk4cWh1OC0zZ2dmcmZybDFJUHkyWkdOTV90WUZRUzlrOGtyeklnMWJDWmJZZXJqbWhmdk54MUV6X1lpMEpoeXNrNVJZMGVfVndvMmk0M1RiNjDSAbMCQVVfeXFMTU9YeWFPR1djc0hyZFF0VlJtVHRUUXF6ckx6TnZjTFRVLW1qVlBqRzJsVlJtSVJSZGFscVlHVXdMVV9uNmlIX0JTemJFbmt4Yzg5LWxLVDhKeHZ3a09YYVVOdk1XSUZHcXdaV2hpMFBnOS0xYm5mVmMxTGdERE9TRnduU0tYZ1lwN09pU3pwN241WnBnNi1FVlBiRGJ3dkhZQ0JyUXJ1WFdPaEpVMEZfMUlKZkJwVEZiRmhBNDUtSTVKa2RhUHY1eW5GeUFXQUpKeFFDVC1fU01ESEdtQXJ6ODNSZDliekZnMmFFcDFwNlJfcC1Edkl0cE16WC1zWlphZktPMlFxdW5MQW45ZXNTX2tqaEJ6YlRLb2RBRnJ1NVI0amhsTVo0aHNYQVZCcGwwMlh4RQ?oc=5",
+      "title": "Thoothukudi Greenfield Shipbuilding Unit: Tamil Nadu Government clears rehabilitation and resettlement package proposal for project affected",
+      "domain": "The Hindu",
+      "date": "2026-12-13T14:50:07.000Z",
+      "image": null,
+      "states": [
+        "tamil-nadu"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRW1FRExUT0NOS0Z2R0ZEYlp2RjZUS1A1MnF5QlNrX08zdkl5OTUxdURGcnR6d2xqRktHbzJ0VU1ZT2JhVFNwXzRIRHJ5TDFEMHBtb1g0VHRwdEx6dVpsNmtERnJZOUZLR1RhNjh1MjZuYmlGejRHV3pIU1hGc3dYaExiR1NFNE9IbHJjZzY4SEhTVFFjSEhIems1WExPQldWUHhROWd6clRNeU4wcFE3NDdTX0F4OGVJWmJvWFVzT0ZJS3FnQmVscUxHMzVGNU94S1pOcEE5aklhbjlWOHd1eVZSOGExMHMtenExTDlTNA?oc=5",
+      "title": "Steel Exchange India secures Andhra Pradesh approval for INR 5,194 crore green steel plant in Vizianagaram",
+      "domain": "PropNewsTime",
+      "date": "2026-12-13T14:34:26.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNc1pXRV9ITE40aTR0RTZxcXVkRHdpMklXUk04LVNvYjdOS3JUMXVXT09ZOWdrcG9YM3RrVnhSTkNVTnV1Y0JPS0JqSDNiS1VQWXdhR2lLdEZTMUwweFVkeGRCN25ZeklYanlGV1Q4QlFwN1l1OE5DVC1Dclk4ODM2T25abTZjcnhXYjhYZDdsOEh1SF9Ub0o2aFVPeDZKTGNmdTYxZUlvTG5TWWhhckI0S0c3T0E4SHh5R2NFeFF5eHpiNnRFcUxHWFp5RmRYVTk0aHBZbHh3MzBnS1dUV0hJcWRha3JlTGN0NjE5Q0NaUHZMVVQ30gH0AUFVX3lxTE1zWldFX0hMTjRpNHRFNnFxdWREd2kySVdSTTgtU29iN05LclQxdVdPT1k5Z2twb1gzdGtWeFJOQ1VOdXVjQk9LQmpIM2JLVVBZd2FHaUt0RlMxTDB4VWR4ZEI3bll6SVhqeUZXVDhCUXA3WXU4TkNULUNyWTg4MzZPblptNmNyeFdiOFhkN2w4SHVIX1RvSjZoVU94NkpMY2Z1NjFlSW9MblNZaGFyQjRLRzdPQThIeHlHY0V4UXl4emI2dEVxTEdYWnlGZFhVOTRocFlseHczMGdLV1RXSElxZGFrcmVMY3Q2MTlDQ1pQdkxVVDc?oc=5",
+      "title": "Dr Reddy’s API manufacturing plant hit by fire incident; operations briefly disrupted",
+      "domain": "ETPharma",
+      "date": "2026-12-13T14:34:25.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcjRvRkJFa3JUU0o3aWd3SzdwZ0p0alpSbnNEbXNCRjhuM24zdUhRQWswUXZmTjZSVUltYnlVMzZVX1czZmE1MmtyWHlxeHlNS05sYnFfY2g1dVM4UGdpbV9ueEFXaDExbkQ3UkNnTnQxNG1pWUx4YUlMQWtWejV6UDNiaDRmTEsxQWo5c0dfYXFCOHhWZ1FncVdWQkNQMm1DYjBjMTEtTG5ma0NTckpFTzg5M2doRmZGU3VGRG1DVWZIVW5XZ1pYQW1WM3JEbWxEekF6Z3ZnaU00MFHSAeABQVVfeXFMTUNveGItNWVNSG0zNWxJbEpYeUVUOXNFY1BXWWhKa1RMb05jMFZYQmx2QXoxQ3VjTnFfNEFBdEVZM0hMWkhZYUFUYTRwUUllcXRJQUdYS1E3RkJ5eDNBTDh4R3RQV2tOelMyejRzS0Z2RWozT096ZjdySWV5TDRqaXF1dVFjUXZtVU9LR0NHRG0zYVFGX09VYXZ5RmR5M1NHTWphTXZoS3BqNDZCdUxOYlAyLUc0dFFJaDBaNzFWdnlzbWRUOGhOaXNsYTczMGFyWmdPOVhJTl9ZYXhoU3FhRXo?oc=5",
+      "title": "Delhi HC permits Vinesh Phogat to participate in Haryana state trials",
+      "domain": "ET Government",
+      "date": "2026-12-13T13:51:47.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUDRuQjZQUWg4b09MTl9HelZpTXMwTGRYcnVhRWRDSFpFVFlwOE01Q1FWSVNuNDdBeWVLRVNrWUdpZGxob05HcGRzMEFrRDl2a3UzcnVrSHkyWThVcTBQQ0kyVHBYeTFpSUxMZmlhSW9reUthMG9GRTFwNFlEd1NLT0wxNEVCWVJKaGpBbzd5TndhdVQyQXZvZ1B4eUsxemRmWFRTOUtrWnNXT3NkNzlpczNJSzRZblpWaFFNS3hXckhlWmtEbXdSanlQQUs2bHkyYkd0RlVNajBKUdIB3wFBVV95cUxQMlRhLVVyN3dyeXJ0YnoxTFQ4SVNhc0VVT252b2d3UEV4YXAwUm9Bd201OWREbkN3YU45N083YTlfVHRaN0JKeHE3Ym5qbGNCVGt1MFk2eVM2dGRHVkx6OWIyRVY4V0dhY0Q1TEI5Tmc2QTZlQzdOUjl2ZENmeTdMeG0xTU51YUFUS3Iya2ZkYjFuYzRpMmM0aVNUem92LVVyNl9yQXhJdFlMSHBIR0hyVzNhZ2ZaMjAwR1FUVEdaOUdkV1h5SjdXVUJnSnN2c21BNHhLU0gyWGxhWjMwMXZZ?oc=5",
+      "title": "$9 Billion Investment, 2 Lakh Jobs: What Is Mumbai 3.0 And How Is Raigad Pen City Linked To It?",
+      "domain": "News18",
+      "date": "2026-12-13T13:45:21.000Z",
+      "image": null,
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMkEzd1VUeTB6LU9kVEJIb0xhQWREeS1Da0pWUmRYdlZSRFJQZVY4aW9BRVlpMVV2UG56ZExFM3VCdk9WMjRZLVJaNjlYZXBHUUo3bVg5LXlqT2t2SlN6TFk5cXpOcTZKT1cwN1pIeTdsNUFJLWtxeVgtblJrdnR6bks0NUhxekRnZGtPMndNcmdOM2FoTFpDTWtWdW9lcUVkZHFVdTM5YU0zTVg1WUNlOG80VEx1WDl4dy10aTlXY2hMb3k30gHLAUFVX3lxTE5wR096Vk9oUnEtZFNsUVRPMWt5Tk1nTmZYeFp0NlBUd0tWNkQwYWdPcVRpdExEZzJ2ZnJkcDdvc19rcUxHaXdQTDRtUGRadGt1bERLZlpNbFFBQWsxc1l6ZFR4cHR4SXFmSlNMWmRlbzlmblFsT0ZER3Q5YkJqdW9XODJtX0VTTnFiMHJLTUtSY1prYVpBWGo1US0wanRhY2JRakNVb0xQUUpodUNLQnBucVUzSThzN0Z0anZJbVB0TUZTV2QtaGp4a2JF?oc=5",
+      "title": "Raigad-Pen city to attract $9 billion investment, generate 2 lakh jobs: Maharashtra CM Fadnavis",
+      "domain": "The Indian Express",
+      "date": "2026-12-13T13:32:49.000Z",
+      "image": null,
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdkVzYktwOHEzQlE0ZjMtd0oyVkV6NWlTSEEyRjVaQ2lKOERoSjVLMkY3VmlvRmZxNDc4RXYtQVVQajhyZkQxQVpDTU1teVlrQ1pRRVFpQlRqOTVpejVHcUpjeUEzc3Flb3ZBY1AxbmpjVm5iSktkaVhhYjc2amtucUFKQmtfYm8waUoyYVhhTUExTmFUblhLMGw1VGFqMkFTZmF3clV1bWptZnBUOVE?oc=5",
+      "title": "Maruti Suzuki warns of production disruption at Haryana plants",
+      "domain": "Inshorts",
+      "date": "2026-12-13T12:56:15.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeG5EU0hScER6X09FU1VPQTZUZWxMTGkybmltc21LeVBkTEpVbFVkUmtsT1Z1VXZqZE5zek5MVExJdWFzUi1pNnBFT3l1a1R4bTRMN0RkaEwxd2hhNzFWVWxReWRkdGc2TzM3X1Rhd2xHRHFQQXhkN2pwaWRWRFBVOG1SNDNUY1VuQUw1bHJlVDJSRmI4R09rNnA5aG91YzJ1eks2eW5lakdiRjZadHFpLdIBswFBVV95cUxNY1RvX3RGTHFUYmJGSUZYWWVpRG80YTR3d1JfbFFSLWNSRGRoSlNaWXNlOWdNT2VYZzFIbVk3dm9vdThWQlNOVzdyUTNmRFJtQ0hveTRWNkZjYmE0UkgzNmhqbmx4Q1VjUkl1cENSMW5wSVRVaTh2MzA2dnI4MGZJS2QydURjX29jMmxpODdDTU9TTTJna3M0Sk1kR0QwOWdmRHFiZkJsZk1felBETXB3YWVwbw?oc=5",
+      "title": "UP Police Book Man For Allegedly Swindling Rs 2 Crore In Investment Scam",
+      "domain": "Rediff.com",
+      "date": "2026-12-13T12:48:02.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT21RZXBDa2p6cUpzY0lYWFl0ZThBTzhTd3hsNF96UHQtQVVrQ1A5VVo1eXVwNHFWRFZtUHF4WnhDaUUyVUNBTjdqMkZWRUwxOHRDOHJsVjhRNmJPYWlrVHRQUndyMUFnUzNOZG1IaWVZOFJJTU9KUHd5UHVQUE83Ni1XR3M2Y09kZ3BaN0l1SHhPek42X2J4ODFlUFpuUQ?oc=5",
+      "title": "​Fraudsters Impersonate Noida Firm MD on WhatsApp, Dupe Accountant of Rs 30 Lakh",
+      "domain": "The 420.in",
+      "date": "2026-12-13T12:32:02.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTnc1S3FNQnlMTzh5UHpnc1k2MHJzVTdNMjlEcG04dXB1TlREVXVoOHpZMlVxTVhPaWdiWnJQdzFqRzkwTlZabldaT1Uwb3lnMTRlampVa3EteEZrRlQxcDhZbWhzN0RhdTJoZGVSRER6eXFhZXVQWU9nY3NMaEp4Y0Nkam85dk13VHM3b3hGZlFORUhwbVk0b1owWWQtZGJ0SE83WVVqX2RjaGVRVHh0eGhoNU1Id0hla1VvZGpfdEpCNHJ5dldJQWtwVFlDRTVhT0xjZ0VCR2FtM0JOWWfSAeQBQVVfeXFMTjdxMnA1OUhPek1vWW5sUUVFNGNnYWE5dlJvMURBdWZ2dDgtVGhQVC02TmZOTkNESmNwQ3pVd2kyc1ZFLXFLaHdvNGQ3MW9GT0FXTHNEemF3bTRwWVU0NHpYOTVqWVNqNVE3blI0YmNaYjRjdDhEWERzR21ZQ2tOUlQ0S21HemZCRWozcWF4SEdJakdza3puSlcwMzZERVlHTHBnZDg2Sk1FVnZGbzJNN3M4NkRhLTVtQTlTVHEza29iZ2lpWWtZSUhGcHVUUF9FYmhXOVR6VXNZaFBoMWZERE10VUNH?oc=5",
+      "title": "Manufacturing emerges as largest industrial subsector in Andhra Pradesh",
+      "domain": "The Hindu",
+      "date": "2026-12-13T12:26:41.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbHVOSkotRjlfQTViSm9DLVh3eE1jME5BSlR6MVdIdC1kUkpUQW1kcG42Z01yLW42M2NUMHFTdV9vSDFYY1VrQm9BNGtCOTRrdTE5b3FHdVZCcEZuQ1M4QVRROW10OHhaWnByRHM1WURUN2FYc25sTjBYc2NBVjVSY3FvRE9tNjhWUklBVVEtREFCN2pMM2hrU01zNjBtMFhRdUN5M3NZMjVnMDJmVjhmRHRZWVFqRW12WDRV?oc=5",
+      "title": "Chandigarh MC polls, Haryana minister Vipul Goel lists GST and tax relief for traders",
+      "domain": "The Financial World",
+      "date": "2026-12-13T11:42:21.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVjBjUmRvWWV2UUY4N25hX1d1eDdMbHZXdU96RkRlTWJBbEJqa1J6N001dVFSenlQYU11Y2ZWQ1dROVVKX2FpMXA5d3RaaDNHdzR5ME93aWJCUWZ6VElMT1M3bFlleFB5TEJWZ3hNT1p3MEFTb1dqVzFMaWx2cVFiYXFMcUhkOEpGdWM4U3Rn?oc=5",
+      "title": "Maharashtra CM Fadnavis inaugurates Raigad-Pen City project",
+      "domain": "News On AIR",
+      "date": "2026-12-13T11:09:03.000Z",
+      "image": null,
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcF9GYWhzaWFtREhFbEUtUnQ2Vk40ZTVBUUQ0b0ljbWVvckVDMXJvYmYwaHhKaHBSanFQbkFrdkk4WW9Pb3FoQnVkWlpRUU1HV0ZZOHVYMW9zOEU1THVnWmMyQ1h2NkpnSjZtVzZDYUNqZUduczN5UXFyTldkclpjb1JLYTY3UnRaU2MtNW82MWpzeVNwSFlpdl9ZMmdzNVNobWpOaWE2WUhEektaZ1ZoZFV3?oc=5",
+      "title": "Maruti Suzuki Flags Production Disruption at Haryana Plants After Supplier Factory Fire",
+      "domain": "Autopunditz",
+      "date": "2026-12-13T11:03:10.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BbGtwMmhCR2FBbno1VFhKQVJNSUg1aTZzYnFxNnZKOWh3NEhxNG5NeHQ5aTVFLVdmUGdmTno5cXhtdW50TGFLb1BUZTYyWERpUWc?oc=5",
+      "title": "Eleven companies signed agreements with the Kuppam Area Development Authority to set up industrial units in Andhra Pradesh’s Kuppam region with a combined investment of Rs 1,279.09 crore, Chief Minister N. Chandrababu Naidu said. The proposed pro",
+      "domain": "Instagram",
+      "date": "2026-12-13T10:30:48.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOODZmR1hhN0duNXhQcE05aUNvbFBORVZ0Tm1WQ0o1U0c0aDAteXJ2SFhhcjQ1dWtqaldMUFFkdUR3S05zbTBTdjVjMUoxYUhRMUJ0TFJJdjNBSXQ4UTl6bWZHSGw3OVBBNFpkT05XR2pZTlRPZkVVbDZocVpqUzRmcFRnT3ZyUHd4cXB5QmhGTHhDQVRmOWloYjVRYjJkZVdnY3BFNmJYTHhReGxMXzRWc3VENktxZHREcmtkb3F5N2REakZUSHFHczJqNHJmZzFzZm9iZ2tlbUMwRG84cEJSdmZnVlgzZkFDTVhoajVn0gHzAUFVX3lxTE1OQ3BVMWdsMW9GWl9aaXRTckxIQU54TmtjTkJESkthV0tBTy04TWEzVmNYNzltUm5MOThKVmNqQUMzRGl5bEVCb2ppR1hoa1REYnVZQUxiQi1RVVBaVHU0QmNGMFczM1p0WlJaUEtzSlpLaXd4akxPTnBTMXlvRW9iT3VEUUFMc2dDSzZ0WFdzUUp5V1h2eWxiYzJzb21iSlFWVFBlRnF0V0ZhdzFodWZHamlLdEJuWUVrdlBEUjFDTEowb3VuWVk5VkduUzJhYjhjUlF4NTZQb2FGY3gwUnYtM1RxTkNZeVNVbEJFYVFiT05TNA?oc=5",
+      "title": "Finnish Man In Mumbai Observes How Indian Women Juggle Jobs, Children And Household Chores: ‘They Carry So",
+      "domain": "News18",
+      "date": "2026-12-13T10:30:31.000Z",
+      "image": null,
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaUZKWnRtaXpvWHhsTkRueFh5S3hrUzhqWTRtMUZNLUQ5azR0THRBX0tXbFkxZTBJZ0tLSURyaGZUQUZJbVhhUmxoUlNQdTJaWW9TY2EtWGdlX2s0U2Nyc3NaenlLaGppZGc4UzJiUEstQXlpWHZMd0hWR3QzLTVINUVGcWVBUXJJMmNITg?oc=5",
+      "title": "Nurse-Led Diet Advice Improves Diabetes Control in Chennai",
+      "domain": "Voice of Healthcare",
+      "date": "2026-12-13T10:30:15.000Z",
+      "image": null,
+      "states": [
+        "tamil-nadu"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeHY0bUNUcHp2cy1TdDJpYWNlZWNuLU1YbC1PVlVqWHdxVEx1WTJNR01kek5MQzlFd2NfVFB0dnZWaW51X1RPZi0yRHZmMDBRVnlJNk9BY0lWcHVRU2ZKVlJQUHphOWxScV9KbEoyakZadEZVVGloVkRfLUEtLWR4RGI1aEZXMW1TYXB1Q1FHSlFINks5WHJMRVVTS3B0d0o2WmlwVGVnX2ZQUmN4UVpFYkZVVnFlQjNObmQ1RFZ1X1dpQWdpUTB2eEZVS3owSTNoQU9BWlVkRFktYS1DWXlqakxDeElocU9jUHZaalp4M3d5YmwxYkpBYmNpZ0k0ZlhjRVc2VjA0dkzSAY4CQVVfeXFMTmxta2hYakg4Q1UxMWdYdHlKeFhFSnhiMjBEdFY1V0FKZXNHVkpsUEtnaE9ySjFkbzB2Ml9kTXJZbGxRVlZRUVdITGxKQ01HUXR1U0pxTWk0RUk5TzQ0NHYxdlpYUGVRV2tGLVU0ZjVIQ1lHWjFTR1lwTDg0RVpEcHRrMlBkc0lwdUZqMkR3YUFLVkFfVU1PVDB3MlB1QXVpM1RMSHdWUEt2SkZYWnBMNlh4emFZMWpCRTNvN0hraVFyLWlkQVJxRnpGZDBMWV9nUkxoamw5OVJmV0k1SkQ0Z0pfdjV5U2d2ZURXVU9MQTk1SWkyaTFOdWRYR1BYV2oyT0htekZyQ0JRbEJkamtB?oc=5",
+      "title": "Maruti Suzuki flags production hit at Haryana plants after fire at supplier’s facility amid 2.25 lakh vehicle backlog",
+      "domain": "Livemint",
+      "date": "2026-12-13T10:17:43.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPanFndWtsVWVqTHJlbjRQYXZvUFZ3NFREaHRqQTRMT25TV1pSQjdabGZYdVczQ0RWdDZxVXR4cnBVOVNsRFZQM0dpUnZrUlY3bldhTHkzVzV0RjBXVTE5Si1waW5PMGlNNzc4TFlrbzZ3TExic3VpYkdqVUR5bGRFTmdHaGN2NGNPdnRHRzl4bmNTZmV5bTIxaklERlBFeUxIVEE2U3hwTGgyWWk5Vm5teENQR0FSWTA3aWhwWmV6c2lHTEk4cVZNUUpGdE80QUlISUxjVWtycmx2bGpoeVdna3d3SU9wbzkxZF9BRVVwX3BoZ2JPNTloOGItb3LSAfwBQVVfeXFMT2pxZ3VrbFVlakxyZW40UGF2b1BWdzRURGh0akE0TE9uU1daUkI3WmxmWHVXM0NEVnQ2cVV0eHJwVTlTbERWUDNHaVJ2a1JWN25XYUx5M1c1dEYwV1UxOUotcGluTzBpTTc3OExZa282d0xMYnN1aWJHalVEeWxkRU5nR2hjdjRjT3Z0R0c5eG5jU2ZleW0yMWpJREZQRXlMSFRBNlN4cExoMllpOVZubXhDUEdBUlkwN2locFplenNpR0xJOHFWTVFKRnRPNEFJSElMY1VrcnJsdmxqaHlXZ2t3d0lPcG85MWRfQUVVcF9waGdiTzU5aDhiLW9y?oc=5",
+      "title": "Maruti Suzuki faces production disruption after fire at component supplier's Gurugram facility, assesses im...",
+      "domain": "Firstpost",
+      "date": "2026-12-13T10:14:58.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFNhSHNoLVR1VDl1NmVXQmplQkhPV29vSnJpUHhrRE9OSWdNdlN4cTRCSVpKX1V6OG1DZ1VWb3VfN09MbTVveUptLThNS19saTNzcUdiYzVQYTlaajZsTzJmRUdKV0JnZUtXXzFkSGhXblVPZzlFMVJDQTdlcG4xZllpY3A1eG9jSHFJMm12YU1vSWNJN0HSAaMBQVVfeXFMUE5jRDgzTUpGY2V5UXRhWU5YVXJ6dVZNQ2UtY1I1d283VmxhNmJPc1EtcmQwazl5V1JGdlc1NktTaER4dHVteEdBVnRBcmF1RkhVb3hQX2plbm5sRU1ZR2dtUWNtUDdWQlo0alZkdUd2S2xRMzNBd3JsaGFzcUZrSVJSa1VHTjE4NVFaMllMV25nV09NTHpYY2FhQWlFNldfYkswQQ?oc=5",
+      "title": "Maruti Suzuki warns of production disruption in Haryana after fire at supplier's facility",
+      "domain": "The Pioneer",
+      "date": "2026-12-13T10:03:46.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQOXpwRnBYMmhSX3BZdkVQMmRDeWNPcHNhS2xfV2ZVWWJITmlveUZ3TEliVmtNTk5wTlphVTM1WUozWVViYXJ1VjFmUDNjeWlkYTZYTHpLOGlmTmJzYktqMGY0dWphUmdOTlJuLW1nV0ZKMnVfV18yOXZhTUt0c2dCbWJkQnNXSUN6OFVvR1JuZkNsU2labEVhWHllMnVVS0Y2THJycGJZNTJ0U1BSVTYxRmFwVWxxZ2ZyRTlSVjBwcDJtX0ZTSUlQVExDczF6QVpCd2FjSFBqZUM5c1ZuYnVsXy13OVJobWJNSWpiNDVXX3YxdWpvWldENm9vdkpvNTdKVlNOd1d0RFVDOTl6YVJRRHJUckN5V2haODFybl8zSzN3akFvbUFaeVRUdGxXWF9iSG1kb2NWSlF2eTVNQTlWUjVEd0laOURRTlJ1QW9uR2EzQzZOU1VYMG04Y2hGaFIwUTJBRFphOEs3aGh2SlU0SFNvd29lYVQzUW45Z0ZHUVNUekNPMGfSAYsDQVVfeXFMUFg4WGotVHVRbWxtd0FOdVkyTE9IcFZtdktWWkt6OHdWWGVnU0pNdlhXUDZSc1ZxTWR4eHRLdnBkNnE3UTBSa0FHZXVZUlpWaTlrVDlGY2tHTl9INXZKbUFyQ19JQjRCejltb0xYOW9HX1l1bFhkSUF3MEM4MXYwYmE3cENRZEpKUF9rUDhtNS01ZlZEUFNCX2ZPTmM2ZjNvVDVBU2xTbm80TWV0MENxaVZmTmJtZXJwbHBmcGZFTjVWY2Q1dTc4NGJrWDFzX05pVDdsUE82VjBKRXM3Ym93eG1WRnB1Y1NTeDNJQy1CRzR3UXdJMlRoOVcwZW5sRVBuejZvNVdsbXVTTmV0QmoxN2Z4UndMZ3ZqTldoS2RiNTVPaG9iM3hMSnJmcy1ETWlBTEFmUWFOSzJVcHMtR1ZVZ0ppVTR0d2tCVEZsdzFGbWdEaGhzNTFiSml0YzBBVFRJZFBVLXNXeUJwWmFjenU2Y2tMSGZhSFNFMDJnU2MxVVkxWHBvM2VrcjBWYjA?oc=5",
+      "title": "Tamil Nadu may generate 13.8 lakh tonnes of solar panel waste by 2050, with up to 6.29 lakh tonnes enteri",
+      "domain": "The Times of India",
+      "date": "2026-12-13T09:43:00.000Z",
+      "image": null,
+      "states": [
+        "tamil-nadu"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLVZvb2Y3VVlCdUhsaWFqbG5TZ2ItRlhqcjRVLVB6UUJxbnY5dXY0V2FhalVPM1E5Ym9YaDJNWDFKdFh6bllvbkZaVFlkQlgyRWs3dmxTMXpQemVNMHppUmVDWUt0Qkc2dEtweDRSOEY0V2NET3JPYUM3NWU1azNIcUdpSVJVeS1xamhhdUkyclpzTmszdTJRcnJzN0V0T0V3bkpZQ2lUWW8yM0daUW9tbVBTUXk5ZHFxZV96eU1LVFBxblhhREthNG9hcGVQYk5jZWszeWpBa0NDVk94VXBBVHZVQjjSAfYBQVVfeXFMTy11T0E2RFAxUXRCUjB4WC1LVFVBOE9WVzBJT2tOUEltdWlEVmhlQ0tBUmZGUDRfME1VOGRBRVIzdGJHSmVxV01ZbnFVLXNnRDhITVVUN3hRbTBfdmlpaV9ON2RHOTZEYTU5UDVtQ0k1bTBORW1PS0I2RXRYMkZZYnRzbHF6a25xSHJIT2ctaWd1WDc0bmFIUXc2LWF4Q1FaM1hya0R5X3c0MDFlUnl4SE9hT055dk1VMmx6MlRFdW5Ud3lmWUJyTWFiNG9JQjE1a3Y4Vjl2TEFsSlFMVTRtb2MtTHlFeDZFaWItdDVkTVVWQmtZRGhn?oc=5",
+      "title": "Maruti Suzuki warns of production impact in Haryana after fire at supplier's facility",
+      "domain": "ET Auto",
+      "date": "2026-12-13T09:32:15.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVlZHX1p1aUU0RE84SGQ1Q2c2WE12SUNxU0o0ZkpPUURFVmd2VldUa1k1RktKa0ZxN2hBSHJzZ3BKWUI2d00tN3RaeUZIRXVzQzFER2FmaW5MS1lVMV9nYWFiRGg0RmtvZTlpdXBkMUEtUXhwbFREd3J2a3lfTXFvbmRORFUyNFR3T1VsLVI0N19VTlF6d2szUS03MG5oMThob3dwTlJEcG1zeENpRVlFLWN2SHdTRmo5dGdFaXp2OVNrVUlsTHNteEdnb0RMd3QycTdnQU9GRTjSAd4BQVVfeXFMTVRuVUJaX2RNNGVqT3FVZU1TTnNWYmcwdnBFTXJITExKLUtBMjN5cUJkZkxpM2ZXbHhrQV9kM3dtMldObTZaOXVYQ01jRHhmeDljaWtqRGs1d3Qxck9nMnNtWWZlZjFkMVlRUjVnZ1ptdEItemVnVi1KSmtaQXI2MnV2QnE1UHlxeUlpVWdHeFF0YVkwYlV1eThsSUU2YnFCaG0tS3BZaU9Xc0VkWW4xLW1NU1l4YTFZalpNZGJnZ0w5a21rekFCZ2FTSVRTT2pCNzJJRXFjVXNEekUwZmx3?oc=5",
+      "title": "Maruti Suzuki warns of production disruption in Haryana after supplier facility fire",
+      "domain": "CNBC TV18",
+      "date": "2026-12-13T09:29:34.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZUdoTGVPMlNHZ0Fxd3NtWEt4XzFYSk5jczVyaVloTnFRd1VjV0RpdllLY2c1U1M3WnFoN3BHUjJmVDdyNXdLeDl4dzNrdENxZHFmZllDanlya0k1d04wVTZWbjl5YjlqbnIzNnBWUlBqUUpTZ2hPdjFEbkNQYXNRaDZvZENxdVhUc2o4U25DbWtJNlhkRl94QmJMbHo5R01LU29vMWhjUHVjN0N6TWg4a090Z1ZfanVVUzdGU1RTR3BTbmpTRU5rWmF5UU5CNUZfeHhxS19VSl9nUl9oWm9rYlFn0gHnAUFVX3lxTE5hd2lQWklWWDFGLXpUNS1LeFBtajRmTVNfS2p4MjR6YVhhX3Z6X0h4by1CN1NyOVpWdlV3dHNHMGxEdk45cUJFaEJpbnJSNTIzbzFVZUxaZzY4NndmSXZtMlRlU0V1bWl6bWRsSUdKYTQzdzZZSVhmd2tJQTFuQTZMaHNOTVlRVTgwWTF6aHR2UVJ1Qko0cTNTLVRfbG9jaVFrOEIyV2toak5Yb2RvLWRMU19RQ3pQbzA1ZGpybFAzWmE4ZGVuWWJERHZSc0xqSTJlYlRtWm9CS0p3azE5TWt0YjRoUlVGQQ?oc=5",
+      "title": "Andhra Pradesh’s Kuppam lands Rs 1,279 crore investment proposals, over 16,000 jobs expected",
+      "domain": "Moneycontrol.com",
+      "date": "2026-12-13T08:53:23.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSi03WGlHV0gzb1B0WGpzOExPQU45Z1VyNnZCc2lJX0lrMFFZRkQ0QTN4eUd4NmtlTGM1R01XeGlXaHdzd2luZHZxSjdKeTJTeUdEWGNfNGtYOHdpMkZGUlh4N2lPc014Rm80eWxaN21DUHQtZThDUjZieUZnZjFQTFhZd25ubWQ2SlpvRUtDVnRORzc1eTJucUxpdzBCS0xvQlB2YnZ5X01hRXpv?oc=5",
+      "title": "Raigad Pen City: $9B Investment, 2 Lakh Jobs for Mumbai 3.0",
+      "domain": "Rediff MoneyWiz",
+      "date": "2026-12-13T08:34:18.000Z",
+      "image": null,
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbTVkSjFSRVlhdGV5VFJZME9VUmIxdlJZMV9zRDJhdVNibi1tQV9aYkVyYmxnXzg0c1lzNmJVNTBKei0zYVVVS2d1UUhidHQ1QWF2Q0JOaHk3TzdsQXdITU4zd3VINnk5ZVlCTVJMS3ktMm15UnhvUkhYVWJZQTVoWGhQalpsX2JWSWNXbUI4eC0yT3B4UGtOdXJvRndWRlcyM1pvQ3VhWkNSdkhkUXlnelhzbmVURmhNRkpLekIxNW9pS2xXQm9pNzY5b1R2Z1d3ZFR5OS1TUHgzNVnSAeMBQVVfeXFMUEtkYlVjc0pHdUQ4YTBHLWNUX0ZYQkNpNG9KOUVVUHZiWU91LWVORnRGUVM3UUQzWldIWXJUQXlBZlpydVdsOWNZaHUtam1MbXZpMlpRd0EwY0pEYTFLOW5PNHZkdG1lNlkyVDc5RFF6dWRXZWFWM3lVMy0wbHlVN2lzOTI1emlSdHlWRHU1VkVNTVI4SHZwcUd1M1V2MXdLZXM2d1UzZnZYNmZQMU1ORkNHODFyRm9UTmx4R3RIRG9VY3BRd0JLY19IcmpVWUhBTklQVm1ERE42Z3g3Zk03SjJKajg?oc=5",
+      "title": "Maruti Suzuki May Face Production Disruption In Haryana After Fire At Component Suppliers' Premises",
+      "domain": "NDTV Profit",
+      "date": "2026-12-13T08:24:46.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0bEpqcG8ya2hCWEsxbDRkQkRQQkNtR0tqcC03NXU5QWN3VHF1dFBTejJaMnYtRDRhSDN6bWNqbGZScjBCbktsQkhVOEo2WkNGbFNIcTFxM2Myc1g1b3pGRkNheVp1a2VfTzRzb0Z3am4?oc=5",
+      "title": "Rs 4.20 Crore Investment Fraud: Haryana Police Arrest Two Suspects Linked to Nagpur",
+      "domain": "The 420.in",
+      "date": "2026-12-13T08:24:19.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSGY2eDRTVkkwRDh1OTBxelJrQ0I5OEl6d0drQ2o4WmNuRTYtUE13ZDdSOTVzTlI0OEdJRkZMNW5tQ0UzY05ET0p2ZzRhLUROM1M0R3R0OURaSGxiYXpwZzBGQVhnTlZpeWlBTzVVanBKV0RDakh1eFJDR2RLWEFRLU9paC02cEhNbDhHaDRla3FENnJROXBvX19rRlM5UndjTm5fRm5Ma2NGc0czeHFJZF9MLWtsWm9lVVMxTzdpQU9kUEhRVDZYZGpKY2LSAdIBQVVfeXFMTnhzZUJsLXRKdEIwamVoTEQyYVotRThhdkdNazlNdzBnMVdlX1p3M2U4ME94ckk3bDNDWVVMbVprRjctQngxYzZfai1pai1qcVd3YUxGZ09taXh5QVUtRDRiejZrOUdxOGpNcVNoa283TndQVXNSOVptci1mQ0h6ZkxQcFc5SVpaNXhRekVTOXhJV0xXVkg0TlY2TjBYS1hfU2JDc3ViQWFEY0NlYWlRclNlRjNRYmFFNjFyLWE2aVdLNTRkMnRVVm5HNXVqUWVWTXh3?oc=5",
       "title": "Telangana reports one new Nipah virus case; total tally reaches 7",
@@ -21,6 +406,39 @@
       "image": null,
       "states": [
         "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT3p4YzRncnNnRkZxTkhWMlh4SHZ1VzB5SDlZd3lwMm1McjBIWDk5SWNFdU5IZG9panFmSUlBNWUxMXRvekVWM0FqWjhSaFljRndBUHBnbGJ0RDEyWFZpN19KLWhFS2xMcGZ0ZTdjd3ZkQUFxM3NBOUFQZ0VxaTgwZ1hITUJNVlhyWXVlWEhIRVBDRUlmVU1rbGo1QWdybmZzSUFVSmlocTd6ZWhLcy02OWlRY0FDWkttODFmYmpR?oc=5",
+      "title": "Accumulated Salary Savings & Wife’s Loan Explain Investment: ITAT Chennai Deletes Addition",
+      "domain": "TaxGuru",
+      "date": "2026-12-13T07:28:56.000Z",
+      "image": null,
+      "states": [
+        "tamil-nadu"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUE8wSzg1TXZSeU5xZWd5R056eFNfeUROVjlpTEd6MnN1Nkp1WTdnbnRpcDlua3dxMk9nLTVvLTlGQ2dqMGRNY0JQLWJUUWtjenhidHdleFIxQXJHc0NFQjZSREd2QVdLVTNhbDZxemxtcEVsZXJGWWllNlVjdVBiRjFhQy1JYy1ObEZ4a2laRDljc2NHX1AyU255Tkl6akIzMVNIeDF4OXdKNlVkdXlyc2d5Mk5tZXZCdlNOX2RTOG4?oc=5",
+      "title": "Uncorroborated Loose Sheets Cannot Justify Unexplained Investment Additions: ITAT Chennai",
+      "domain": "TaxGuru",
+      "date": "2026-12-13T07:28:13.000Z",
+      "image": null,
+      "states": [
+        "tamil-nadu"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xUk5udjhBdU9rUjk5MF9IdEVfT1dBWnFmSUUzWW5oM2UwQzhrbTNKMmdpSUM5X3MtX2RVYlBRRXNlYXUyeWZWV3M3NDhuNVk3bEE?oc=5",
+      "title": "Maruti Suzuki warns supplier fire could hit Haryana output",
+      "domain": "Digg",
+      "date": "2026-12-13T07:27:26.000Z",
+      "image": null,
+      "states": [
+        "haryana"
       ],
       "inTitle": true
     },
@@ -58,6 +476,17 @@
       "inTitle": true
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcWpQcnQ4bzJYYWFweUZoTWt0aWVhVUU5RGdVZ3BlaGxnOHFmSTJOMmlKVEIzRGdqNk83ZTdjejExVTdpNjU4Y0FUWkZ3UFRPdVBNOHNtY1pFOHVaUXB0NEY2bGJlUGFwR0hzTFFZU1M1U1BubzlaR0hfVHhFTXBCcV9vbmUzdG11ZUxGb3B5cUFQRmVtaUNGZGt5YVhDUldKWnFUTjJsVVlOU2hNaFBqV3FXbHRNZWY1NWRGUdIBvAFBVV95cUxNcWpQcnQ4bzJYYWFweUZoTWt0aWVhVUU5RGdVZ3BlaGxnOHFmSTJOMmlKVEIzRGdqNk83ZTdjejExVTdpNjU4Y0FUWkZ3UFRPdVBNOHNtY1pFOHVaUXB0NEY2bGJlUGFwR0hzTFFZU1M1U1BubzlaR0hfVHhFTXBCcV9vbmUzdG11ZUxGb3B5cUFQRmVtaUNGZGt5YVhDUldKWnFUTjJsVVlOU2hNaFBqV3FXbHRNZWY1NWRGUQ?oc=5",
+      "title": "National Automobile Olympiad draws 1.11 lakh students; finale held in Gurugram",
+      "domain": "Autocar Professional",
+      "date": "2026-12-13T07:03:28.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQd0tGb0JVSFcyZDNVVTF3Y3FFSjNDUnI2NnFhUGtwS1lXUkJUbEo4R2lZS2MyV2ZXcmlidWNoNzBzU25fYURHWVJ5R0pFZmxPUHYtY292NUhfeGNfbW1iS1JvdzlfQXFoQWpKWGVQaFR2eF9ySl8yX2RPRTNHdVJoSzJ4UnVCV1RJQ0lDSUdYTV9JZ3A2eS1ITjBILWhEY2hhVzVmZVpkTWE2WmNIZ3k5TjliOUV6TDdwWU52VmtQT2ZWOFZFUUhZNXR0OE0yRWVBYWVEbEFzM2pGN18weS1Ob1NtcERBanVDQjVjZ29aZ0txZlNwZkY0NktQbUN6cXJ0c0M3ek42dmtLeXR0SERv0gGUAkFVX3lxTE9pOFN0OWI3U0o5b1RLSFc2eS1DT05aSXd0Z3d5c29QdHBmYVAweFJralBZZXE2WXBidG45dHFHV1RMbEg4STNEaWcyRkM5dzRZaVZ5TjVoU2pGMWF5TkNJUjVmVkJTY1JmX19WdGlZWmVNN2lpa0JSMm10Mm5rQ01sLTdqLWtoTThZamRBajRRWXhwdG52cnJRQ1Z2d1lsRUYtZHNyNWNBMllYckx4eDRwY2lWU0VxbnF0anRpa2txSHQ1U3NkSWtBSk5KOG9RSDVQTzNPenBlMzA0dDF3Zm9jMXZXQWVxc1YtN1hwZWpOYjlkWm1GUW9uem9HRjh6NlZhZm91eV9KU3VMUlVWMVNHQzlQMg?oc=5",
       "title": "Bengaluru vs Delhi: What does a Rs 50 lakh salary get you? viral post compares rent, traffic, weather and",
       "domain": "The Economic Times",
@@ -65,6 +494,17 @@
       "image": null,
       "states": [
         "karnataka"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSkw1QktOQlp3ckM0MmtvRm9YbkxBQ25ZLU1LSHFsTDZEakx4ZjZLMXluWF9vSTZHTzZWSk1aQm1CdXI5MEhjM0lodHIxRW01aXctRTQtaXZjMHhzakg3a0hIcDFOTmZvUGJpQm4xdVpZY3JjRHRRWTJOaEg5RXpsQU5xXzBJYWRkcGpSeWJCYVhZb0hZTEhRV1dDX3lDb3ByUUNRclI1T1JRYUkxMnNNd3hFbDZKN1R6enRxY3hNRHlaUkRLTEdmZnpneGY2aWpGWnRVd1E1ZjdPT3kzeFI4emlQUlczc1Nx0gHuAUFVX3lxTE41N2NVN1Z2WVVkR2FCMWNRSkNtMHRhSmtmZkVvZkN4a0Vzanlmc21hQVRTQ0hsMjhiNXZJUzNGaVhDclBUX0VWaDJ6X1FnVGgwZE9ab2V6SG15Zk5nR1M3djRUTWdqRXhvLXRlQnlBbVpIVzE2cDd0RkJNS3hCdFRiTGR1bi1Pc1YyblJFcC1XdmFhTVVtTnM1aFVyYjJRV01BOFNWcGt4TUsxcDVOSnE0OWR5UDVGZkVXbDVCQzU5OGtCeVRpOW4tR29pMENHVzVUQ3d0ejJzSHdReDZkbmJDWnZpUHdNd0hYVExUNkE?oc=5",
+      "title": "Investing in rooftop solar? Noida couple's case shows why you must check power generation and warranties",
+      "domain": "Livemint",
+      "date": "2026-12-13T06:29:46.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
       ],
       "inTitle": true
     },
@@ -146,6 +586,17 @@
       "inTitle": true
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeHlRZWxZWVJLREZTUWxCbEk3ZHNudE5ieWowTmxVMzdQY29zUXBNU1BwYjl1QWRLVmNzZkJMSkhZcmQyel9XckhTMjZNNl9MWWV4UHJLazR4TWVIc1pMQVFjWW5sRUhVUGhoZHlGaEY5eXNjOWhSNnlLWnUzbk1zVDJNQzNuZzFKclVrRmJ5Y3ZhSWJGTkppLTZlQVp5bE5zQzgzUUVXaVE0ZWtMMXQ2am50djJSZ1FM0gHGAUFVX3lxTE02TTlsYVJFRXpDXzdnc243WVBiRFJkVFpJaU1sNlhFZkl3dkJoRHJmNnJoZ2UyZHZzamZVOXdOUUxnaFZfQ013WGJHdFBTZ2NtQmZSc1hEaVhoeHBqY2pPb3RUUFpMWlZUTG9vRVlpTkRMQ2VGQ29OS0VnWXUyb2gzMkFPWnQ1UVJidW1wQUdqaW4wWkdleHBxaHUtWWtfY1ZOOWoxOE1UdmVybU1DRktuTUE3U3VrbDNrS0VVRV9DWl82bHNLZw?oc=5",
+      "title": "11 councillors want Kodungaiyur WTE plant works abandoned",
+      "domain": "The New Indian Express",
+      "date": "2026-12-13T04:14:27.000Z",
+      "image": null,
+      "states": [
+        "tamil-nadu"
+      ],
+      "inTitle": false
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxObEhfLS1Fb0VTYVJZWHNNODdHdGkzMFdKVlVoaVJrQjNxMzFqU3ZPZFV5YW5NOTZZMnlCZ3NkX1dqYmVRZWxOdWw3WUZ5bjdyU2E0STh2YVZtbFBlQ1BneEFja2VlVXBkTVZRTVpNLTl2a1RIT1BHRURJZ1VsNjJnSDZnSWFPVjF0ZVY1ZzUtSzF2NDBnRXZvNmlqeDVGTVNBdDBDWXp2OUNaRDV0NlljcU9iSVdJNkFaV3lhczhrLW84SXpfTXkwODU2WmVKYTN1WjE5Sl90UE9xcnBNbzhZcHBTMnkxZXFkcWdKVUhFMVNRZkdYelBqckZrM2wyUFd6djRtVDM4RFdkdnkwYjN3X2djUmpDaTNKc3VJZnQ3NDROTUR0emF5WUR0VGxHWC1jWXFKNnFMQ1hSbmd3Y3A3YllJdHladGcxa2tPT3JVeVJaU3M3S2tSWVN3X1pqVkU1ZWdfdUZKWENfTWFEOU5taTl3R0xvU1N3d1U4dVJ5S3dMWFJ0bFYyNWY3UDBlLTd3TkMwRnRjcnZVVDlyT21GQXR2ZDJVQdIBqwNBVV95cUxPWTNOT09FeU8xc2hUWHNnV3dNYWh4TnpXMm1RRnJVN0gyYlZGZnV6cDJESm5EU280WUt0U1lHd2gzTEJweGdnVmRPM1NrbE5McDVOemNGYmduRlhmVUdmalhwTjJMU28tRlg3d1drVlVFZnRWTUFtOG45aUtiUVptOXdiR2hsT0FhU1lYM3IwZmw5elI3MWI0LWRsSEpROTNTSDJ4Qks5Y1h4aG91WkdtVV9IQ1UzczQ5ZFpaLW5HTnBiWjFHd1cyYjNoY3FRQjBoYWVtZHJmeE9UZ0hsYTJrR3pVeEhLUEZyTGtydW9Jc1FYT2JIcnc4Zkg1TGhlQnpvZFhGWThQMG5tbmdDMUpQZlAyN2Q2WnliNWU0LWpKYkh2cjZuRE9TdEU5VE9MREhrUlFENzAtRjBFU2JaRnc2NkxXU2JoNXM2blc5WFN6d0VIMzM5VFZlUnh2UTNLbU1ndkIxSW1ZeDNxMDBXVWNic3NnTHc5WTlGSHBfaVRHdjBUTmE0VEhTRHpNS3B4MHdKVjBBWmFHY3pOTmZOQWlKVnFSZnM2U182LXo4?oc=5",
       "title": "Bengaluru woman invests Rs 9.07 lakh after WhatsApp messages promise daily commissions through Meesho app",
       "domain": "The Times of India",
@@ -208,6 +659,17 @@
       "image": "https://static.toiimg.com/thumb/msid-136692551,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
       "states": [
         "gujarat"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/idea-born-in-waterloo-take-shape-in-bengaluru-pm-modi-lays-out-vision-for-india-canada-ties/articleshow/136692581.cms",
+      "title": "Modi: Idea born in Waterloo, take shape in Bengaluru: PM Modi lays out vision for India - Canada ties | India News",
+      "domain": "timesofindia.indiatimes.com",
+      "date": "2026-12-13T03:00:00Z",
+      "image": "https://static.toiimg.com/thumb/msid-136692619,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "states": [
+        "karnataka"
       ],
       "inTitle": true
     },
@@ -399,6 +861,17 @@
       "inTitle": true
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUVdrcGpIbzdUNjdvV0p3NFJqWmlYcGs5ZUFVbXNHRnp0SFZ3NktjX0xYcXIzWGQ5bFE2MUlSS3pVVi1FM3RiY3hJVUhyWlhmOVJmR3BYUkhoWF9EQkJLZUV2QkVtMUhQOWFROEppZXhjSEFhbkk4bTBQVVh1T1RzQlhWOUthb2ZFVDR6ZW9BUERUcy13dS1rOXpad1NiOXRfZVpnVHJkNW5idDJLNnl0dVFDZXE3VDhaLVI4UFRlNFQtWE55VWc0T3pWOEhYZ3drVUZlcXI3Ml9TNEE5UFJheDN6RU9QTWhTSUVSa01lU2pScFNnNjhhV3VB0gGAAkFVX3lxTE5FRWpzVjJhUTRaYVJmY1lyVVgzYzFGMzB1ZkltWDhDZFQwQTBvaWNzRzVXNThVbjFDamg5NzJZVnpaelFJTUNCYlU0UEU3YUROSHBzZ2V1bnVwcWpQelhQYTdhX3FTM0Z3czYyMjhYc014MGlUZ2pVaTEyelRleWwtWVNnMHdtZ2hrc1FrLWZXN3B1RW0zNmg4MXptQTYyMWpVV2VSZzczZW8zSFlrUUxVNUxWQU52YTZFeEd4aTF1d19pSHlPYnRNWXdpZlRraDhxS2pMeUt6NjhBZTdnUThGQXlyUnJnT25UX2dUeWJFTjJIaFB5VWR1aG9XdmJtU0I?oc=5",
+      "title": "Uttar Pradesh Cabinet approves scheme to provide financial assistance for women entrepreneurs",
+      "domain": "The Hindu",
+      "date": "2026-12-12T16:45:23.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmMwNW5aaXdkTlR6ZlVuc0wyNmlma3dGLU90c3VZLXNHNmw0S1RWeXhHZTBjZnRsX3d5ZnExbU1aODhNODUtbkhmeW9xTl9NRktoSTVmODlRcmlzdHIwSFhJT0sxeE0yZ1QtY0V6RVBqZk4zSmtEMG9mcHR4ZmRFSzdqRkM2Mlp5NDR4QXZDSVpVaTBzR193aDVhY3JTWDBjc0lwMXF2WjdMTjY0bmdQd21WX2dFbE0?oc=5",
       "title": "Maruti Suzuki flags production impact after supplier fire in Haryana",
       "domain": "scanx.trade",
@@ -483,6 +956,17 @@
       "image": null,
       "states": [
         "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTTFYZkc1S25idW93ajZrZTNCQjR4NzVCTjJlUDV1T0pnZ18tdHNqSnV1VUlUTy1PbEl1ZGRKTG5GWGFHM2dyNVRIU3NJek5OMHlqS19JSHp3dlg5OGZXRG5WaWlCRXNGWG9PM01rVF9aUzl3X2M0MVE1ZC0xQ2lpaUJJazhweFpTLWNnLTE1SG5rYWlGdzQ3WkE1T2xfNTM3ODlQeHNUQkt2VmVrZVhpQVRPRlEyVlJhdlpodkVUekVsOTdIUS1GczF4SENYRWVPd1k5UnlvdU1mVG9pdVBLem130gHnAUFVX3lxTE1Oa0k0MlJZME10cG1rTjBxZExTRWs1aGc0RzhieDFPbklwV0owQ29ITk11WllmejgtZGdoR0hyUmUwaFhLR2pFTUxHRjVYRFF3X2paU2dGeG8yTTBHWThmd05FclItU0NxTjFUd1p2RGg4VU45SHdYNGs5WTBWRXZDRlcxNXBxNkZaTDVjbURCbER2aHpFSXZiWERaSVNGcGFiLVhkSGJjaTBsSFo5YjVBTXZJTkVWY0N1NlF3NzgyMDV2U204eEtzLUZXVTNZbGdGeHZ5VUhBam1iN2FZSDFHVU1tM2xJcw?oc=5",
+      "title": "Khan Sir admitted to Medanta Hospital in Gurugram, may undergo micro-surgery: Reports",
+      "domain": "The Economic Times",
+      "date": "2026-12-12T14:23:09.000Z",
+      "image": null,
+      "states": [
+        "haryana"
       ],
       "inTitle": true
     },
@@ -674,6 +1158,17 @@
       "inTitle": true
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYlJMTE0yZGNDZ19XcXlBS0NjdlRfM1ktU1NFa19RdmE0OGpyMW9wZXRyUXBmZHJaZmx1aEtadDMxQ0lGQ2YzTVF3VzlwVDJ6eDVCd1RaLWNjMWxSZmI0X3AydW50NzZtZjVWTHVfZzdVbnAtVEtpWGJOZjFOdFVTSy11cUc?oc=5",
+      "title": "ChatGPT, Fake Identities And Stock Tips: 3 Arrested In Gujarat Investment Scam",
+      "domain": "Vibes Of India",
+      "date": "2026-12-12T12:15:15.000Z",
+      "image": null,
+      "states": [
+        "gujarat"
+      ],
+      "inTitle": true
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX1J6UW1aOGFwS0lPM21hZkpRY2IyS25qUjNDOVN4THBTZGdtcjNxSjZKMl9GS3YzUzQ0aHZtUEh5alc5LXd0c0plUW9yakgyb3FGOWRvRFNSMGNEV3hEanRfVzNOZm1BdlNfa09rdFBfMlhwdFE3Umsya1pWdjdncHRXRTQ5bnhNbDVjY0tFV1pRdUJIWFlGcnAtaDRaQm1OUGVmNUJqRERmUVBWWnhaQ0tKNnUxVDhzRmZUbzJn?oc=5",
       "title": "Karnataka Rakshana Vedike Stages Protest For Jobs For Kannadigas",
       "domain": "Prokerala",
@@ -763,6 +1258,17 @@
       "inTitle": false
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YcC1RYmJ6SDRWcTFCU1M0TXluTnBwVEFRcGNraW9BS1BKTVFmUGRRTkRaUTdFWHEwUUJFZWV4VFlFVTJYSEZGZkVkZjFCUl9YbWc?oc=5",
+      "title": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man",
+      "domain": "Instagram",
+      "date": "2026-12-12T11:27:02.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSlFPSDVwRklXRlhwNFdrM1hlQTRGVjhDVDl2cDBfeFRRblBVMWFNaEdfb2l4M1BhbkNVczZkS2NpR1U4WGowell0VWo3eTRfMG9NOElIaWZERTdjQTFCaURocUdPTkZjMnliWEJicUZUOVlLSHNZbGJjTllYNGRlQTRBNVhOb25HTHJjcURCU01HdkRRUHZmbVhFd3BlaDR1SjljQ0R6cEgwMk95QjlpbzNTQVI3eVJNZEtzbThJc3d3dFJDTEdwdlBqd2RWZHBuSVNwaFcwNlVQeE5sNHd4YnU2ZmJ1emZUenJwYlFTT1FDVEg5eEZUaTlZMW5QalU3S3FB0gGIAkFVX3lxTE93bDJsY1BtOHNBMGF4V21QQ3l0SkxmVk9BamU2Tzc4UXIwT1VXM3haTXYxc08weDNFZ0ZCVnBtMFB2WGxrQ0MyREZlN2Fia2xSdGtuYy14SFRVQVdEVy1jWFZDanpjZGQxTmtkLTI2eDlkM2JvRG5lcGFfWTQ0SEd5cy16WVpubERaSGlrNnFhZjJwbjVXNHV1bnVyRGJRM2MzZ0huckxTcE1DTmNoRjlQRFlVTkdncU5KaXA5Ym83V0VVUUwxYlRVRl9XeDFlOHlMcF8wV0pWS3pDQmpJUWlHRlg2cWUzcVVRaXRKV3FDYlg5YjhtdGw0SFdfZ1JObGtEY1RvWUFxNw?oc=5",
       "title": "OpenAI compute CTO Uday Rudraraju meets CM Revanth Reddy, explores AI investments and partnership",
       "domain": "The Times of India",
@@ -772,6 +1278,17 @@
         "telangana"
       ],
       "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWTlIR1lSVXR0TDRrWEtmLVQzZXpZQ0plci1uRUl4eUlnZVdDV2hvZl9vdk1ZRUVOVFRhOHJyVTJXUnVjc1pKOWlmSWVYOFNxOUd4WnFPeUJPV204RUhERWowNkJxbGRwVFAzeVFnbHZlUUlUdDJSQ2tUeXVkUkpzRU9fb3YwbU1YOVRxdWJCS2piTE83SzRqN3d0WWxHZHJKblZmdjE1bzM5OUhwc1pCVUdVa1F4eS03VkQwekFUQ0FkbFU?oc=5",
+      "title": "Gujarat Attracts Rs 700 Crore Investment for Passenger EV Manufacturing",
+      "domain": "KNN India",
+      "date": "2026-12-12T11:10:07.000Z",
+      "image": null,
+      "states": [
+        "gujarat"
+      ],
+      "inTitle": true
     },
     {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWDNUX1FMN2ZzZVpHbHV6YjE1dm0wN1E3OWJ3T01QMkw5SzZmUjZMclRSOGJ4d0FaRWhlM3dPUjB0T0VPb2xOVTVWeldiRFZaUGo0Zmc4eDNQNXFtbzl4OGhsSDBPVkF4dmwwVUYybk1xcXNucFZ6UzlPOE11RjRSZDZ3TU53ZVJoNjl2ZzVrVDRYQjJoVDFNWEMwRWlkdUJsczU4NTRqVy1QQ0kyb1FZ?oc=5",
@@ -1137,6 +1654,28 @@
       "inTitle": true
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbms3TElwakhLenk5M0lDUWR5eE5BVjAtRVM4T1QxNUlRcUFadk5ZbFdoOHltVDVFdURrbUFpa19wTlNSQU1RMHY0U0xpQ3RRcTBHNmI0QUhzQy1jMGVpU2h1MFdNandaM051NkRIcG5FbVdjSUxqLWM3ZmJEbGZyUVVGUGJUVTFMNXQyb3dxTzRVM0dTMS1ySGk0RlTSAaIBQVVfeXFMUDNOWXhfYmxfUV9TRUYtbExGUzMyZm5FM1QzZVBxZGNsTjZfT0ZJSE14ZXFjN3FpdnNyR2Z2S1pGWVRCd21RQURvNXBjY3FvODdvZWVtQl9iblpVWWVXaFYwVWhxRXlZUGhoMmVrQjBGb1lTOVh0ZHJ0cFhqYi00cmNsRUhuWlZkb0N5ak5GalQ1dkpXdW9XLU9kc0FDeE5VOFpB?oc=5",
+      "title": "Haryana poised to emerge as major industrial hub: Saini",
+      "domain": "The Tribune",
+      "date": "2026-12-12T08:00:00.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSnFRTUt5NUNPM19adk9HaUdMMkhmODBkZC0wanppU3hvRWhpSWZoSFdXeWtsRC15cGV1TFB6ZzJieTQ0ZnpiVGxaeUxodUVtQmdLZGYyeUVYdUxybmlFcDZfRUREZ0djQndpWkJ1QmNpT0Z0NmdmR2pBdXJ2WS00TTFFcTRaUDUyQTVtT1FYQUV5S1F3c01NWlJB?oc=5",
+      "title": "Maruti Suzuki Supplier Fire: Haryana Plant Production Likely To Be Hit After December 12 Blaze",
+      "domain": "theopenpress.in",
+      "date": "2026-12-12T08:00:00.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd0NSbElCQjJOQ0RJTVZFVjNpYXcyNnJiRGlCY3NndzJsX2RwbXpUdnJyY1lNclZyMzc5TER5dWdSNHNhaFo2cUl1VVRSTkdLMUJKMzNfRVFYN18teUpycUZKVWY0b3U3ak9PcDF1QU9VRENqZExqN3lGZ0xIcGRPZjBtWmxXWDFTVFZKNmNOYXcxYmtyMEV5RU1TOHdyWVQzd003RWprcHF6cmkzRDNBcmsteFlzVG5tV1MtdXY3azl6elhJb24waE9wUWlqX2JwM294SG1Ub1NWQQ?oc=5",
       "title": "Five workers killed in nitric acid leak at chemical factory in Maharashtra’s Sambhajinagar",
       "domain": "Mangalore Today",
@@ -1166,6 +1705,17 @@
       "image": null,
       "states": [
         "maharashtra"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTU1HQXYtUU03UEx6RHlSNEpQcHJsczhvWGF0ZVhrdXliUFZlZ3hZMUljczdEVW9VYWlJT1BNY013Nk5YdEFBdnplRHh6WDNLNHdVczJyeEhIak8yNG5nTDVfM0d1Q2lwNGktdWZ5MDh3cFFRa01qVDhmOV9aaUNTUlJ6cHpUWlhITktQUnBFdFEwM3B0LUhucjR0VGZabm9KeGfSAaIBQVVfeXFMTU1NR0F2LVFNN1BMekR5UjRKUHBybHM4b1hhdGVYa3V5YlBWZWd4WTFJY3M3RFVvVWFpSU9QTWNNdzZOWHRBQXZ6ZUR4elgzSzR3VXMycnhISGpPMjRuZ0w1XzNHdUNpcDRpLXVmeTA4d3BRUWtNalQ4ZjlfWmlDU1JSenB6VFpYSE5LUFJwRXRRMDNwdC1IbnI0dFRmWm5vSnhn?oc=5",
+      "title": "Fire at Gurugram plastic auto parts factory, 15 fire tenders deployed",
+      "domain": "OrissaPOST",
+      "date": "2026-12-12T07:04:27.000Z",
+      "image": null,
+      "states": [
+        "haryana"
       ],
       "inTitle": true
     },
@@ -1280,6 +1830,17 @@
       "inTitle": true
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlg0UVdBYmpCNHRmdVFUZnppZTROQkZOaTA3WV82Uy1uVFlsV1puWnB2UEk4TlVqR2hUclk5WkJiMkxzcjd5dmNsVVhsRV9mUXpYMjFjVERmSXNmMW9jcXlUeGdxTlJicDlhWG9uQjNyLTA3YXdZc1BFZmNuWmE2RVp3?oc=5",
+      "title": "India's Lab-Grown Diamond Exports Surpass Natural Stones; Gujarat Plans Industry Policy",
+      "domain": "Vibes Of India",
+      "date": "2026-12-12T05:58:25.000Z",
+      "image": null,
+      "states": [
+        "gujarat"
+      ],
+      "inTitle": true
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd0F2bkI3YTladnVOdmEwQ3B2eXdkMENmaDhzcHZjOUVBRTZlcXowQnBoaTRfVkRUUDlmeDNpTEVhVFR1a3dHNEZpOHhwdVRTY01jRmZhQUp3TTVRaE1jb3lyRHdENlZzNEl4QU9sdVdRcDBKTFJ4Mjl3eDRNWHZaSWMyQTRxRldrVHVwMURCcVdXOWc3QXF2c2RYOWZwSlp1cldHUURoVQ?oc=5",
       "title": "NGEL Signs MoU with Telangana Government for Renewable Energy Projects",
       "domain": "Machine Maker",
@@ -1368,6 +1929,28 @@
       "inTitle": true
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbWhrRDJhVGhFYXhWVV9iMjQyYUdnYVhiTUtKUW45eXppdXBjSXRFbTdXeGdiTlZyUks5X3JES0JCeHVwbGVYY1lKbDIwZWp3aVc3RTVjRWhBOUY4bElFZGVwYnFpZ1F4LW9LWWRySnlHZHFoV2xLS2FNcWY2di0wcDBEY3MxSWdSUGtfYXV5UWdfTXNuZWFmZGZwNmgtakFfc29VWHlBUXZpbVY3a1Z5RlJlVlptcGNkTG4xU9IBvAFBVV95cUxNbWhrRDJhVGhFYXhWVV9iMjQyYUdnYVhiTUtKUW45eXppdXBjSXRFbTdXeGdiTlZyUks5X3JES0JCeHVwbGVYY1lKbDIwZWp3aVc3RTVjRWhBOUY4bElFZGVwYnFpZ1F4LW9LWWRySnlHZHFoV2xLS2FNcWY2di0wcDBEY3MxSWdSUGtfYXV5UWdfTXNuZWFmZGZwNmgtakFfc29VWHlBUXZpbVY3a1Z5RlJlVlptcGNkTG4xUw?oc=5",
+      "title": "Massive blaze breaks out at Gurugram factory; 15 fire engines deployed",
+      "domain": "Lokmat Times",
+      "date": "2026-12-12T05:31:04.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeWlxb0dDWWtMc09WZDA3eUIxV1gybGt5VTFaczQybms5SmFxX1MySG9BZVRaTGdZSkxWOFNFUnRFT096cjRkUWpuMUltWGpTUUYtNTNYNzVtQlJrU0c0ZjJCaXBlbmY5RGN1SDdQeVZnYnRUS21sYXV4WWRSbXlJNkRTdTdPNWNFRTNKMGJfX184cGFOTFU0Y0ZfcFhGakJaS3AxV0NPVXNENkdOOWlUQnFfVmlqaXlmOU41anVhWV9FRktCY1JmX29mZzBkdFZ00gHQAUFVX3lxTFB5aXFvR0NZa0xzT1ZkMDd5QjFXWDJsa3lVMVpzNDJuazlKYXFfUzJIb0FlVFpMZ1lKTFY4U0VSdEVPT3pyNGRRam4xSW1YalNRRi01M1g3NW1CUmtTRzRmMkJpcGVuZjlEY3VIN1B5VmdidFRLbWxhdXhZZFJteUk2RFN1N081Y0VFM0owYl9fXzhwYU5MVTRjRl9wWEZqQlpLcDFXQ09Vc0Q2R045aVRCcV9WaWppeWY5TjVqdWFZX0VGS0JjUmZfb2ZnMGR0VnQ?oc=5",
+      "title": "Massive blaze at auto parts plant in IMT Manesar firefighting underway",
+      "domain": "The Week",
+      "date": "2026-12-12T05:30:08.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObmxzdXhpRFE2SXpjTWpVbE91TU1zMHBsNnVvS01zd240ZG9pbUxfdjFMY1FGa1lIeVlsLTBkdmhJRk1GN1A5YVdTbUFfNERxYVI0Wk1lMnNWZm9xTXNaRjVmRTZ6MS12SmpHR3RtMF9kcVFoN19GbnI2SUwxaDNNZ1NkNW8xbFlUUlJKS09kOUhGYXRJN0ZGNW1xQ1gwWW5WWWZDcjVpdjJFYllXTGdtWQ?oc=5",
       "title": "Pixxel Wants to Make 400 Satellites a Year. Bengaluru is Where It Starts",
       "domain": "Analytics India Magazine",
@@ -1441,6 +2024,17 @@
       "image": null,
       "states": [
         "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOOEpkM3dxdXpjVDMzMmlKZjg3d05WNFlMZXZFcGpTU0JHR1h0bHp6ZUFwWUJaNXVxSWdBb2FVaHhvY196YmRTUmUwU0tEX01HLWZPdXVTSE5QbkF3WXZqNDVuRHg4MExYSEhKTVk2RDhDaERDdkFpdXQySWVQMkZqNG9FaG1OeGs5cDdXTVlxRTlIcGRDdmNqbi1QU0pvbXFfdnBBOERPODQwR3R6R2dVU1pBUTZNRGZLci1DRTZyUFlMWjE2ZkpqTEtDd05MdjR0cXNVMXc2R2ItSGpBREVXV2pLYWY3RF9VQWJsNERUMnlxQVFWOHdJOFFXVF9DWlZKNHlCRnk1Y0VCUUt1b3Bsb1puemJ1YXNqZ2RLeFRrUmlMY0lJbjBzNEZobVM1NThEa2gxZ3dTb3g2ZkQyejJPTWwtelc3NU5Idkt0aWEwRTk1V2lEVjMxbzB4Rmt0a09lUExqdXRFekhpWUhuSExGc29PZE05OXNMRWtqRDBB0gGDA0FVX3lxTFBxVnlRaDZRc2Zkd1lUeTcyS3FSel9zT0tlOE8xelFlcFJtZzVwZTY3U2pWRmJCdE9VQ3RQLXlISnlncjBuUTlVdFJnMmstcURueXZoWUhJSjJYT1VTZ0ZKUWo1OTR4QTRKZkxXcVhwYUhNTTYtM2w0SFUwSXBHTlJaN3k0dmVRUGtoTEVWUl9Qbk92eHFBUjVpUUtZZXdYdUlPUmM3TUZBeF9DZThOZGFxMnRDMVRCcTlSNWMteWttWjFkMmwxaUtUZzVUYTZ2Vjc1TWFjTkRwZTFxU2RLZkt6STNiZURGUGNkTDVxYWREQWE0c2taZEt0WUQ0Q2VQcXh5S1BGUlhySGp6Mk9kOXJTSmdCWnBrQ2N5WTA2bUVzQTc5YkRGU1loYXY5V2NJdVotYkZUNlNGMk5GQ3phQVRHeFF3WDJfdGRBN0t6ZW1oRGJsQlFwRzFxUWRjM2hITWdLSTBOcnk3cGRlcXRrY1M0QW1acG55TUMzNmYza0RPMGgtcw?oc=5",
+      "title": "A Noida couple spent Rs 3.8 lakh on rooftop solar plant but got just 5,560 units against promised 7,300;",
+      "domain": "The Times of India",
+      "date": "2026-12-12T04:11:00.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
       ],
       "inTitle": true
     },
@@ -1561,7 +2155,8 @@
       "date": "2026-12-12T02:45:49.000Z",
       "image": null,
       "states": [
-        "karnataka"
+        "karnataka",
+        "gujarat"
       ],
       "inTitle": true
     },
@@ -1610,6 +2205,17 @@
       "inTitle": true
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcTQyX1psN290bzgtUUlmbGdDTHNlVzl6VUlhWkZ2c09Dak9XRE9RcGtPRXpoTFBJb2hUc0pkd0ZJdmxjUUV6Nlh2MDU3U2xtc2Itb2RObGNvVGpVRk10QzFRTkRNVExEdDRZZHFxTV9qNkF1TDlIN21qRkQzX1dZWTd5enEzYUdHZExwSmpXU3RKSlZ3ZGIzWEthOFVBODhhcHhweWtvS29VZDBiNlB5aVh5ZmM2T3hfZUt2anBnY0s1NURFX1Vv0gHMAUFVX3lxTE10NU00VWQyc3dQNmVyQlFGMTBvLUU0MmxXeHRGZk5aeDNtc1ViMTF3cUNBa21rVzg4N2x0aVVNLW5mejhleWNpRkZnNEhrRVRCams4SldvVDRWaVdXeDN6WXhmeGR4UVdTX3hOQWc5R0lhb0sySFJBMXhHYUxtUWhzekt2UkJYX0FnZDI4WXVldDFWVUxUNXZCcW5nd2s1YU55bVlSYkFCNlEwYnhvYmpBNmVXeFlvSTMwTmdTem1COWw0Q3VsVmJTYWU1WQ?oc=5",
+      "title": "PMC mulls dedicated ₹100cr budget for City Aesthetic Cell",
+      "domain": "The Times of India",
+      "date": "2026-12-12T00:28:00.000Z",
+      "image": null,
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": false
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdU4wRUF3ck1ZUmE2aV93b1BHX2o4bjJJZTBwYzdNRW40aEowY05mVGZXMmZ4azdHNURKdW0xd3ZFUHd6R19EVGI3RHcwR0NsMjJnZzExX19sWGQtdGxkSXFzTkx5YTcyMG5VRU1MOC05Vmtkd0dkU2hrcWd5VGdCbzBIaFFvUDRrcXcxSlpJOVdqdGRIYWd0TFJnd2NlTTJHam5QdC01a0ZZbkJPbFdIN2pCZU1EMUwtWndBZmZMU0RhVXpucFdSWmVlX0LSAdIBQVVfeXFMT1NaLTdscEd1YWVLN2lmRnZ0X050TGxMd0dRc0ZUNDZhSXZUYUNOcktsVDZrR2JCLWFBVWhKRzMyNUNNVkRZb0NWek5jQkU0RkN3YzZlcTg0SDNBTE9GWExHM0ZrRXpUSUI4ZUp5QUlJTWFraXM4aXlzS0o3QkxnMWV0UFhBSVJ1OHl3S3RHcDFQZXc4ZTZMNkl3Q2RzOVNneTMwcEJMLTV4RWc0NWtGRkhyMmRxTjZsOGZ1ZXVRWTQ4RzlhN1h2YXdHNXMtZW1xcFd3?oc=5",
       "title": "eNeg Mobility signs Rs 700cr MoU for Becharaji EV plant",
       "domain": "The Times of India",
@@ -1625,6 +2231,17 @@
       "title": "Cortex’s Rs. 60,000 Cr Maharashtra Investment Adds Momentum to India’s AI Data Center Boom",
       "domain": "APAC Media",
       "date": "2026-12-11T23:23:43.000Z",
+      "image": null,
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTG9tSHRtTGttbnZ4RXpVV21FbHdjeVRrVmV1SC14YXdaOU9XU2lxRFZMWl83el91SGk2cS1jU0ItTXJlWVdfcjhJZlhfNnc5TkE1MjdpelN6TWprTlhyYWJfbGxzQ2Y3TmxsZnpRM3BRaGgwb3A0dXZLa2xlWVk4dXVSSklCQkM2SmlpWGF1Z3NCclZSal93YjdIc1FZNGFlYkJUcDhiU21RTW01OHRWUzdNYXBxTkRKb0xIQ3BxTUQ?oc=5",
+      "title": "Budget group flags Maharashtra debt concerns over supplementary demands",
+      "domain": "PropNewsTime",
+      "date": "2026-12-11T22:48:29.000Z",
       "image": null,
       "states": [
         "maharashtra"
@@ -1882,6 +2499,17 @@
       "image": null,
       "states": [
         "karnataka"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLXZOTnlDbi1BcDZZNlEzWGd1SXJoMXRFTXFpa3llWmp1RGN1WHVfd3Y5RTdSaHluZGVBVlcyb2V1N21keVI1RnBNNU1wUlVpc1VjV3VKXzNfTUlnMnZCbWZHd0R3NTlGT1VIazhma1liUnlLcTRHNWxqVUg2V19BSDRaQ2k0NlZxbGRyUkxVdHlENzk0OFVpaXUzLVN5a2MyX1VwaXFSTUFNcFZXY2pvXzNFNA?oc=5",
+      "title": "PepsiCo India to Invest USD 93.5 million in New Snack Manufacturing Plant in Tamil Nadu",
+      "domain": "PotatoPro",
+      "date": "2026-12-11T16:33:04.000Z",
+      "image": null,
+      "states": [
+        "tamil-nadu"
       ],
       "inTitle": true
     },
@@ -2205,17 +2833,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX3Y5SjJiTDBlQkd6SUlmeUZ2ZnA3UFh4Mm5fTW5QWmtERFFfdkVZUk9HV3VrTjRmbTRWNTNLZzgyQmloLWloMEd0ZHExRHNIT01zMXRWY3FFbW1uanFKZWh1RlJUQXFyN2VvWVIwLW5SelF6eHIxb1VRN25EZkYxRl80dFpDM2NDaDJ3alN0VGdKV0MxTlFUTWR4N2RmRnJrbTRpM1RQQzBYRDdMNmZEUWZ5RkYtTE94MVlGQ2Q3bjbSAcABQVVfeXFMTl92OUoyYkwwZUJHeklJZnlGdmZwN1BYeDJuX01uUFprRERRX3ZFWVJPR1d1a040Zm00VjUzS2c4MkJpaC1paDBHdGRxMURzSE9NczF0VmNxRW1tbmpxSmVodUZSVEFxcjdlb1lSMC1uUnpRenhyMW9VUTduRGZGMUZfNHRaQzNjQ2gyd2pTdFRnSldDMU5RVE1keDdkZkZya200aTNUUEMwWEQ3TDZmRFFmeUZGLUxPeDFZRkNkN242?oc=5",
-      "title": "Amba Shakti Steels Hybrid RE Power Plant to Commission Soon in Karnataka",
-      "domain": "Lokmat Times",
-      "date": "2026-12-11T13:16:42.000Z",
-      "image": null,
-      "states": [
-        "karnataka"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT21oazd3NHRSYzQyd0RHbnMzMzhwUUF4MkdNaXJNOGpWMlVpMTNWZklYYWY0cHgwVUFxZ2w4YTNlVGx2RG8yY2VQYXNoQjB3ZkhUZTMxWWI4T1JNZ0d4T25ZN3R4Nm1YcjJrRU8xSDlMelZRR0lZNFJWNDhYOWpCcWNuMHN5R0ZXZVJneno2ZHB6Tnd1ZTZjQk52Qm1EZ0czWXNHdG9OZEpRNlR2eTVJdnFYbHVuYnBoalVpVW1HWFd0M1pPVTRaZW9HaEtDc1VtLUstVkcxZ1o1cC1CcFRDV0Z4TVM3b09PUGfSAe8BQVVfeXFMT0Z0eXhmd1gydThNYjZxdEZPZkpVWWxDRnh4M3NoQUtaakU4d08zZDBpSUpKXzNRdDB6Qkx0VUtQejBpVHd2YTZ0ci1FZVdmUjAxSTNCdmNyNzdMWndPaVA0M0RpSVAwcHNHMjNlVC1QOFlyWUctcElzRXJzUDdVRmR6Y1lwX3E1akxpQXduZldBV1ZpZXg0bC0yemlrdVJkbGI5Y1NseXd1S0swWmRreGQ1VzRUQVM5Nkhld1p0Uy1VaWl6OTF4YmNrbmEwQ0Y1N1BLdGVSaFZmUnMwQzdPb2N2THhlNnE1bkJCcmVDTkU?oc=5",
       "title": "Andhra Pradesh approves ₹11.37 crore payment to SAP India for HANA cloud services",
       "domain": "ET Enterprise AI",
@@ -2383,13 +3000,13 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV0VMTVAzT1lscTBfeVZlRkMxeFVqZkMxcENoT3ZTd1lpRHJOdWszbXpUSVljWjdtZG9tRS1DTDg4ejNXRXd3Qm9qelNkSXhkZDdaQmJ2MHFiZ0JneDlKdzlzdFFhVlI4U0pLejVuWUcwU2ZRZWU3Vk1SYk53d2NPaUpIV3JtcHA4blEySHkxU29pSmI1X0xTeHpGNU8yOEFXQWwzaDB3U1hmM0M2S0R2YnVqdmVYbFdyZjhfbTdBRnA0UmtvVnViY1Fmdkk1c0tnams40gHYAUFVX3lxTFBRaEk3N3kxbXZLeEE5SW9GMlN0T3VsOHB1SDA1UlZKcjlRcnlZNjJaaklZRW9namEwNmFEVURNbGJ1Q0RmbWhaYzVqRUttV3VRbExTZjdsc1dRNUI1aEtNOGh6d2pvY0NwNzlrV004aHpCRW9JS2xhS3JweV9aM242VTBvZGVFRjIzaFZVMWoxUWt3RXhxT1hjR24taUgxQ0IyQTljcUhVNGxvUnNGb1lGc0I3bF9fOWMtMzVNMTI2dXlySXZwbFZSYlNqUnR6UWRxM3FWaFk2Rg?oc=5",
-      "title": "L&T Realty enters Gurugram housing market with ₹5-9 crore luxury apartments | Real Estate News",
-      "domain": "Hindustan Times",
-      "date": "2026-12-11T11:03:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUy0yOGNxMHE1V0p0U1lQWWdPdUVYWXp5cC16LTgzdHBmbm40N3JnZ2d5STlrbzZ4RmE4RENqdWFNT1FleDRoZ2VnMEFlMW1PNFBFcnpJRWRKd2NuWkJHNGFJM0h2QjVsNjhGV1lzSTlIOFdlSmlBdFlLaXJqcXdpcWlZWmhRcC12WnoycXJqSUMxMmVCekY1LVM5NzBaZVVIM2phZThsMEZZbWZ5Q2VGUVZCdTFjV21fYU44cQ?oc=5",
+      "title": "eNeg Mobility plans ₹700 crore electric car plant in Gujarat, first SUV to target ₹6.5 lakh",
+      "domain": "evo India",
+      "date": "2026-12-11T11:06:34.000Z",
       "image": null,
       "states": [
-        "haryana"
+        "gujarat"
       ],
       "inTitle": true
     },
@@ -2403,17 +3020,6 @@
         "gujarat"
       ],
       "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNDVINFVTLVdFYXlsWjNLMkVZelA1bnVLT3FPRUJHMDRlMERuSlZxMTRObmFyZWZlYTdfcjBjbl80Si1QMUJCMjJXS0hrV3lkUjloeVJkZlIwZjJkTlBuX0YzVUZmNS1vMGpaWWEzMHczTkFfaUs2UVVleDlCX1hmbEh3MFRaUGF5QUI1a0h3QlpTQXYzTWxBdDRlVHp4djl6RHlxTTREZDk0RlZCRkxaZ0VwY0FsOXljcm9kbHFOejRpdE5kRXfSAcYBQVVfeXFMUDQ1SDRVUy1XRWF5bFozSzJFWXpQNW51S09xT0VCRzA0ZTBEbkpWcTE0Tm5hcmVmZWE3X3IwY25fNEotUDFCQjIyV0tIa1d5ZFI5aHlSZGZSMGYyZE5Qbl9GM1VGZjUtbzBqWllhMzB3M05BX2lLNlFVZXg5Ql9YZmxIdzBUWlBheUFCNWtId0JaU0F2M01sQXQ0ZVR6eHY5ekR5cU00RGQ5NEZWQkZMWmdFcGNBbDl5Y3JvZGxxTno0aXROZEV3?oc=5",
-      "title": "EDIT: Delhi’s liquor policy risks higher prices and revenue leakage",
-      "domain": "Business Standard",
-      "date": "2026-12-11T10:55:24.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": false
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNV2wxdzFrWnBtLUlXa2xPYWhHbEZ2a09ONU4tS1ZiWUJQMFBrZVB6dmJRQVMzVzdwa3hDWWhPMm5NTl9ocnpPTW04WXdId3VXbFBCcjNYZkVzSEVqekVJSGtwU2V3ZFFNQ0huMTFYbmlCWjZaV29mYTJKTm4xejlvelJMZjM2WkFLMkUzekVVQTR0dnlkVFFYSzRHc21vVjFlNldEY0haX2llblJzUHh5ZDVQdmdNLXBLRnA1X2RlLThEMzR6dWZzWkpGa3NoQXF1d2FCbWRzSEpBWHZrRE5iMEtMQk1vWHFfVnlMcER1bWg5QkdUU3hYMjhB?oc=5",
@@ -2449,35 +3055,24 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZlpvdk5xSExJTDY2RTMtY2dSSnlGU0MwWjFsdEJKWm9kVEg2cWxtQk4wSGRZeVVzV09YM2VndHdiWVhEQUEzdGVDMkE2WEVRNUZpcVJoZmlLcVBhbUJ3alhoQThQMUhIX2hRWXJJQURzcTZYeEVpMUJ5UkVDendld2RxN1lkWHBBLVk2SWU1UW5peFJmUWdZb043c01sOG0yUUVOLVBhcw?oc=5",
-      "title": "Frontline job growth surges in Punjab, Rajasthan, Haryana, and Bihar over metros",
-      "domain": "FlipItMoney",
-      "date": "2026-12-11T09:50:13.000Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXUyQU5ONHp0Ry14NjVvbHRvQkxQT1NMT2wxSU40V3h2UjJlaldCN3RXdDlkQW9pVmk1MkdaanNXOXRSb3JhX3p2QXJCSnZDVjZQNlpleFZQTHFJa2tXTHNST1N1MnJiYUtJSG1PLVZxZXM5eXFvVFk1TFBOZzlQX2JfNmZHQk04LTZDVFIzaGc0ZndGdzAwS19VRUhsREd3SFN2M0NZc2RsRUVVVWoxclVn0gG3AUFVX3lxTE1PbnhOSXV6ZDdnM2U5eTE3NUhQMVNtWUJhcXhEM3FqZG5qUWR4MUxCOVJSWmdSbTY2QW52dVMwTUEtMi1MUWlhYlgyMGFHSEs2UUY3aUZqSV9LWFhQdXlSeUFrOFBFcG1tSkFVSlJIcWo3aVlIbFhZeU1MbnEyYzFzeHA2NjFsSkVFd2ZmNnNCendIYVpuYy1CUlhRSWpDMjNOQ1lMT3g3LXNPak1ndFBaVWg4UENtYw?oc=5",
+      "title": "Andhra Pradesh Approves ₹11.37 Cr for SAP HANA Cloud Services",
+      "domain": "Rediff MoneyWiz",
+      "date": "2026-12-11T09:54:28.000Z",
       "image": null,
       "states": [
-        "haryana"
+        "andhra-pradesh"
       ],
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92TWRib25oWEdpa0hvNy0ySXFLMUFwdUpYNkUwYU51SEl0bzBUS0R2YXFMZEluMWI0bkVpa3puY0JUX1NIbzZoMTNuM2c5Y1FvaGE0amxOLXcxM1U3QTRhWDVmeXZGRERMbXh5ejNBMGp5WHpoeXFZQVJIOA?oc=5",
-      "title": "Hyatt Regency Gurgaon Appoints New Director of Food & Beverage",
-      "domain": "https://safariindia.com/",
-      "date": "2026-12-11T09:37:11.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRHBwY0Fuc3hNN0UtTjhaSlNZZ21OOU5QcDI3dGVqNTUzcjdVc2JBaHg0cnZIM21kWjk0MkdtanM0QjF1cU1WblFsNHZBTnlUWWdTVHVLTzJvVXNSM25aakVEaHJqMFNzWjMyeS1CTE9lQlZJUGIxLU1RWWxmY054ZzhMM245VkloMDlxekVDNzhoYjgyV25WblZNaGJmZUFvWXhkeVlkN1BmVG9nQmtnZDlUMzdhZlpzN1B1SFpOZlp4LVpFSXM3ei1sTzE5QTIyQi1yc2lWcUpwODd6VDZ3UndPeUhEMkkzVGxZZU9nakxldmRBMmfSAfsBQVVfeXFMUDE2SU9iRW9NbHRuMDA0QzZwUkNibl8yTnZaZW1xQ25qSWQwVENUTFBxTVY3RWhQSW1MODdRckJ1bEdhbGpXbE1meEpnYmtGajRfX2V1ejVCRjk0LVhzM3pxdU4waXJfMmZsakl4Q0hfTTVPWFhmdUpMNmFJWGxHclpVSEtWamRlcXdiX01zT3Nhb2JxZG5yUjd4VDNYV2xfMmNaOVg3T0otRFdtQ01RZDFkeTc1bnlFaFpxVVlfRFV4TmJoNTE4VVhhdmJzNzk2dTk5R0RtZ1Z5Wi1EVjl5Mnpad04zd3d0cFd5bU9NTnFJdHVOdFhrX2Z0OWs?oc=5",
+      "title": "eNeg Mobility signs Rs 700 cr MoU with Gujarat govt to build passenger EV manufacturing facility",
+      "domain": "Moneycontrol.com",
+      "date": "2026-12-11T09:13:30.000Z",
       "image": null,
       "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX0RLWHZxc1doUjFQcTZ4TXNSdlVMTFowOFRYQnJodjZSOWdyWkQ1bTctOWJUWVdlc1hpSHVjVGRpdmxoSUxsN2tzb0F4SGlGM214SzQtalRyYVdvM3NiQTBnSzVYeVJoRC1CRDBOMndDMFpwQVFJVEtOUWRVSjI4Y3kzX3Y2MDFoR2U3MHRvckJZM3V6Q1lwNEk5WEhTa2hLRW5xMldLTS1jTlk?oc=5",
-      "title": "Abhishek Malik joins Apollo Hospitals, Gurugram, as AVP – Group Revenue Department",
-      "domain": "MediaNews4U",
-      "date": "2026-12-11T09:02:06.000Z",
-      "image": null,
-      "states": [
-        "haryana"
+        "gujarat"
       ],
       "inTitle": true
     },
@@ -2493,46 +3088,13 @@
       "inTitle": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdkZMUmpKYkhZTUFKdU1Lcl9tLWlsbnlUZkUxT1c3eWZzUlkxSTl0XzMyVVBENzh5dzJtWExyVmNhcDAxc3lkRHo0YTdyMFExUmJRR0pVblVUaDhnTWVUbGN6U3Q4Smxzb19YNnRHN0pROGJEbjRadVdyYTBQVEZaakNuSEN3M3FacUxlT0xJTFJSX3lJQ3c?oc=5",
-      "title": "MCG plans 2 new C&D waste plants in Gurugram",
-      "domain": "Inshorts",
-      "date": "2026-12-11T08:40:49.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdVpzd1Q3MG5iUnRRRlJKcWhLVl9VLTRwVnZlTE1CQmdIalUtVGR2MGptU2ZaNDRfa0VheDg0NGRuTkRNYnBwNGE5M2RqajV6VnlVSTh0bTJnNDZ1MjJDWEtTbWphTERPMG9jYVllMk5aYmZPS3pscEVlMl9TZ2ppZmFoSFpTNWV0YkRpM3VsaEk4NV9QNXJZZ3FEM28yM1d4Slp3REdQYWY2V3pEQ1hHcXFLWU10blV0X00tQ3YyUmhLN05GOXBwMjhhLU0tSlFrVUEyaEJJY0JiRWVxM3fSAeQBQVVfeXFMUGNzMXNNd3llTWVxei1vdnl1VnZIV19Ib2RnRjdNUGhWdEdSeExKWlVlbS12Z0sybGVMT3A5NTRFYjdSWVJaOV9fWHRRc2YtV2R1YnNxTk5BeDVvbFJCVFhNQl9jQmxWRWpOVUJpb3Y0dmNJcnZVMGctOVpsWmppVUtjM294eEotUXJLX1JWWXoyVFlNaGFJOXRGMlFaa29nd0ZRV2hIWk1waVhRdWdMSXNMV0hhaEl1dHBIaDhoMjUwLTk1NlV6cVZiS3pwMWJqc2NZRVgxbG9GYk9mSTdWVDVuVVV0?oc=5",
+      "title": "Raipur–Visakhapatnam highway to cut travel time from 13 hrs to 5 hrs – When will it open?",
+      "domain": "The Financial Express",
+      "date": "2026-12-11T08:18:32.000Z",
       "image": null,
       "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONEEtUTV0N01kcW42X2FYQWxVd1VaY1hOVFRLckV1VzFYWFhzSnh2UHNqb014dFBhNFZ5dV9aYzE0b3hmXzRvUms0SVdiUGp6NlJWRXhPTjNYdE9MTW1vWU5NcEFkUHRXRTFfaGZzYVdqdFVIT2RFa2RMRElRd29OZy10U3MyZHBEMUN1ZGNEWHRQYVFKMWwxSS1n?oc=5",
-      "title": "SAM, Argus Partners Advise On Conscient-Hines JV For Rs.5,000 Crore Luxury Residential Project In Gurugram",
-      "domain": "LawChakra",
-      "date": "2026-12-11T08:29:17.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcERUWXBIMnpmY2lWRTlQTVRlQzl4NFNGMW1IS2h6a3A2bTJUSWpKZU9BbTVFMmdVdktiakJhOVo5UUpDZTMwSjhEMWEyWGdPaGVibE4wc3lTWU9BYlJwOUwxMlh5Vk9sZGg0d1BlVzI5a1MtN1RnMVV2dkQwd3NnUG8ydy1iLU91dzdFUXJUZzlCWTFEa1Q1dDZ1NkI1NXBZZnZPUTdzOGZrVEV4ZEZEOUUxYkwtb3NySmtKSkRuaER1Qk1VN1o1VllWYmhycm1qeVdSUHF1TWwzMC1DOUHSAd4BQVVfeXFMUHBEVFlwSDJ6ZmNpVkU5UE1UZUM5eDRTRjFtSEtoemtwNm0yVElqSmVPQW01RTJnVXZLYmpCYTlaOVFKQ2UzMEo4RDFhMlhnT2hlYmxOMHN5U1lPQWJScDlMMTJYeVZPbGRoNHdQZVcyOWtTLTdUZzFVdnZEMHdzZ1BvMnctYi1PdXc3RVFyVGc5QlkxRGtUNXQ2dTZCNTVwWWZ2T1E3czhma1RFeGRGRDlFMWJMLW9zckprSkpEbmhEdUJNVTdaNVZZVmJocnJtanlXUlBxdU1sMzAtQzlB?oc=5",
-      "title": "Move over metros: Punjab, Rajasthan, Haryana and Bihar lead India's frontline jobs boom",
-      "domain": "Business Today",
-      "date": "2026-12-11T08:24:05.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGx5V0xaWklPRVZFeVZnN2tna1RIdV9uS0NfVExoalhkdnhwM0ctdkZGeTdnT29KUTdncTFldlhseVAxT3JkbWFLNjZCQ19tanpvVmFYZjZ5eTN2alg4TjY3enluRjRIeGJNUFVlV0EycUhJcTYtNmVUWXNoZnZNbGNhWkltLUJnWDdmV1JpdGE1SjlTSGc?oc=5",
-      "title": "Gurugram metro seeks 160 acres for 70,000 trees plantation",
-      "domain": "Inshorts",
-      "date": "2026-12-11T08:01:12.000Z",
-      "image": null,
-      "states": [
-        "haryana"
+        "andhra-pradesh"
       ],
       "inTitle": true
     },
@@ -2559,28 +3121,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFpZVUZZd3FiMVNNQ0NoYXlaV1pibVlkWVAxcVVDNU5LNkxnZHVvcXlCR2lreWRmZzhXN0ZBaEE5RDV0LVpneTNkYzVXYkVvQTBTS1JtSGlqcGNhNEJvd3U0Sm9LSjNkVGlCYzZHSFowUEhuclJseG1aOVFUYUthOThFRHowVkRZNlhCWEM0ZFRlRFdyd0d3YXBoWENNZWVQc1VUSQ?oc=5",
-      "title": "Haryana board seals factory, flags 4 more in Sonepat pollution raid",
-      "domain": "Inshorts",
-      "date": "2026-12-11T06:14:27.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWTdCSXlWUlNZNGxQUkZyOUtUZ1lBbU5kenN4bjZDbVROTVdKWTNWUElyTlF1dks3cF9qbl91dEl5REREM1IxTU1nd0JxbHhMMTVWdzdtQzhOdmxwRm9ZbXdHM3NEUi0zeFluTnNOOUNBZ3h5NzM2cV9rXzFsS2dEamR4LVZZOVBmeHl2WndYNjVpLWgwM0ZhNkVqUzJnSVhKeURiN3hvTjhCZzhoVFpXNkhiUjVadFM0Sy1veDdBbWNtRElTeTNsZGN5aEpBY1VvWnNESXBxTDdQT0kzLUZkWGNqUjZpdFFXSUhtQ1lsUE7SAfYBQVVfeXFMT0g3UURfYVByUUJ4VFhCenNib2Q5YXN6U0ZyVlphYURlTl81OThwUzRRR211Ujh4d2gtUzlaMGZib0dtc3l2QkdkbFZvQi1RTnd0Rm9EWXc3RVRiQURqZXNuUm42RnFOdU1TOWlpNW5sU0NNeDlDdU85UkluRnd1bnZGRFUtejI4dVhUU3l4OHJGdkVBT0FNcmVMN1VoME1INWJHQ2VNdmxxWEVUZFN5TTFwMTlNTEhOYUZnMGhndWRvYUxwdkVMRGRiZjFVZFExMzhQWVhfc1RZcGJ6dHJVLW81WDEtSE56UmJfOUVkU21fQmg3YjNn?oc=5",
-      "title": "Gurugram: Drive against unauthorised construction continues for second consecutive day",
-      "domain": "ET Realty",
-      "date": "2026-12-11T06:09:57.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdVlLeXJCMVFveTQ5SEFjWnJfRktKNkw1SnY2d0RmZmhEaGI2bHN2cjJSMDRDQ2ppdlE3T0pjVENkVUd3bXo5a0xhc00xbnlfTk9iUDd1SGdjRWFXTW9XZkFkZlpVdlB2anlZYkQ1bGtlTFVQd2FZTE5yQkRKS2ItbUZsdFYwdm1VUUlUSmtycnN6NjNSN09qQUpJcmJWNlRCd3kwRW5oSzNIT0R1RHNVVjd3WGFYRjRLVXB2UGgyNjNLRl9mOGZIOUplWWVxNXd6NnJ6V01nbzFLV1pLYzIxTWtCUUk4c051YkhpSXprWVRFV2RxR3g2SzJENnNOMmY4SUHSAYoCQVVfeXFMTzFJVS1GSHlteWwzMEtWUXdaMzlpdm16Y3pHcTFXMHFXVWswclNvTHJMbGEzS1owZUI3Q3NxTmVfb3ZWMWpCWUxnUmRCS0VQUi1raEJ1M0x3cVJwbUViQ0pEbFV4SFdneXRxZUdiT0MzR1o3aHV0U2p6d01objhHdDUyZlVjLUFTS1poTjlSU2oxRkV4QjFWaFpIWDNYMWtvNml6YUJrOG9VTEtGcmFFdm5kcEJ6c0F0dkxmeTBKLXBMNlptQ1JNME1jaUZJck1WaVFPSmxfakJxVEMwaHVMaGcxUHItM1RJM01reDRTWFAtWUFJbjR3RHIxN0VIRnRkbmpiSXY1dkFlMXc?oc=5",
       "title": "eNeg Mobility Signs ₹700 Crore MoU for Gujarat Electric Car Plant",
       "domain": "Autocar Professional",
@@ -2588,6 +3128,17 @@
       "image": null,
       "states": [
         "gujarat"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2hLZDVhTnc3NElrODQ5YnVBNWhUcTVENlVNcVZfNm9fZEIwOGlBMDVvSHlldTJKaEhQUWRsNmliaXFSYkl3Y0NXZVU2bUhTMlhDUGgtVnFxWWU2dHhueFhNTV9qV3haTXVmU0J0MUJ5ZjVCekZuXzBUM2tEMjUzQlMyRFRrYzJ0MUwwdXZUbFBiUlFLSlFPNnB0Sjg4OUJNbEVoR1ZZcDNidG9PMlVEaG0xSmVaT0RMWWU0MWZaYUZLMmxBZ1Nma3JVdnJkR1dwTzJqR2VIMzZMNGVJR2FmbQ?oc=5",
+      "title": "Tamil Nadu to Set Up 30,000 MW of Solar Capacity in 5 Years",
+      "domain": "Construction World India",
+      "date": "2026-12-11T06:00:10.000Z",
+      "image": null,
+      "states": [
+        "tamil-nadu"
       ],
       "inTitle": true
     },
@@ -2614,17 +3165,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONkJHV2V4YWM4LVRpZHM4WHVNeEI4b3hfb1lxTzFVT1NvTm5Ba3ZndFFXRTRQdUhhSnhYRnBtdTR2MHlNWWZvTEtFeVRmUGdHRXhsZW9iUHZwVU5TLVdtaGxVRkxlVjloZzhMYkdBQ2NWZlVVZ09qMW1BWkMtbDFBN3cyTTM0bnJuV1docm5namZIX1JvTE02dU1wcExUaGpSUExZcGlOUmtUWEdZX2xqTEJzTXVmcjZYYkdMdkhpNNIBvwFBVV95cUxONkJHV2V4YWM4LVRpZHM4WHVNeEI4b3hfb1lxTzFVT1NvTm5Ba3ZndFFXRTRQdUhhSnhYRnBtdTR2MHlNWWZvTEtFeVRmUGdHRXhsZW9iUHZwVU5TLVdtaGxVRkxlVjloZzhMYkdBQ2NWZlVVZ09qMW1BWkMtbDFBN3cyTTM0bnJuV1docm5namZIX1JvTE02dU1wcExUaGpSUExZcGlOUmtUWEdZX2xqTEJzTXVmcjZYYkdMdkhpNA?oc=5",
-      "title": "AI-Enabled Longevity and Wellness Centre to Be Set Up in Gurugram: Nayab Singh Saini",
-      "domain": "5 Dariya News",
-      "date": "2026-12-11T04:03:20.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNm83ZFphYy1QR3duWms5WXdkM0Y1NlA3RnF0b29uN29DNk9hR1Q3dVNQRjVyUGxhendGUTktd1ZyUm5uM2JhOURoZ2t0Z0pSQjk2U1NyWTBvelNXejhFZDR0QkMyMUVHaGgzVXFuQ25Xck5NSHFibElkVEFrU2lrNjBTTVVLSFZraHBpVkVDSjlXMWdiRDk3U1VuSng5blRaaF9zU25lOF9KOW5iUVB3ckhuMHFsSzM5aHdLUUdKRnRxZXA5eF9GR29ONEk?oc=5",
       "title": "Gopin Semicon Plans Ingot, Wafer & BESS Manufacturing, Signs MoU With Gujarat Govt",
       "domain": "Saur Energy",
@@ -2632,28 +3172,6 @@
       "image": null,
       "states": [
         "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT1hsOWRRVnI3azItM1licm1PUmtBbl9YRVVfd0pGcmo5Qjh0Z0g2RGdMNGtLTi1oQVRyV3hfSlMzTElGbzFFeUItQjlaVkM1aTRnVzdLMTd6bzNJc1hxVExhSmVXZ0dlMzdFZGRwZExXODN6NEtBQTBRM2FjeU5BVHdNYmFlM3lKZ2R0cmhCWEpvV3VPcnFSTE5ZcEN0LVdKYTd6S19BcFZraDBOQ0piUEhLVElMWW9GbjVhY3R2aTB1Y3J0RVpJTkZuVlpvNkdxdXlLYmlB?oc=5",
-      "title": "Haryana cabinet removes Affordable Group Housing from 40% sector cap under DDJAY policy",
-      "domain": "PropNewsTime",
-      "date": "2026-12-11T03:48:55.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTTFyWG11WldWOS1HYXF3SjVxWkRHMS0yN3daZmQ2dGs2STRKTVZsQmxmcm9OSXdHeVJJb0ljaXpZdnMxRDR4MTUxV2pmUTVndkhEZXd5ZDZIMXFqblpFUkQycFk2U0ZLUHlrTWJkdkdqNmVWeVF5ZG1nQzBndFpkVVd5R1U3UG9VbThMOU50YjNGbEt2a016RGpNME9qdEt6aF9CdWNmaU9HRGhvajJKNVJNQVNTVTFhNU8zSUF4bS1NX0V0MXR0REJsUGRSbUoweUZDNnhB?oc=5",
-      "title": "Constitution (132nd Amendment) Bill: Haryana CM Nayab Saini moves resolution for women reservation",
-      "domain": "https://www.indiagazette.com/",
-      "date": "2026-12-11T03:40:00.000Z",
-      "image": null,
-      "states": [
-        "haryana"
       ],
       "inTitle": true
     },
@@ -2702,50 +3220,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XZ0JIeXdkWG0tbW43YV90alFBQk0ySHBTZTMtSWtjT1FyTWxJaGp4UGY5S2tiZk0xcVVsR2I4UEx0b2F2Z1BjWV93dkFGMkdlUU1WdjZJNjI0TmZkQWtCWFZlS2l6NFlNckRMTy1ubnNGNzFfRWp4X0ZR?oc=5",
-      "title": "Gurugram Sanitation: Residents Push Waste Segregation",
-      "domain": "Urban Acres",
-      "date": "2026-12-11T02:24:22.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU3B6RlpBYVgtemJBcWhWc21pM1hsQTVMNDZOWGtZempBejhUVEdhcDJPYnM3UHBRTG1JZUlsdjEwYWRXWFBVZE9TRzk5dEd2U3F4QkhXQVFOS1ZMZU44WjRIVUNHUjYtalJhQ3p4Ti1LejQwdjRDWEFVMWYwMlZYSnFqLWlFLXlGdVMwMTdGM19UUnVqY2pYaExPNGl1LWo5UEswM1ZGOUg3OHR6OUN1MGEtd0JpeEVPdVpjaW5yQnI4YWY4bjRqYk1TWdIB0AFBVV95cUxNb1kyNGdFM281c3pqYzlRdnl6VlpNVkFZNkpiZFdwMldHRHpLZjhiU2hUN3lSWlpOdUNlVmZKV3UzSzZHUVpST0p4eVVMMmtMLUp2VWlyT3Z6Q0tCVDNXMEFSMU9qWVM0Ny1NLTBERGF2ajhkcW13N1pPVG1mZEpxeVk0WnFfajlNamUxZUM5UjdHZkhlc2lnM2FrUW04cGluZ1BYd21LUlE2OExQMHp2cU5vRjB4aGVTeVBFYkdaRDFjMndGdlBfWHRmLWR0Y1dP?oc=5",
-      "title": "Fourth person arrested in Gurugram farmhouse MDMA manufacturing case | India News",
-      "domain": "Hindustan Times",
-      "date": "2026-12-11T02:22:58.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KTzdITGVUVHpSa2E3bEY3R1ZuN19jcHlvWmROVG1FX0RkWm9yRENERHhUYzVWUHYtODdJSTk3OVFIekhmTVlSVXNESGhNVlE0MlBNNm5PN19CbUhJd3NUUG5oV0Q2Qmc0NHpodmNuQW13Q1Jkcno5bEk3MA?oc=5",
-      "title": "Himashu Luthra on Building RERA-Approved Townships Across Haryana & NCR | Divine Vision Infratech",
-      "domain": "SugerMint",
-      "date": "2026-12-11T02:11:11.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOVhTWDItOTdNaURvQm4xMDBBbGVLN2JiOWVUQkgwT1NQbUYyMjZUYkhwRWNuUHA1ZFVBeTJUSWtrZGNaMkp2cm12RVU4RS1pLVdjcEFjU1RXVE15Yk5fTFNjSWVGNkFTdFlyNkZKbE1YSEFRZHJYdldZRHMtTmZFM3BxUEZzSjI1NU9sMk5CY2JCSmxYcnVNWlpzbVE3V0VnTWllLUdzazFVZHltbXhJcHpWdkJzbEVBWjlyWG02SURjbkU2Z0hJMGRRWHNnYUZvekZsLVFvb9IB3AFBVV95cUxQZHNPYXYxRVZoOXQzU0NPS3ljdWFlQ2xCVlNHSzhmZHJhQy1CUFYzSFlMUGoza3JoYzg3R3ZxUTVNczgtaUhoQ0hLV1BvZk0xWm1SU1dCV1FNS1lUdFVpSV9PUDZ0c3B0QUg2cDZ0RVdkaXNISGZLYUJGSWo3eVlZZEpwTzVFWVdDazUxdEFlNjlmUG5CRkc0Z04zN0lJdmJ0aDlTRTBkeG1TN3pOVXlxdE5xNXlBdnZJM1hTdmtSM2J5ZWdVYmRqc21rWlZ5dF9GandUOTV0OTBsS3Ff?oc=5",
-      "title": "MCG plans two more construction waste processing plants in Gurugram | Hindustan Times",
-      "domain": "Hindustan Times",
-      "date": "2026-12-11T02:04:20.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOG9rcTdBV2hZbG1kT2lDd0JjZ05KXy1UWThkaVRURVAzWDRIczZLcGgzb1o4RTFjUEZNQnRFNUw1Zmd0bDEtZnNLQUFwRHBIZnlfOFN3WVBEMk13YmEzdkNfQlU1eG42bUJpc2c3SzJ4QldDUEJydlRFZ3Rob1lMak9BV3JOU0JxemFOZjJEQ0lCQ05GWGZQQWN3S25lNEZyRGw2MndOOEs0YnM3ZklDZVhLX3NUNXNFcmpaSWJaOHZGaG93VUFQRGxNSQ?oc=5",
       "title": "Gujarat targets ₹71,273 crore in investment across six new ports and four shipyard projects",
       "domain": "Maritime Gateway",
@@ -2779,24 +3253,13 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON211dFBFZy12NnAzRkh0QzZteEpyLWpYbktPajVkWjBjRTk4dVd0ZlhSMUdUSG9OSWxGREJOSnJKVWMwYm5zMHUzQXd4V09OVHRhMXFFYmVKTXF2MXlZTFhEMHNNZDJFM3JuVjZNMUtkdWJCQWZZTWdzV0trTUY1VENiUkxneW5ScDkza1l4Z0tzS3pJTGhDYjdRRzlPZWgyR3p5d2tKZTZreGRsSExjbVR0OU9ET18wazZvMjljd9IBvwFBVV95cUxON211dFBFZy12NnAzRkh0QzZteEpyLWpYbktPajVkWjBjRTk4dVd0ZlhSMUdUSG9OSWxGREJOSnJKVWMwYm5zMHUzQXd4V09OVHRhMXFFYmVKTXF2MXlZTFhEMHNNZDJFM3JuVjZNMUtkdWJCQWZZTWdzV0trTUY1VENiUkxneW5ScDkza1l4Z0tzS3pJTGhDYjdRRzlPZWgyR3p5d2tKZTZreGRsSExjbVR0OU9ET18wazZvMjljdw?oc=5",
-      "title": "Haryana Nayab Singh Saini directs officials to expedite development projects",
-      "domain": "The Tribune",
-      "date": "2026-12-10T20:25:31.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQS2ZGSG5DT2J6UUdPUlBocVUzQTRmTzY5OGJHUGx3dGVpcDYzbzhvSnBOZzl3RlhfNGNIVFRRRk5FZ1dPVHhRVHlzVUVYNGw1QU9zVERvM19OWVZ4b0t0eWVkZEEzbUVzZHh6X2RTaG1fTFhDbXR0U2pYcVFxOTBDWGc5UFlJQ1BDMWZ0d3pSbnMtVHRubDFnTGU1TnVhSG8wZUdobGhBTWpueF90MEFiZW8yZG5udTFLRkJWOXhOWkplY2k5T1dFTUhQRjF6QjRtQjZNRGJVYlpPZTZod0QyeUhhZHpITk5CMGJXZVZCOTkzWlh3TFgxbDF3SnEwUTBUc1VQZTdid0JQN1lJc3NOT0l4U3RSMUhSVE0tM3ZneXY1X0I4bGZ5VEZnUXV3ejRnTlB3WjdHZTdKQdIBvwJBVV95cUxNQlRKbjdXVWZnMmpsbjI3VTJwOUtOVTFNSi1lZENEczJGVC1ZNk05aGJMb0VYUElvNDE0LXY2VVNQTXNINHlpeVBFblJvMWk0Y2wzd2tRTUNnRUJ3R0c5TGM1Q19PNEFjakMyeFJiblpjSjFoZndMNDFvRmdGajVPZm9iXzdvdll0a1JaU2tkMGNScGcyM2pmaHZ0SVpYU05IdU1FdzFpbWhrZ2lhOEJKUUoxeUprWm1hWlBjNkRlaUw1d2NNYUhrNlowUG1OVndBQXp3aElsY1pwTUhFX3JUNUsycFBZYzRkbjJfSTNfa0x3dFZSUEZGY0h1cVgzS2o5WDRLZXhtaThJUUxqUVZFVDBaUlJucURlOWpJSjhGU3VNUVZkTV9WaDVNM3J3N1VIWEdQZ1FfOFVmb0Nmd2g4?oc=5",
+      "title": "Special Investigation Team to probe Maharashtra govt jobs secured using fake sports certificates, says mi",
+      "domain": "The Times of India",
+      "date": "2026-12-10T21:39:00.000Z",
       "image": null,
       "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDljd2VvSVZnbXAtRmo4VFpKUWtCZ3R5Y2lDRnJiZkVXa0VVV3NBUkhWbC1kaGdxa0xxc2FBV1I1VkpxUEF5UVZRM1RPUXg0TVloVXhhYXBOSHBoVnZINmFickV0cnJQZF9HZVNWM0dOX1FsQmNUSzl2TU5lTXhUNVVlNWlUWGpRLTF4Q1JIS0tHT3liWVQ5NzduUlV4T050TmVfekRfMXZBNi0x0gGsAUFVX3lxTFB4OWN3ZW9JVmdtcC1GajhUWkpRa0JndHljaUNGcmJmRVdrRVVXc0FSSFZsLWRoZ3FrTHFzYUFXUjVWSnFQQXlRVlEzVE9ReDRNWWhVeGFhcE5IcGhWdkg2YWJyRXRyclBkX0dlU1YzR05fUWxCY1RLOXZNTmVNeFQ1VWU1aVRYalEtMXhDUkhLS0dPeWJZVDk3N25SVXhPTnROZV96RF8xdkE2LTE?oc=5",
-      "title": "Three foreigners held as Gurugram police bust ecstasy drug lab",
-      "domain": "The Tribune",
-      "date": "2026-12-10T19:39:00.000Z",
-      "image": null,
-      "states": [
-        "haryana"
+        "maharashtra"
       ],
       "inTitle": true
     },
@@ -2808,28 +3271,6 @@
       "image": null,
       "states": [
         "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSnBGSXNGdEtQcktZMDJYQ1hGamhKN3ZmT294Z291ZDliMHRfd2JhVTFYY3dieHE0T0l3WkdXQXItTHc2WTZ6NHMxTG9vNnJqV0JwNjZYSllEZmw0RERhZlFoTXk0SmlYa0JldHU3R3prT2lPUzZZbHVtaXBObE9JcFZMMmw3VmZaemZzbE1mNEtCV1Z3bXhINGVHenFvcUlZZGxwZHVORk03UEktaXZXaWVHdzNLUkY4Y3hGOWJUOFA3c0MtMmZEaXhHeVVzMkNLcXRqRnZaX1FBQdIB2gFBVV95cUxQSnBGSXNGdEtQcktZMDJYQ1hGamhKN3ZmT294Z291ZDliMHRfd2JhVTFYY3dieHE0T0l3WkdXQXItTHc2WTZ6NHMxTG9vNnJqV0JwNjZYSllEZmw0RERhZlFoTXk0SmlYa0JldHU3R3prT2lPUzZZbHVtaXBObE9JcFZMMmw3VmZaemZzbE1mNEtCV1Z3bXhINGVHenFvcUlZZGxwZHVORk03UEktaXZXaWVHdzNLUkY4Y3hGOWJUOFA3c0MtMmZEaXhHeVVzMkNLcXRqRnZaX1FBQQ?oc=5",
-      "title": "Fourth accused arrested in mephedrone manufacturing unit case Gurugram police",
-      "domain": "The Week",
-      "date": "2026-12-10T17:00:12.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMG02X1pMRzItNkIzNy1waTNDVnNoaFVUUHBaTDRHRWRhNEs2ejEtNnluLWRMOGl0YXo2WkJfbXEzSFVqUVMtdUxLRUl1VG85YWJoUkhCcmdJV0xGdlZyQUY2QktOQjEzcHZQNU9UU0NYc0VfWV9QMlJGREtWTUp4d2xIWHFGc3J2b0UwZXpTWTM5MldEcTNxWll1b1h4d9IBoAFBVV95cUxPSGNNbldIRmdaU05RUWt5MlJPWVdLSS12Q1Jrc09pX2dtODladVd5Wjg5Tk15M25VYzZJUTVOUDNsdkxoVGh5RW8wb0lYN2FsXy16WVk2Ti1MREI1RWg1N0JJMUN6QnVKcVl4VmtZNnV4VUhjcEJWaTB6WjRuODBidG56QnU2cGVKbG9TVDJZdk9TMkVPTGRwSGJxMHZRVm5F?oc=5",
-      "title": "Gurugram Police Make Fourth Arrest In Major Drug Factory Bust",
-      "domain": "Rediff.com",
-      "date": "2026-12-10T16:48:51.000Z",
-      "image": null,
-      "states": [
-        "haryana"
       ],
       "inTitle": true
     },
@@ -2907,6 +3348,17 @@
       "image": null,
       "states": [
         "andhra-pradesh"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbjczeEtiWUQ5Nzh6Q1F3OW0ySHlmUklwWGdfQVM0VUhOaUt3b25BVzQxdE1rMkdIMEg4TUpxbjFnQkVfZUJBZmdyTDY3SkkyWFZnZXFVdmxnNDJPR0xabDF3bGZiYjM3UzdNU3ZwbWN0ZnFBVGN1d1JMdEg5cEZ4T3lnQ0VOSkRDSzY0UWNsX1Y5SzdwSW56cnRWX1dLXzdyZ3p3ckFNOEVKTDBXWl83VTdsb0EwcERFaGNWTDlhSkR0clBSRU1welpTay0?oc=5",
+      "title": "Minda Corporation Approves ₹97 Crore Investment In Two New Plants, Expands Toyo Denso JV Funding",
+      "domain": "Kotak Neo",
+      "date": "2026-12-10T13:14:47.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
       ],
       "inTitle": false
     },
@@ -3219,6 +3671,17 @@
       "inTitle": true
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ01jSGg4a2N4NVVIY1hMMDQ1aC1UVUY5Qm1VNWFwTURjYW5KVzhyX2ZXalZoLTE5eFY5elRnZjJuYVVYYjlXNjROQUFNZDJkWDVoa0V5WGNRb0Q1NTgtQkRVMWpOMU9NcjhaWDJDSTZLM0lJZDI3WmtMc216SFBHVDhkRGl0bTNZMVdaeHlqdlhaVXRhb2I1YWJTbUdRQ1dfb0xWN200ZlNWenRmVkJkN0R4b3htcjdPRkZ4SlFqWkFBOGlZM0FXVzdfOE5mU3o30gHWAUFVX3lxTFBqZFZwbWx2eENPLXEtODJNT0FBYXZHWXhKcFJtTC1CUThNemFiUWZPSTdSd2ZDZ3dieWRzTnlyRk5CLTlVenluYUhnclB0YlE1VWRraVlyY2JDMW1lXzBwWVJrMUtrN1hzX2MyZWt2Z2I2b3hSMUthSXM2T0VlekR3N2tSLTFiNlRqN3N5VklJN3REYlV5X19NUjNyNW9DUWpDOGJkRktFcmFyaVhoZmlEOTFsWlIxQ3hnY2JVa3EwZmtHNWMybDl0b1p4bno4TnVYd3NUTlE?oc=5",
+      "title": "JSW Infrastructure bags ₹1,500 crore Ramayapatnam Port project in Andhra Pradesh",
+      "domain": "CNBC TV18",
+      "date": "2026-12-09T09:03:33.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeFJtZ0dFRUpJQi1oOHRMdHVHU3dRanZSc0lGNmF2MFZwTDJyUDRsSVFlMk1OTHkzaE9CWncwd1REeW42WF9JYUVza1VpMXhzY09MMEFGeDZCa2lLNUI2WTY1bEpVTFBhYllFekxOUXlVMnVNaHkxaHNjOWFfNUJBWkFhaEM3OGVmNTlUaDdwYXVaNFVpeGpZZ2tqNFkyU1gyNkktSjgtWUFCTTRVanJEeG0xSGFpQUJqSzJWem01SURNX05nYXM1NFpoeEpxNlpKal95OVF5d2NMZHctcVRUTEhOaV9Hd0RJY09zeGIzZG9rTDdRMHhXNNIB_gFBVV95cUxOZGVlSnROWWxucUJja0RDR1l0ZENfX2VLUnR5Q2E0aVFQOVhCSGtGUFBnSno3SmhYZldxZVFnX3h3ZTEyZHpfVnFvSmIxeFVLSm02NmE1eXRmNVVoTHRIVUViOTA2cVNrdVJMOGtwb2ZJM1FYdUlaLUhKMUNGNzNLTU1qVVRoM1lOdEZnMnZDR1dodGEzNUNwRWZDdHNabXRrYXQ3bWVwMlJpd0U0LXZNNTkzM1BTSGJ1R3lsNFFkSkl4Q3NHQ3loU3drQ19wUEtQQUJiR2ZkS0NYdzZDX0VoVkhiYmtQdUdCSTdCT3lnSzBPU1FJTFBzZF9CVE5xZw?oc=5",
       "title": "Budget 2027: NITI Aayog recommends fresh Infrastructure push for Bihar, Odisha, Bengal, Andhra Pradesh,...",
       "domain": "Moneycontrol.com",
@@ -3237,6 +3700,17 @@
       "image": null,
       "states": [
         "tamil-nadu"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1JUR2c5OFU2N3hXSEFJMVQ0c0Qza2l0UEZrMEpJXzlFNnEwQ1Z1bTdBNTVYUnBxYUlUZzNyRnFSVjBIV1FHVm5saEZBZkxfaGt6bkExa0xiLUZzR0l4MWhDVWlNSXBHUkJJRldfanF3Y0I4SHRaQkloOXZ6cDlYZmJKLUpKendkVjh4WmpiU0VVRmRoSXJhdzR5TXYtOG0xTHhNVnItbDAxYjVYSzFMN1QyRlZsT2VzMlJnejZlUDBNS3fSAcoBQVVfeXFMTzUydlNIcDhjYkhEbWZMZ0hDZFNSa0p2VldxazhfNzU3WUFmaUdaWTZ0Nk9TdGsxd0FweGY4cUVqUjJldXFEekRSZ2YxMHVrLU1naUtEZ05mZUxLYkV6dDZXeVpGOFVpbFZnY1dXTlZ0cmNBMHpZOTFEb1lZVmlJbzhQOVJEV1dRWHptLU5acnBZdldwUnlOZ0MtOVJWc2hZS3VBMFJEa1ZBaE9icW1SSmFUN2VLNGdlWkJYTTNqWjZnT3gtMnZVWC1aQQ?oc=5",
+      "title": "JSW Infrastructure bags Rs 1,500 crore Andhra Pradesh port project",
+      "domain": "The Financial Express",
+      "date": "2026-12-09T08:00:42.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
       ],
       "inTitle": true
     },
@@ -3648,17 +4122,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPME1YTklhUE5BUFJnclJYUXY2QTI0N09JMjdwVVF2WEc2azZzT1ZGRndROUQ1aG9vaVlfbmxzWWJBbHpjQ1gwTGh2d1Z2U2VuRURGOENtaFppaFJmc3dlbDB5SWdraVpmcHpKcy0tOUF3alEzQ2p3WUI5SWRGTHZGcXN0WTN6X3JNTDBhZDJVMGlvZ0dGVmpJa1gwM0pQZDJSckZQekFuaWJVdzYxQjc1RFl0SFE1V0lLVklkRW1FZHJBRk5YWG440gHMAUFVX3lxTE9YbjVUSlpqQ3ZGbjNuVzZhSGRkTlVtSUhaS2YzYS1WeHBHUWZtdk45ZHBUNEktZHFwU3pvRkp1MXRra2NaRlRXN2JXc1lUcVR3WERWOVZSdlJ5UmpvREJ1QlVGS0J3LXZkZzlQbU5oejg4T2NYbEtSVHA5RXIzWXRlVmFPY3B1a2Jwb1ptNVltSk1YbDRoUldDQVFVWDZZWUI3NlRRTWRSa2FHUktsZE13c3B3cTNQd1dGZjRQUW1SSEs3TjYzSHEyanRiUg?oc=5",
-      "title": "Anantapur To Get Rs 75-Crore Four-Star Royal Orchid Hotel",
-      "domain": "Deccan Chronicle",
-      "date": "2026-12-04T16:45:38.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPMW44bENDZ3JGQ3RPaktSQXNRU0RhTWdld0VPV284aWliZWhUU0tXUHlmUWhIXzhJalhvU08tclhDR090WWwwZ3UwT2M2dkMzLUVYYmptYVpiWlMzZW91UEVGSXNoc3hwZ2RLV3lXX0Zvd2IyT1JKT2Z2WC1NYWlRSmNIaEU2Y3I5djllcmZVVTNjaXhOeFhoOVh3czJBeG5aTlJPRFhXOTBObHU3WmJkUy1MMFYzYjJQdjZkV3l6SWpnZkx1WTRMaXFaTU12MXh3cGVnakk1SnJSMGFYSDJtSjNkUlF2ME5mNUFvaWFMSDRta0V2aEZxOHUxcVdkUy1yWTY0UjBzVE55M253eTJlQnBkdFNHSVdZQldRWllfNXM0QdIB7gFBVV95cUxQZl9yTm5ReTE0Q3VwM3BoczJLdlFlV3JQNHpsV19yY3M1RlExUVc4dVF1QlVaandCTzlfUHFKZlJYYmpQazNZczNKd2NKMDFZSnVJOHptVHlSR2RNaWN4MVZXb0ZmNWNwdmRndVpoc01BUmtYVDVRVEJtU0hiek5KNTkyenBTVWxhaGo1RlM2MThDT1F0T3JzaEJ1UU9JNUFhbWNKc3pRU21aRWh6RTZLVHFyVENMb1J1R0hfTzBSWFdTMFhWaEkyT25RUHBsTE90aWJ4MXJGaTBaOHdaR2VNMktyZDFjdHhJZ0ROZDV3?oc=5",
       "title": "USFDA concludes inspection at Zydus Ahmedabad plant with nil observations",
       "domain": "ET Manufacturing",
@@ -3666,17 +4129,6 @@
       "image": null,
       "states": [
         "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeTgyYmFkbGE4dWEydW9SbWc1Yzc3WS1zUDhPSmJIVDliMVcydmhLREU1NXlDeHNsR2V1WWJfSmp6WTVHM3p2QTN0cXlnUzdxS1d4M09mT0FEYkl2cG84UDNlV0NXVjNaUjhiQ29JMEZYTEFuZEtwd2pIdzdBb3VfbVNib1dJS2tYUlpkTU9WMkZvMTh5akpGOTlCMHBaQUktTzhSYTVoSUFCR0dOd2haUDhCZzVsMGtXbC1yYkswUVZCTkVSMGV5VGdnNVhUOEZweXlFdkdtX2p3NWxSeno4SzNQU2M2WFlOaUxuMzVuTDg4UXPSAfoBQVVfeXFMUGc4bGdnWlM5T3FsbTZRUmJXdng1SWcteTJWRXlTeUpBaUdST1hOdnhmUjA2UXBUTFJpNDBKbEV2YkpMN2U4QmNPUmFHVkNqemhQMGxac1pNdTNwOFVZcHZybmpWbmpvZzJwNDMxODVIci1yNTVtOGJ4UHZaVFBLZ0U4UnR1YTY3TzFWdWNuZlBqR0NpSnoyeDRHU1dyMHZtMmtxaU03dkVhUUZMMTFjUjZ1U0VXd3paSjdZUnpmcGE1VjNEc292bXV6V3pGTXp3YlQ1RklaSXU3OU9Rb0hENDItMlVfVE5RaHh4TEV2UTROU2d2c2piU3FVZw?oc=5",
-      "title": "Experts urge water, power, and regulatory safeguards before data centres in Visakhapatnam",
-      "domain": "The Hindu",
-      "date": "2026-12-04T15:58:43.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
       ],
       "inTitle": true
     },
@@ -3692,17 +4144,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVWp5UTZ5cWlEV0llU2M2aG1Xb3NjRGdlaV9IdHdLdkdBV3NJa2FtS1FwSHBLRnJYWGdRNHVOTUR3YmVaUWl1T1lNX0tNcnlIaFJ0M2VSVTBac2paTlYzTUxUaGZEX1d6VWFFQWdUNEpLXzR6SnNNYmJkTDNJdTFzeHZXWk9tRklyOG1nazJzMnYySXdjQTJWQmFPVWk0c3VjNk92RTE4YUROZU9tYUtRM21n?oc=5",
-      "title": "RINL and IIM Visakhapatnam Organise National Conference to Promote Low-Carbon Steel Production",
-      "domain": "Indian Masterminds",
-      "date": "2026-12-04T15:34:17.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUFJaZzg1blllVGpDOTc1d1I5cHFGV01haWZXdTUtLUZhTk1oNkdLYU5KMGc3eGlIT2dBTWdiQW9mcWQ1b1VITXZIR0RGYmZCZG9JSHRWbHRhaVd5M2cyNmJvWlNXWmZJdUs3Tk9FbE00Y2NMTWhyRU5sNzI0dmhmdE5oQi04bUpDX1pQTWlTeGlDSjRvWVRldXRwZ29GU2IzcWJCLVRUWllHMEY2OEJ5OVpYUTY1SWx2T0RyZ09FS3EwbHBNNkJxaFloTWQ1UnQ2bEJHbEV3LXhBd1EzMnAzVDJLbWFqUXdj0gHvAUFVX3lxTE85NzlpSTVjY01VZ2kwbFdydDlvaHhNNzQzM1FkZTRJVUhVVWdtQzg4N2NGT2ZpaGp5WUk2T21reXJESmlKUFl1TUFKNi10ZUEwemZxUVl0ZGVEcl9PbFhvZ1VOQmFWY2pYMlFMa2Q1U01aU3lzTENvVi1PdmlORkx5dHF4dmRDQzN6ZGF5VmY3cjk0YWM3SHBoemNVTjFTX1pQZDhsX3Zfd3Q5OU5nYW1CNGkyOGNGNU8yYTJITUI0TXZTM2VxMlFfTG5xR0xZU3picWJsQnlsZ3d6UG9MOGhYV0E3U1V6WW90MW80aGJ3?oc=5",
       "title": "BASF, Aether to set up light stabilisers manufacturing plant in Gujarat",
       "domain": "BusinessLine",
@@ -3710,17 +4151,6 @@
       "image": null,
       "states": [
         "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSFhYVm5mbjZZcGc4VXV6Z0x4c2VwbXFDaHN1MmkyM0xweFk1YWZGQ0EtTk5wbnlPczV6SnNQWmRqcHVlVHZHck9yWTc5ZTI0emM2ZWQ4a2dTVHotOU1jU0txblJQSjBHY0M2RWl0cTBlQXNfV0dyM3RaMm5SVUdiMEZNTURTVmpGNUNyUmpzLW9UOHM0Qk15T3QtYnJiOVZNMzlJemZBWFVCVEU?oc=5",
-      "title": "Andhra Pradesh approves Shree Cement’s INR71.1bn Kadapa plant",
-      "domain": "CemNet.com",
-      "date": "2026-12-04T15:08:09.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
       ],
       "inTitle": true
     },
@@ -3782,39 +4212,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT2hIWGxMYkNWQ2R6ZlZfYlJLaWY0WVI3djR0NFVuQVlDcjI0d2tseWNIZTZXZXpwZmpvNG5XOFQyTFVhYXBRa082cjN6SHRfTXZMWGN1S2ZxdmVZa2ZOZGJ6YjFLbVNPSW1Kb2REOW51Qi1sZTJvSzh5WG1Uc3QxLWo3Y1A1c1E4TmJBMEtRUWRLTW8yTmV5WlpOUXJKWGFQREtPQldBT2s3SHVrRldyY1l3?oc=5",
-      "title": "Neuland Laboratories Secures ₹149.47 Crore Andhra Pradesh Subsidy For Kakinada Facility",
-      "domain": "Sahi",
-      "date": "2026-12-04T12:45:39.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWGRKRG9mZFJMMm55MWFSNTUwMXFvLWhBeVFKTWI0QmtaUFV4ZzBPZUdLSldubnl6aWg1M0c3VFNHX0xUN0s1Zm0wZnNPQTNXS1lvdDZaUjdDdlZWbmlFQmJURE9lcGNJNHdybzl1dEp5aDl3MGg2MDFnSXRjWWxoak1xRXBXdGUwUGg5OGFTUUNuNXJKSEswYWk4X24yN2Rnd1FZRm5haVI3VWZ4YVZ3aA?oc=5",
-      "title": "RJ Corp expands renewable energy footprint with Rs 1,400-crore Andhra Pradesh project",
-      "domain": "Telangana Today",
-      "date": "2026-12-04T12:30:45.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdGdyOG5JWXhYRlJBVkRiWXJyTzlreVp5aW5oOW9zT3ZhaW53aWJzbHo2ckpLVlB5cVRUbi1Od3o5bXRhcTlrNnYyeWYwSzFqWmRQNHlyb0JwT1E5Zy1UeGhBSUtYbTVBemZxMDQ5ekt4VXh2cUlvaDBiMzlxWVZfbExZbGZDM0FhVlBtQTZfWkpubUNhWVJ3WEYxY01mSmFBdkdlVGtSZWstQ1VZNk5fcHdxNTh2Qm5jbWlHUkhrbGx1azBDcUpvY0lrdWZmS1ZTMWZ1TEIzOGNWemxQMUtGZGN0LVNka3RQdlpJQdIB8gFBVV95cUxPYmVZdFJhYWUtQmpVNjlRbjBJVFY5ODdUQVpkMUMwdXRydUUxcFZleWhLMlpzallkQjRBS0FCWkxBQXNWd29MNHpsYk9VMWtjNU1xSkdpbVQxMU44OFhQZXVpaTAxNlVmZUx3aDBvSnM2QjFmZDJCU0EtQUxhOVl0Vmd6dXhhcUpuM2docks4VVg5SGg2dlV1Qi0yQ1NMcEVGNjRRYmlOeTFIQ0pfZnJpam8xRmhaRzMxbl9ob19hektnX3lhRXpjb3hNbGU4RmhVMXIySjNiQm44T0FFZVAtaWJVSTQ1Y2hJNDdNRDVTd2Jkdw?oc=5",
-      "title": "Neuland Laboratories gets ₹149 crore Andhra Pradesh subsidy for proposed Kakinada facility",
-      "domain": "CNBC TV18",
-      "date": "2026-12-04T11:33:07.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeEhkLXN6eHF1ellFR1VYNXBINVIwczJEcWM3ZlFsQ25raFhfQXM5R2o2WWxub1YtOE1BdjZsUVpNcmVjWE9heVE1aTdZX2VEUlBQeVZ3ZmN3MEo4eElHYkkxdEE0RmhYbkt4NHpZTEdscVB6Y09DeGJOWjFJdXFGNVdBSzZGNndWVWVnM2RFR2xOcVlTbzVfY3RhdTdlSWNSRlRKcDJHemZHZU9icU5FbDY5VWdpVEhpY3VDbDdqaVBlcU9vN2x2d2c0OG83dHlnOUZYSzFHbVFXXzhIQ19GTUJ1MWJSOElqZC12cVNVY2lIOGpm0gGEAkFVX3lxTFBDTkJIaWNPNDhhUWJ1NkZISThsNUVuYmROYVpSRS1GNk9IdHc2ZHQ5RmYtd092R2MtOGtDOEtaamh6S29CYTRkSHZIekxVaXJybHNESFIzMExGeV8zWmUwZFZ4RWVRMlBiODVYSVE1V0hUYUkxNE1SZTFpMU1BdVV5a0I2blFqa0VDV1Yzb05jOXkycGZ5aFZiNUtEcWdNeVY4dkJwUTVpRTFDTkNEbnY0cFV3ZUxQb0ZJbmIyWkxydHU5My1iOFhjYVRYaUtuVmp3VzI0SThqY2IxX1E2ODJhSXB2XzJkTUVTMHNrLWxWTU9hQzREakwtTXQ4aWkzcjJwQ1Vv?oc=5",
       "title": "Delhi-Mumbai Rail Corridor Moves Closer To 160 Kmph Train Operations As Railways Upgrades Power Infrastructure In Rajasthan",
       "domain": "Swarajya",
@@ -3826,17 +4223,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbEdPN09qQVlvaHdpN1VvdGgwS0xYZWN0T1o1SWIyak83OGU5OFNLdXlQTlV3Um84djY0bDNkNkk3Q29iZkkxdWoxNG5NQmgwOHdxOUZxMU9Ta1NTYkFWT1NLQXFZODRTVDVrQW5yeDdJR0NGT3VmNnJwZC1qUnA1a0ZhV296RnNWbUVOMVdSdkZpZm9GVXRMVWdiVEIxM0ZQTTIybjIwU044dUZCWF9oMU9BNWNvbEhpLWEwZWJSbGxwa19rS2tfYVVwMEkyblhTUEc0?oc=5",
-      "title": "Andhra Pradesh Workshop to Examine Coal-to-Clean Transition",
-      "domain": "Construction World",
-      "date": "2026-12-04T11:21:46.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNDR3MDUxT00zdV9NTy1JWGx6UFNwNlpRSFBoc1BmYXVXaU0yOEo1b2lvOGJLQWVCNlpzcHhpdW9Xc2VYSzhBMmxPY3NnQ0dtcnQxMkVla21pSlJrUWNIWkVjUnZmbEdTNnpDbWNTUkVFMFEwLWEzWHFaTTZMUHpJTWg3N0prWWtPSXN4YWQybUpUNExTLW5pcmN4VTdBWGRzQUtTWUk3M2xyV3FWc3k4RC1fOXU5ZFB0YnJOa1l3N3UyVjJhcUlQcGpBckNlTW1FTnRrdGlKaEphMVUxMHBDN3owcWdPQ0dZOUpqY2l6ck1nemEyMWJMaNIB_gFBVV95cUxOOE13dGVGZ0szcnVob09iTlFOS0Z3WTg5VFVzdGVwV0UwSmlGT3lMNW5MY3VDSlR5VXZzSHJsa2NHOC01d001RUhGT2ZDNWVQenZJVHpuNGliV0JteThsemcyOTk3bGltbm9ER1lQVEVDbDdIMFJidDVadXE2Z0JscWR3OGtENEk4RVVZcUFXSEl0UzR0TTlpN1VBdXFNckpCSzFGTXdiVWVFcWstSG1aTnZoWF8wejlmQjFiMmVNVjBfU1NmMHNNeU96cWNZSjdZSjlhb2lQWUo4Vnp1SlNoNE44VVpmdTBBbVdoa2FjX0RLRm40NlNsMFplZ055QQ?oc=5",
       "title": "Zydus Lifesciences' Ahmedabad plant clears USFDA inspection with zero observations",
       "domain": "CNBC TV18",
@@ -3844,17 +4230,6 @@
       "image": null,
       "states": [
         "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb1FPcVcwRklBQkRjNl9URnNQVFFJMVhxd0JtUEEwN29fNXNNU1hsLWpNdUZkNDRSMEIyLTVKekU5cmxkTVlrdGt5bkRtQlRqUXZQd3NpZ3o2Y0pqc1hxRHU3MVlITTF0aTFYaHZiWTFJNlhoZzVkZHRhQm9fYkpJOXc3Ui0wdExPTXFTcldrMjJsWkhycGhjb25WNFZNYWV4WlF0czFzeTNjWUpBNmNUaWpTVEQ?oc=5",
-      "title": "Diamines And Chemicals Subsidiary Receives Andhra Pradesh Subsidy For Kakinada SEZ Plant",
-      "domain": "Sahi",
-      "date": "2026-12-04T11:02:46.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
       ],
       "inTitle": true
     },
@@ -3958,17 +4333,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQm5EU2ZXYjdPZjRDS01mN0FmSGtJeFRjbEZHY3Q1VV9adzRVUmp0WDRVQTNrNXpxRXU1VGxwM2M5OHlYRzczb1dWY1BMVVBPcGVxRm95VmU2RFZJaHYzUnhyX1lBWnJjME1TTXpoTzVYSF9CVFVkOXRMeEo4WWdfZHFBMllHZTZoRl9sdzBidGktUHl4RkZHY25QZ3k4Z2U2dlVTc01maXJrVlNsWG1xZ2R3T2ZsZ0pneDhyQ0xB?oc=5",
-      "title": "Andhra Pradesh CM Naidu Meets PM Modi, HM Amit Shah, Gadkari, Goyal; Discusses Key State Priorities",
-      "domain": "DD News",
-      "date": "2026-12-04T08:36:09.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOczJ1a0Y4SGVKMk5hNVpSVV9QVDEtbEJNSC1MZlM5N3A4cElUWnZXWFBRMUJ6ZUgzaGtIcGpOU2w3M0ZDZE5LVFU2ZFBJdHFXRi1TWng0LWJiNGtUcjhyai1wcUVEclRLUEpyQjRTbnYxcEJUbmMwbGI5Q0UzRkQtRUhlRFNhenhWRmhLN2Y1TnFwMnZNdzl1eUdaeXRJZHBETWZJeVZhZWdweGd2QzNkWDlSNURTVm5JdDZaXzlVTlhYSnEzYUp4OUZMMW5FOHc?oc=5",
       "title": "Samsung India's Noida and Chennai plants win highest global water stewardship certification",
       "domain": "t2ONLINE",
@@ -4020,17 +4384,6 @@
       "image": null,
       "states": [
         "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVGhRN2pTV2hOMjNZTDRMRzBINzlydlJHTEw0eFhrRXVkUWp4VWc5d0xqTWFfQVJMOF9Ra3dmdVVGSndmTWRSd2otaTdNOUxIeWlCUmw3OWZQWHFTN2VWVU41a25kYURjamZlOEREczZucGVIekVBaDc0THJhZW1YN3hGb1N0VExqTXZCOTAxYnJhSHRpQlpvYmRRcHF0dkRjR2VhQnlaSjQ4MDA?oc=5",
-      "title": "Google Plans AI Hub, Hardware Assembly Unit and Logistics Centre in Visakhapatnam",
-      "domain": "Hello Vizag",
-      "date": "2026-12-04T06:32:45.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
       ],
       "inTitle": true
     },
@@ -4211,17 +4564,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVzVfcy1tMDV4YWFqeks5bDVwWmNkbGxtX2tWSlQyOWtubXpqREpvQUdHNTNySTdsb2VWS3dhMlYtN1lKRWdyUHE4MDVnSDMxNHc0Y2FSTmdrLTlCalhFbkJ6ck1pMVJNUDhBM3NjekdaTlpjM0h5WHZURnRiUVJEWVp1QzZKSXpUNWtFOHpGSWhVVzVGZkdqVm51TQ?oc=5",
-      "title": "Volkswagen Begins Production Of New Virtus At Pune Plant",
-      "domain": "BW Auto World",
-      "date": "2026-12-03T12:05:57.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNM3BqUEhqZnEtN1dPVFNFaTN2Mno4am9Rc21UaTRfam5EQnJjbTRGd0diTWJMMG5HVHFZRjJncmQwSEFwczliYmUweFdoMFA0QXdXWGtJSG5Jbzg3TndVaFl3M3dpNTVva0VCMHlNRnM4YnRxUk1yMFR2Mk14ejFHc25SdnM4RlZReUtUMGFJRkh1bHNITHdRazdzSWdGVmJjVDdneEtiZlppQmtBUy1oSS03WW1ZN1J0VjZUR2pkRDZSUmZqaDVXMFoyekRSQ0sxOW8teHNYVG93T3VkWGp0LWFJWnp6Ukctc2lVcnBLYzJOLUZtOTl6X0NRMnBsZVJLT3N3bXJZUUlKWnlUMFpjM2pDcUVwUQ?oc=5",
       "title": "INOXCVA Announces ₹500 Crore Gujarat Manufacturing",
       "domain": "Passionate In Marketing",
@@ -4233,59 +4575,15 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRkxKMUhMSDFjYzJfczBMMVRJQzFWcDJEWkNlOUlUUmYzSG1JRzZyMHYwVVNPdF9aMEFvbDFQTFpHUTVqSFdRVDAzZGdhSW9fUUk2THlPZ2ViUTFTNnZfV2t1SnZtd0VCdTJULUdydXlvYVh4YkFhTzlTc2hMMV9iRzVVWEM3RnkyRG5QSHhGSkNKUUhfSF9veVRwbG9kNnNKalFnRXpTUFQ3RUU?oc=5",
-      "title": "Hyundai Motor India Schedules Investor And Analyst Pune Plant Visit On December 8",
-      "domain": "Sahi",
-      "date": "2026-12-03T11:52:21.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdmFlOXc4QkF5LW5oLVBrM3lkNU0wMXVWaEd2dGVMSWhNZ25scnVVSndxWV9rb09veFk5Q3I1X18yRDgtZkw2QlFpTC1Yc1FTS25kWndPWlpqQy1VS3BEdkl3ZkFFSW90NXZjOVFYby1LRXRlSmJQQ2kteWFxUGRYR00wWUJPSUI0T042YmVidW1sTm9s?oc=5",
+      "title": "ENNOVI Opens Technology Innovation Center in China and Expands Chennai Manufacturing Facility in India",
+      "domain": "Yahoo! Finance Canada",
+      "date": "2026-12-03T11:00:00.000Z",
       "image": null,
       "states": [
-        "maharashtra"
+        "tamil-nadu"
       ],
       "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzZLamlOSTJMcTJHWHdLSUdEckF3OTVoeS0wQ19TT2wwWnVzeDVDYW5TUWJSNGhzSWQtWDVIUmlQVGxDY0dBeDlxbmVKcFdlc0FpMmtMRUxVNjZhaUtYZlpPejUyM1Zud0lYM0tfNUhQTzFxNURQT1VPbElVeG1oWllOb0hNV2pFa0tkZDBHYm9GV3BHR2ttckgtUWRpQ3BrRU56NnFwTXY4YUNZazQweEprd3cxLTNLWEl4UVEzbmgxZ0U?oc=5",
-      "title": "Hyundai Motor India HYUNDAI Emkay Pune Plant Investor Visit",
-      "domain": "Kalkine India",
-      "date": "2026-12-03T11:40:00.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOenBXQkpYaEcweHRpLXNnV0ctUXNGMmpZYkVzejdQZmNMQ3R4VWhlTWRqXzVxVFU1QWY3TzFQVE1Yc3V4c1piZFYxekdtLTFGcVFjbW9Rd3N5Ni1XXzFQUDNLNmwtRkNBazdwVURQeWJteGR1UE1lRGxwMXpwejlrNHRnUDV3WmJlR0dYZ043RXlyMGRHWGMtTHhUZ2wxQzR4ZnJqTkVrYWIwZTJWWW5RbnNn?oc=5",
-      "title": "Hyundai Motor India shifts Pune plant visit to Dec 9 with Ambit",
-      "domain": "scanx.trade",
-      "date": "2026-12-03T11:39:37.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd3MyaGJjTUhJZnpxT0REb3pzaHdpR0FUQzdFQ1dkY0tiNThfaFdWcjdxX1lENGMta3BFdnBwUDBKbWNxWXptNEdpeldTajU2cWJqRV9zVnNZdFRzbldwOG9tX003cm0yM29JRmt6dXpTbzRYTi1rWXhDWDdGVDAxcGVCSDZTXzJteEwzcVdhXy16TWN5ZkQ0UndNWG9VQUdDemZwTExCTE1hQlpqcS1TY0MzY09oU0gzSG5xeXdDaml3UFl3UUE?oc=5",
-      "title": "Hyundai Motor India HYUNDAI Pune Plant Analyst Visit Dec 2026",
-      "domain": "Kalkine India",
-      "date": "2026-12-03T11:39:00.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeDg3aUNBTTdTSlVKZ1dTUVdqUFMtSzgwUEstVUMxTml6VC1nNTR3NEt5cDB2T3ByZmlFSHJocE92YkpXeDhIZGFQXzJWdGFKZW1OdWY1b2FpSGg4RDN6ZlBLeDA1LV9CZzBObG9QTWZUQ1FQRzg2RHJOekFLNHlwWTRkbTdITjNhcnAyMzJTSmxJUVB1NnA1Q2pNWk1NdWQ2T0t3UVVMTW1zdEh6a0xqNndLXzhwOC1LSG5rUV9QSnplaDNMcllTVDMxRUtGRC0yNmJzdEtINTNYRk5ENHNqaDBma9IB6AFBVV95cUxQbHJPZ2MxUW1nZFVHTzZHNmJNMzFxVWQyZmVwelh6WU9vRV82TVpUNF9VMURXbUtkb2RuX0Z6OVpJNUZHekRhcEtBek9lS0dGNEsycGVnX0dYMWpEMTR3UDNIRFlxMEFzRGZVdmJsUXdBYnAwbTZRRUZBbjVrRHc0bk5ybUdxeU9GWWM2TlJhYThSMWFiaWhOemVGX05EMHVjZ2NHTzJxeG5nVFBxLXFGczRBXzhhUFZ0Mkx3Nmw3dnRjbWp1cHJGVGNPQ1dTcDUxLTVTSmdkcElSSzVCQUhlX2loc3JjMk93?oc=5",
-      "title": "MSEDCL projects ₹62,871-cr capex over FY26-30 to strengthen power distribution network",
-      "domain": "ET EnergyWorld",
-      "date": "2026-12-03T10:53:17.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": false
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObGlnc3dHWEY4RDVtaVYyWmM0U3EwV3VxdnJWVGNMalpRYzYxeG44aG9hM0ZFQ2FYRlI4bUtrWHlRS1ZQeFBXWHF6TnJUaFIxbTBQU2dyYlcxbW9ZUFV1alkwMGhuNm0yb0VoTFNfbF9vWFR1UDhyQUVtOENoMkNYTXE3d1dZN1E4eVg0TGt3SXBXUUYyNGFXZlVZS3NiRi1PdHA3TFZoUnp6N25RR1F3V3BydzJSa0dkQjIxZ0hzY2d2cDdRa1hmWVRQell5RUVYeHBtX0VYNTlQUWs1N3hveWFEdlZBNlHSAewBQVVfeXFMUGxpeWdKUlhJMGhfaVRTdm1JOGttcTN2bF9BZUlOemNjZ1FLU0Rya1d3bFFINjA2SnVBa3N2VWZjc2J4MDFvOFl6SC1ndWJnSmVSWkVScU5HdEFWQXlYRkJ6al9CeXEwZ040MGE5eFoydU1hd1VHNjc2VDdGd005aVRqZUIzQWZWdFlpODgwQ0xYZWF5T1ZKWXRQVDdDbmZYOERxd0lucHdONmFzWXNJeThPTGh4SEdFcUU0TUE2UFFtN002Vk5Ib25GdzNua0NieTZ5Y2VRRlF0eG5ndzJ4Tm5FNmVpWTJhNnNTdmM?oc=5",
@@ -4321,39 +4619,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS0VfUkFqN0FTdlFfNkFfLVU4ME15THpiVUtwUjRpN1NrX3VQY3E0ZmhITnM5MzFOd21xbTVEY2lBbmRKcGJzRmpRLUxWcEtlb1pDam1CMnpTMjdqRDc3X2FHb2txSlJBM3hRbDMwZDVtYkdSUm9McXhNQ1U0Z2xwSWItQjM1eVlXX3ZYUHFlSWNQd0xJQjFkeVdkbVUtOWl3RFF4cko3cG9lQ2s2UnNueVJDRTB0dXlRS19hdmNWSGg3azNsY0pmSUN2ajA?oc=5",
-      "title": "New Volkswagen Virtus production commences at Chakan Plant",
-      "domain": "Motown India",
-      "date": "2026-12-03T07:42:54.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZERPcUJzMU9HaXFkRk5Sc0t0NENwUzZEU09wNkQtWVkyTlk5Ry1mTUgyWTMyVklyNEE4VzlySXNQN1FtNHNBZVlGWk50Vzh5dkg0YllDZ1R6UGNRYUVVNExGQjBhbXVXZDNxQWh5cmJLZWpxZHM2X3JKUkFreW5MVHgzbTYwcjFVeW1qMDZKU3ZHSXdiWHfSAZ4BQVVfeXFMTXdrODlGTjFuOEQ3R3FKSzNpZ3BmMEN0U3J4ZVg5aS1PVlpxcDRrRkx6YV85OVpiWlM0d0tramc1U0dGNDRNdEJJSDJvUGEzb0RlSVoycDVJR3gtZWpNSFJjaExfeGdhMmUteGx5SVM1ekJlNGdtaU9FRGxrWHJyZlk3NVU4a0diaVFjTVIySUdIWkl2YmVpSF9uSFIxTHc?oc=5",
-      "title": "New Volkswagen Virtus Production Begins at Pune Plant",
-      "domain": "Autocar Professional",
-      "date": "2026-12-03T07:01:29.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDNsd3VDZ3hnN284M3RPWHZMN1M3c0RHMEJLQmpnVENKUElWeHNhTWpCQ0IwclFtUFhNeGlnaWo1RlJuNGFGR3lPbWxPM2V0V3hxRGROSkJCZWE2Y3B4bmEwcXg1YUZ5c3FjSll0cmhMbWJkcU1MdDJJR3RTUTYzODJZNE1rR00zWHRzdzRsbms4SFNSaEVUOU9ucE9TVXl6UmVIdEpvNktRQm1qYWc?oc=5",
-      "title": "BRICS ICT Working Group focuses on digital public infrastructure, governance in Pune",
-      "domain": "DD News",
-      "date": "2026-12-03T06:30:32.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://www.thehindu.com/news/cities/chennai/expert-panel-begins-safety-assessment-of-dams-across-chennai-region/article71769324.ece",
       "title": "Expert panel begins safety assessment of dams across Chennai region",
       "domain": "thehindu.com",
@@ -4372,17 +4637,6 @@
       "image": "https://www.nyoooz.com/api/og?kind=story&city=coimbatore&lang=en&id=blaze-guts-mattress-factory-as-flames-reach-nearby-units-on-2026-12-03",
       "states": [
         "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTGxPaVBaYkxmcDNuXzhZMFlMZzVXQkt5ZUZERUNDUTVOeUs4c2xhRHJOV2djVU5IZjNMZ1pwbWZ4Rlp5b2JjMERUZWdiWHIxV190RF95aDI0QW1reFVZSHdDX09uWFc4d2F6Ny1nUFZsR3IxRkVOTW1takxnM2VtMzRXWDJ6SkVNTVBYb1J5YUtuU2gxRmJFaHFHclRNTXlSSlBwMWRHOGV4b0ozZVFQdGRB?oc=5",
-      "title": "Mahindra plans ₹5,000 crore aerospace manufacturing hub at Nagpur’s MIHAN",
-      "domain": "Maritime Gateway",
-      "date": "2026-12-03T02:44:21.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
       ],
       "inTitle": true
     },
@@ -4805,50 +5059,6 @@
       "inTitle": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdzdHZHRMNHJpQmQ0cXBROE1rSlpYbS1CclVhdE9FclhjenpLYnFudjExMDV6amtLSFNiUzkzTUdZZk9NQmY5dHBFU09Kc3BlWF9yYTg5QllDY0pCemd1b2NwVXo3Y2I2VlZ4YWE4UEM4RTRONGRHRGZOVUlld2dIcjdHTWpabUxGbVd2SWx2dUtEdGk1LUZLUHpJZ0RXUEplX2FGbmZyYWo3SVl0Y3cxdWR0dUpWNXB2cWhyNzZXTF9qN2RYSjdVeF9kRGJfc0FD0gHWAUFVX3lxTE9OOWZ1X3ZhVERlV2dBRGg3ajJCYkpWY1VJQkVoVzhXYXJIclBNaTE5Wlc5c2hqSE5EY0djeWJSM0VPMmFWaTVjYi14Z1B1X2t5N3RlclF4bEhhQ2pVeThMY2FZSVdfTUtabjRDR3Nua0l5aDl6YnRZc3l0WjA0YUd2U0Z6NkZtcERZYnFZZ2t2ejhUSjJxWVcwT0lQckg3bU8zclRHSUl3Um8zdnlnNWVzRXhtWkVjb0RvbmswbUZsb2tQc3FJZHd3eVJOTHFxa0VHXy1SREE?oc=5",
-      "title": "Intuitive Surgical to invest ₹820 crore in Tamil Nadu robotics unit",
-      "domain": "Business Standard",
-      "date": "2026-11-30T08:24:22.000Z",
-      "image": null,
-      "states": [
-        "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdDZQZ3RpclhRY2loM3JkZzFTZGZSZlVLNlR3VHZUR1ZBN2thMUtEQVdwaVl3dW44UTJWT01KX0NTemdONk0tbHZmUUhMNDdseDllXzZKUUt4VVZnb3dPS0ZlSGxTOXVxSDFzckN6XzczRjlCcnVaU0J1YzNTN21xclVKWnZOejVQdTZXRlAtOUxpTm44ZGkxVTM4S2JWUlBhLTFTaA?oc=5",
-      "title": "PM Modi highlights Tamil Nadu jaggery export to Europe",
-      "domain": "Inshorts",
-      "date": "2026-11-30T08:14:01.000Z",
-      "image": null,
-      "states": [
-        "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHhwa0R0LVV5dkd4bEpzcG9IcHF1Z2VPTjVENmtrM1MtYlo3ZE44cTFwRmhxdm5LU2g0VlNLT1M4aFZtY0Y5R3VsYnBPWmoxbWpwNEwwb1RmblF3dGJuaWZjNkIyX3dvcGNUM1MxQWhwY3R2WnFxTXFvZVRYLWhNRXVkNG9VaGdYMmJudW1qVC1IYTdNbDZkWDN0VkV6RFFteDFtamlnaFRlckdsVkNWajB3QV9Tdnp5NUk5U05jeFdKaXB50gHKAUFVX3lxTE92VlBIMVIza08taFp5TmIyM1hlc0I5bnJFNC1BRW5qZXliQkpMMXU2ZFdFLUxOMFRtdGROeHRSbm9aNV9vZTFacGFsT1NnYzctemtRbzd4WlpsdHJRd0hmSDI1aEJTd0VaSTNlSm0tckh3WlFUVTQ4c3F1Q0RsOFJ5LTZPVVctWEFwSlVkbHB1ckdUcllfb3lEcXYyNjdWY2ZrQWpsSG1kVFp4bDhDeTZUMHNYNjR5a0QtLVFxWXhXcUZBMklTTUY2anc?oc=5",
-      "title": "Tamil Nadu Signs MoU with Intuitive for New Medical Equipment Plant",
-      "domain": "Asianet Newsable",
-      "date": "2026-11-30T08:00:02.000Z",
-      "image": null,
-      "states": [
-        "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUkpoRkhObUNlQWg0cUJOTXJXdGFaMEtrYnJFNW95bDI2dkl2TG1xbVFpWEpMNTNfOVd0a0paWVdwNzJNdHgxUWhDcmx3ZFotTWYwRTFlVkdYYy1WOF9fMENobU96b1Nva1JMUzEyc1hsQl9kWFAwUEF6eXBOVHhnWThFZFIxTEZjZVM1ZjVmSW1lUHVFUnBXQkxR?oc=5",
-      "title": "US firm Intuitive to build first Indian factory in Tamil Nadu",
-      "domain": "The News Mill",
-      "date": "2026-11-30T07:52:18.000Z",
-      "image": null,
-      "states": [
-        "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlTlZxV1ViSk9Hd2R3TEN1OURETnNSakhCakJfVUpGNDJyemdDVEtialB4dXBWWnlmeVlwa0lnS01EUDBIc05NbHdqRFRFMkRLS1ZubHktRldvZFVac2NQYm9EYi1nWjR1WUxDUldVV3NNTFVFTG1pdkp0aXI?oc=5",
       "title": "Uttar Pradesh Bets on SAF with ₹1,000-Crore Incentive Package",
       "domain": "Aviation Jeta",
@@ -4856,39 +5066,6 @@
       "image": null,
       "states": [
         "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6WjhVcmpTQnF4STh3eHl6MlZ0dWNBaEFHdTBvQ0l6ZGwtcmFCR2xieVRQVkw3QWkzNjhrZ2ViUG45Q1NNb21oaktlMWxuRERfUDQxSmhjdlpUN3FSd1VNVWRHc2hMVEM4YzRFdFdFTQ?oc=5",
-      "title": "Intuitive to Invest Over ₹820 Crore in Tamil Nadu for First India Manufacturing Plant",
-      "domain": "LiveChennai",
-      "date": "2026-11-30T07:37:18.000Z",
-      "image": null,
-      "states": [
-        "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOUlPUlZMV3h2aXA3V2V5R3lJdnpTQm91NHlPb3JOZlZMU0F3N2tURkt3b3RwTTBzUGZtejNkMTl6UXBuSlJQTzNZM0ZHTERnemV3Njh1ci1LNjQxTmcycWQ3eXBZaVZWcTlERnpIYkNuY096dDV4RnQwenVDTXk5QV9WdFh0Y0p6QnYteWkxa0dnRlJtVlNTQ0FlMjVuNTB0ZFlqTl85Yw?oc=5",
-      "title": "Intuitive Surgical to invest Rs 820 crore for first overseas plant in Chennai",
-      "domain": "FlipItMoney",
-      "date": "2026-11-30T07:29:46.000Z",
-      "image": null,
-      "states": [
-        "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT2xQY3lIaVNPSTEzTUlTYTdiMElsREJva3E0dVBMQVN1ZjFyRndCQlBVMVBUS1FXZ1hXazRPUmtyWGV0dEdzaEROSE1uT0VBQTVxYjd0MWNEdXgyWDNFNzNHdUo1dzdsVjdNM1BQdkxKSS1nRWZmV3k0NGwyOXN0MWNxNUJHS21RQUg4cHFLeUVHZ0psMW5ubXZPNW1vcnVwQVA1MVBzcUZESjdNb09HeVZuWlB3UTVHVkp3WDZubS14VmdmVmlMVWMtVzhBTDJVZS1yNg?oc=5",
-      "title": "US’ Intuitive Surgical to manufacture robotic-assisted surgical systems in Tamil Nadu",
-      "domain": "Deccan Herald",
-      "date": "2026-11-30T07:29:30.000Z",
-      "image": null,
-      "states": [
-        "tamil-nadu"
       ],
       "inTitle": true
     },
@@ -4904,28 +5081,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGQ5RHBkYkFocEtMcGtybUxIQnEzWl84UnNqSGR2UHJaTzVWTW1GSzItYV9VRkVxZUx2U2dxS1VpVUVGbzlha1BYVmFMZjlWVzc2Wk9SMDJua1JBU2tSSU41YTlESUtDWENJZEM2M3UtWlZnQTRMNFp2QjB0VkFvdUs4eWVnZGNydHluN05Tdk1GU1kycUk5c2twbHhLVVFWbWhlYUpmSQ?oc=5",
-      "title": "Refex to invest Rs 10.1 billion in CBG projects across Tamil Nadu",
-      "domain": "Renewable Watch",
-      "date": "2026-11-30T07:18:03.000Z",
-      "image": null,
-      "states": [
-        "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONVFpMUJOTDRTY2VxUWtSYXRFUWVvLWpocERuaFgxUllYQ3AwUWwtTFpkeXJiYmg5amxFQ0xIUFYyZmpVQXNpYkNFUjQ1alhkNDBZNTRzcmI2NTF1V3NNZXREdXoteXJfT3F6YTgzZC1PYmVIZlAwXzNNVDJxc2JMbUhfRnc1YjM3aTVJUDI4VWFJSkxTSzByTGhObUFSTlFEbklHazBLZmE2c1ZzWEhLejV1OWQ5VzJwR19FNF9pVzROdGdzRDZwai1QYmw5b1U0WnN5UnhiTmpjYTRzT2thRVJQb09ld0NaODlrS0RtN2x5WEt0QkdYZmVSRHVqMTJJanpvTnhEOFZXZ9IBkAJBVV95cUxPVnlDaHV2VkdMeEtiTFpTM0JFRmd3SGVzRG56WG5ERVR3MjVGS04xX1EwM3JjbnQ1OFdCLVlrVFpEdDh2dGl4QktsSE1yeXlJcTJIUjJDUlY4Q1lKVE1QQ0hkdy1FMmpSd09La08zWXM0SnJXM0lNTTBXMHFWbWUxcktoVFRKQ2pxcHJ4UE9yRXE2S2ItTXF6X3pZcGh6Ql9LN2h5T3NmeFR2aTE0QTlxcW9OWlBtVUkwd3NqaUIyLUZ1eUd2ZnV2VUdueVhZM29rakpfbk1DbWJ3NmJCZ1REMHBsb3lSd184MWZCR1BDYXF2aUo5ZVNEMDJkYjA5bkZCblNFV2h3WThfT0V3SkYzVg?oc=5",
-      "title": "US-based Intuitive Surgical to set up facility near Chennai with ₹820 crore investment",
-      "domain": "BusinessLine",
-      "date": "2026-11-30T07:17:18.000Z",
-      "image": null,
-      "states": [
-        "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV1N0M3VRS3pnNnlqNzdJemRMemNTODlzd0VjSFhPNTNKVlBFNnY1eTdPd2Z4eGJwalc3LUJpcWdNbEdENkpFYmlVUmVHM1htMXpKR1V6Z2k5blhTdjNqQmtSMWpWbzlpQUZUSWZJQWZyM0YwVnk3ZngtdG5Pc1RqUTB5OU1ITV8yblFyODlZN0FJM0dXeXR2TlVOeEZSdWw1OGswbmlSZWZCUQ?oc=5",
       "title": "Uttar Pradesh Faces Household Budget Crisis Amid Rising Costs",
       "domain": "India News Network",
@@ -4933,17 +5088,6 @@
       "image": null,
       "states": [
         "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVi1TaXo3ZG13VEFHSXd1TjEwSnhkd19oazVXMVNMbE5UZU51QV91X215b2xJR3pwems2QXhyRzNBZS1SNHVSbW5KRlJhcDUyWjFsdXFBQ3FHdC1pTUoxQUYzemJNcXFMOWJkNHVYLTFpZXZhcUJBUGF2czdkVFItam1qN2o3SGZ3RzNPeGJrYXpkcHBNQU5j?oc=5",
-      "title": "Refex Signs MoU with Tamil Nadu for ₹1,010 Crore Investment",
-      "domain": "SMEStreet",
-      "date": "2026-11-30T06:57:37.000Z",
-      "image": null,
-      "states": [
-        "tamil-nadu"
       ],
       "inTitle": true
     },
@@ -5047,17 +5191,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNFJSRmlwMFh6QW5qS3hVaTZvOU5GMDlLbnk5RjRGeVpxcVZ0RWtQdkdmaWlRZnJCYWVQQ3g3eDcwRkRNUUhDMXFaaVVqeXV4X2JGQzFtRnUwdkJnV2FvY3FxYmFYN3V2c2JxT0U3bXJ2QWU0ZkszckdDaUdPWS1KeWZFUlBDYVp2eE12bEQ2MGF6RVNrdHZBX2k4T2tGU2NNX2RmNmRBY1J4V2kydl9SZ3pDRTViNTBvZnhNUUZaSXc5STRpNmZXcmZYazdZSVZQWlJZUlNwNGNUUEpTR2dYZWN2YVJEOFJPdFcxT2ZoRkc1bXZJX1ZUY3ROWll6cTA10gGGAkFVX3lxTE1GdDZieFd2U3dES0l3MGM4dERwc0psRjlIenlPU2FYWG92Q1hab0FieXpzU0lHcENNUE9oM2JsV0JmYkxvY1Vxb2QwdnluSGMwMmh4MG5WS0hBZnpSRHdYQ19RMmNyd0xqc3REVTRBVVBrNGxzRE1kVFdUN3pHS0xkR2VOUFgxa2xhcTk4VDl5YzJuZk5RNzAzWVExanhpeVdWYjZ6WC11V0gxclN4elZYalU3VFRkS1NMcFJsQm9oeUE4NjhVUFFDSTRMaDJmVnNNdktMSVBSVnNQRzhmajljOEc3R3FlNmtXMGoxQUJ4Vmo3cVRiVGdkcDVNS1hnYlcyd21TTGc?oc=5",
-      "title": "New Noida: 71 sectors for industry, 19 for housing; all about Dadri-Noida-Ghaziabad Investment Region",
-      "domain": "Moneycontrol.com",
-      "date": "2026-11-30T02:54:22.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://www.thehindubusinessline.com/markets/stocks-to-watch-today-itc-hotels-bpcl-lupin-railtel-capri-global-acme-solar/article71758262.ece",
       "title": "Buzzing stocks, Nov. 30: ITC Hotels, BPCL, Lupin, RailTel, Aditya Infotech, Quality Power",
       "domain": "thehindubusinessline.com",
@@ -5071,28 +5204,6 @@
       "inTitle": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeWJzMDFvQUdrbm1DYU5KOERZSE5xdUJyeXZiZjdLZ0VXWEdRNEtEclZRRlZaU1JZZklNUmdyRm9vYjZadXcyd1BWQVRFN3EyUEVwSHRWWHpWbnI5SFVRWFA0WWdaYXZEcjhCUmxqcnhPWUQ3WElmZVlLOGJ2elNaSUVfRElQb0pEV1ZfclBUYzlZRHpUdVYwa1VBeDhDUjU5dVpNdG5GTF9LZl9GYnVmeEdEdFdhR0dEeThubTNheUUzTUM3VXVqMGh6cUVZSi1LTlQyTEF3ZGx2NU9BVkHSAeMBQVVfeXFMTkVSWmpUdzM3UzJKaEotVkJUWEFrNE51eThiYXVjY0prdEdha0VRTE1Fam1xZ1FsRW1LWkJEcmJmOHZIaUtaZWpscFJ3eXdmcHpVOURPTC1rOHVUQXpGU2dlcU5fdzVuNkVtTC00S1k0cml0Q3VqUFZRcEplcG1kdkRxdXFlNldwU0xkX2dzbFM5S2RiejFHbkhlVnhMT29PdTVwRmNjc3FvQWtFTUdkY2plSjk3VEV1NzRxbWlLTkp4S2t5ZUx1bWJEeC1VenJsR1dzLUFrVFhjdUd1VHN4UXFaXzg?oc=5",
-      "title": "Lights defunct, roads in Ghaziabad’s industrial sectors raise safety fears",
-      "domain": "The Times of India",
-      "date": "2026-11-30T02:29:00.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOa29PdHo5TWphVG93QlBmOFlQMjJZM2hWa1RzeEtkaDg2WWJaZXVlc2NJYlFoOTJnS1djTzhFYlB4TXFsdGxUeVF2cnpMb1J4dUROdmpTU3lISjYtNGdVM0dHR0FTSFMxRGdnME90aUloWEotUTlHaXl4VzIzcnQwSkxyY1c4bkpDVWNfQ1dYaEY5NDdTSG5rcXRVdzg5TmExbUxXSmY5c2VNZ1VUb0RwNF9oMGJTUUJURlRoYllfUVdpMUhBVVBuSGVqbmo3V1lUalExaEdmWnBpLXJKYzRsd3dn0gHnAUFVX3lxTE1LZy0wOXhyMVRvdGhxTXNsOWwyNDBzb3V2LW9BZlQwRDNmQzR0aGxCcUd5NWhDamhWWkpheTY2VmttQl9wOFFiZ2drNG1TdXVLVEozZ0VKSHBMSkh1UXlfdXlqSXJXV1F5YlVtZzZXTTNPNUV6Um5FcERuQU01Q3dtd2hEUTVjQV84WUJQb2lXVVVGaDJkNnFtZk9qSHZlMVpHaC1xcHRRLXVQUzVaM3ptdVZZNk5KV1Jtd29BaDVKY09MRmZZUmU2UkZqYTJMSUdEa2RoX2hnUko1TU92NkpjMmpUWmM4dw?oc=5",
-      "title": "Focus on industry: New Noida to have 71 sectors for factories, 19 for housing",
-      "domain": "The Times of India",
-      "date": "2026-11-30T02:17:00.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://www.thehindubusinessline.com/companies/adani-plans-25-lakh-cr-nuclear-investment-across-four-states/article71751814.ece",
       "title": "Adani plans ₹2. 5 lakh cr nuclear investment across four States",
       "domain": "thehindubusinessline.com",
@@ -5102,17 +5213,6 @@
         "gujarat"
       ],
       "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbGdoR1J1TERwb0thVzFIcmtzTjQyTWM0RFBUV29XOF9DbEVBQWs1YWhvUklMbnItSElIcWpINE1VRWdLcklseEdCQm10emJ0WFdfY1hxOElOWmVOekhjX1ZSUjFmNWRpNXZoeENLNVNzSHBKdmpGaWhXLV9Vdk9zRlZ3eDlVQkRtR3NvQ0dVLUpfYTJrdG81NmxRNTNKcHBBWUxsSndkVUhqOUphQk1ISktZWFBPWlRYMFJJVTdjSHp1ZUtxRVo2Y200bFg4Y1lxbGQxdVhiaDhPd9IB4AFBVV95cUxQbFQ0ZUhuVWp6WU9XVFFDVlktZS1qeEVyaFRKVzhVVkhieEFINTJKQzMxdTBUaEM0V0t3TmFJZE1rSXQ4RVVuZ0tmZ3BmXzZ0RHN2TWh0NkUxM2hscFUwaHVRM2JiQkRETmtfS0g1SGcwTnZBVjQ4R3NYZ1RWZlROM2FxNVcxdThtM1VKZjBaSUc0S3pTUkI3RlY5YzhsaEhhYVFBeWVQdGRTQXJtbElHWFk0N0VaM0VjRnJfVkFROXQ5RFJsRmNubDQ4QXZ3SnlmNEwwd3JXblliVmRuU0hIUw?oc=5",
-      "title": "Uttar Pradesh’s imploding household budgets are a crisis in the making",
-      "domain": "The Hindu",
-      "date": "2026-11-30T00:45:00.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
     },
     {
       "url": "https://theshillongtimes.com/2026/11/30/2392-papers-400-plus-startups-mark-iim-shillong-conference/",
@@ -5126,17 +5226,6 @@
       "inTitle": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWTBXcDExX0lTZFRheHNOb1lTX2hCbHJBQndWWFVCRS1ucUx2d0lDTzlsaG9hckkyRlpsaWZCSGRFZGs0ekV4NjBibmFpZ1pEaXA0SHkybC1XYXBpZmJCdXV2RGkwR3Bocy1PcUpfUzhRZzRsa0NCRHN4XzB5b1dieTRsa09nVWxrWnl1S1FxUE5pcTM0aEVqTzFQY1labngzTnVEMzc3VEh0TGM0cGlnby1XVF9yZ2NGZjJvWndlNFBjTXpTR0NjMEZB?oc=5",
-      "title": "Uttar Pradesh: Massive fire breaks out at chemical factory in Hapur",
-      "domain": "ANI News",
-      "date": "2026-11-29T21:44:00.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://www.freepressjournal.in/indore/mps-mandleshwar-upgrades-water-supply-infrastructure-under-amrut-20-new-motors-to-ensure-uninterrupted-supply-of-45-lakh-litres-daily",
       "title": "MP Mandleshwar Upgrades Water Supply Infrastructure Under AMRUT 2. 0 ; New Motors To Ensure Uninterrupted Supply Of 45 Lakh Litres Daily",
       "domain": "freepressjournal.in",
@@ -5148,112 +5237,11 @@
       "inTitle": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSXJIdmNGVXZaRkVkUE1QU2RpVmdrcTF6ZXNqYUpxd0pkZ21NaDFfb25saGNDRERyWGNtN3dBZ1dxVzZkazVpSW54LWc2ODFBOHZ3ZUcyZ3RxUHZEYzc2Zm5iSE5YRWg3Nk5mWlpaVmd2X3J4SEhkWXhiSU5PSEJMY2Z3RjZlTGY1bzVuWTV6VUVfdw?oc=5",
-      "title": "CloudPe launches cloud region in Noida, India",
-      "domain": "Data Center Dynamics",
-      "date": "2026-11-29T18:03:14.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://ianslive.in/pvl-season-5-set-for-biggest-edition-yet-in-ahmedabad--20261129213433",
       "title": "PVL Season 5 set for biggest edition yet in Ahmedabad",
       "domain": "ianslive.in",
       "date": "2026-11-29T16:45:00Z",
       "image": "https://d2lnbwhcsmj8tp.cloudfront.net/ianslive_watermark/202611294029204.jpg",
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://ianslive.in/gujarat-cm-attends-hospitals-and-healthcare-expo-hospica-2026-confers-excellence-awards--20261129200302",
-      "title": "Gujarat CM attends hospitals and healthcare expo Hospica 2026, confers excellence awards",
-      "domain": "ianslive.in",
-      "date": "2026-11-29T16:45:00Z",
-      "image": "https://d2lnbwhcsmj8tp.cloudfront.net/ianslive_watermark/202611294029188.jpg",
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSjlyYmIxd0lfZFlLM1N5RWp2cldGNTI3ZE8yTW5hckZyanlrNXlXVHpLbUc1blY3ZkRDWXA4NU0yOHVhNjYtWFdWWm56ODFrMWE4VlUzWjh0Q040RlVSQ1BEdkwyZVFsV1I1aXpSM1dpMVctY0dtZkZzbE93UENtT29mMmptQkM5YVZOb3RfQlIybnlabFNxNmNpRDU2ektVeVdwd0w5R0VFV0NtMzQ4Vw?oc=5",
-      "title": "Fraudsters Withdraw Rs 1.46 Lakh from Lucknow Resident's Two Accounts Using Lost Mobile Phone",
-      "domain": "The420",
-      "date": "2026-11-29T15:13:33.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "http://www.calcuttanews.net/news/279472564/gujarat-cm-bhupendra-patel-backs-edible-oil-traders-war-for-purity-campaign-calls-for-collective-efforts-to-prevent-adulteration",
-      "title": "Gujarat CM Bhupendra Patel backs edible oil trader War for Purity campaign, calls for collective efforts to prevent adulteration",
-      "domain": "calcuttanews.net",
-      "date": "2026-11-29T10:30:00Z",
-      "image": "https://chitra-api.kreatio.com/api/v1/wps/bfac456/92ee04e1-ad4d-49d2-9804-f4a7652fe63a/0/ANI-20261129084802-600x315.jpg",
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYWJQWVdDUnFDS2hnbUpTRWZyM2RCMERzLV9uLXVTU2lRYUZMZGdYaEEyOWZVUEFaQnlWWkxSaUp6bnpEOFNtWURHMHJYYUh5UUZYbU1qSldNbV9CYnJHdG1BX2VBb0xLaXEzeFcyNXc4ZjBnZC1uOGt1SGZZS1VvSUxTcVlEVFpLZTVFYS1rN1JKVmxBX2R6SUhtbE1wWEZRbVhBbXJjYWMweFZCbWY0TFNpWnMxaC10aUVF?oc=5",
-      "title": "HUDCO signs Rs 1,00,000 Cr MoU with Gujarat for infrastructure",
-      "domain": "scanx.trade",
-      "date": "2026-11-29T10:23:48.000Z",
-      "image": null,
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://www.businessworld.in/article/four-states-explore-power-utility-listings-as-discom-losses-mount-635735",
-      "title": "Four States Explore Power Utility Listings As Discom Losses Mount",
-      "domain": "businessworld.in",
-      "date": "2026-11-29T10:15:00Z",
-      "image": "https://static.businessworld.in/electricity_1.jpg",
-      "states": [
-        "gujarat",
-        "haryana"
-      ],
-      "inTitle": false
-    },
-    {
-      "url": "https://www.businessworld.in/article/india-targets-317-gw-thermal-power-capacity-by-fy36-635736",
-      "title": "India Targets 317 GW Thermal Power Capacity By FY36",
-      "domain": "businessworld.in",
-      "date": "2026-11-29T10:15:00Z",
-      "image": "https://static.businessworld.in/1575730569_CdDMiF_NTPC_Simhadri_Super_thermal_power_plant.jpg",
-      "states": [
-        "gujarat",
-        "tamil-nadu"
-      ],
-      "inTitle": false
-    },
-    {
-      "url": "https://www.moneycontrol.com/news/business/startup/ai-vibe-coding-startup-rocket-new-informs-users-it-is-shutting-down-by-end-of-year-14091142.html",
-      "title": "AI vibe coding startup Rocket New informs users it is shutting down by end of year",
-      "domain": "moneycontrol.com",
-      "date": "2026-11-29T08:30:00Z",
-      "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261118122602_Rocket-founders.jpg",
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb29wZGM4bGNPQjhNZmFMNUU1YTdGTUlsaC1xdnRhNkVJME1fcFJYa3N6SUJ1cmRPb05TRVFIMmk0ckg2azhJbGFLUWNjX2hkYkwyUi14R003aldxa3BOTzBkbHN0emxEMjlxcHJQMnpCNE8xa0VxZ3R0MFVTLVhhMEk1RkhYWXhxYVdUNXRGNENsaU0wMzMwQTJvSWpEMzRHUnhXTW50VVpyaG56VWFiTHVLWFRBLTRuR1YzTWRLVFVmanRxejhKOE9iTnZtRENh0gHWAUFVX3lxTE1JUWlXQVRTRWxUUGJPRmxEYlRtTEN0aHR0QWRrWGR2YmxGQkVxWHpWcWVMem9pbTc0OXhfOVotcGxhdlF0d3pzX0RuWVEzbWJyY3pPaHZUS05pTDZ4di1IbHBITEZuQkRHZko0UGNZb2J3dmV4Nm1IV1M4OWFfM2FIU1N2ejEzYTVJV1lDaEJsaDRXay1pQXdUc0ptUXlFR1hFTDBvd1Azc1dIN2RxLVU1cnJhdDQ2VjlJTjIyMUVneTAtTFh1SXc3Vk0wa3owaDhMY0VVNWc?oc=5",
-      "title": "Zydus Lifesciences Receives USFDA EIRs for Two Gujarat Manufacturing Facilities",
-      "domain": "Medical Dialogues",
-      "date": "2026-11-29T06:15:48.000Z",
-      "image": null,
       "states": [
         "gujarat"
       ],
