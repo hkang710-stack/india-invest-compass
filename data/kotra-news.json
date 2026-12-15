@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-14T02:22:50.430Z",
+  "updatedAt": "2026-12-15T00:18:07.949Z",
   "retentionDays": 180,
   "source": "KOTRA 해외시장뉴스 (공공데이터포털)",
   "items": [
+    {
+      "id": "245524",
+      "title": "인도 정치 구도와 관할지 4개 주 정책 동향",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245524",
+      "date": "2026-12-14",
+      "office": "벵갈루루무역관",
+      "industry": "산업일반",
+      "kind": "투자진출",
+      "states": []
+    },
     {
       "id": "245465",
       "title": "2026년 인도 자동차산업 정보",
@@ -697,16 +707,6 @@
       "office": "뭄바이무역관",
       "industry": "의료바이오",
       "kind": "현장·인터뷰",
-      "states": []
-    },
-    {
-      "id": "242142",
-      "title": "달리는 인도, 운동을 넘어 새로운 소비시장을 만들다",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=242142",
-      "date": "2026-06-17",
-      "office": "첸나이무역관",
-      "industry": "생활소비재",
-      "kind": "트렌드",
       "states": []
     }
   ]
