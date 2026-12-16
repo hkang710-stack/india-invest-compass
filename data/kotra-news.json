@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:18:07.949Z",
+  "updatedAt": "2026-12-16T02:56:45.935Z",
   "retentionDays": 180,
   "source": "KOTRA 해외시장뉴스 (공공데이터포털)",
   "items": [
@@ -697,16 +697,6 @@
       "office": "뭄바이무역관",
       "industry": "산업일반",
       "kind": "경제·무역",
-      "states": []
-    },
-    {
-      "id": "242180",
-      "title": "인도 뉴트라슈티컬 산업의 현재와 미래, Nutrify Today C-Suite Sumflex 2026 현장에서 본 시장 트렌드",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=242180",
-      "date": "2026-06-18",
-      "office": "뭄바이무역관",
-      "industry": "의료바이오",
-      "kind": "현장·인터뷰",
       "states": []
     }
   ]
