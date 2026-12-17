@@ -1,7 +1,373 @@
 {
-  "updatedAt": "2026-12-16T23:51:59.586Z",
+  "updatedAt": "2026-12-17T23:02:05.803Z",
   "retentionDays": 30,
   "items": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeDg0bWFJTXNDc3c4YmdPaVRxa1pUU1JMNHRIOFJMUnd5OWd0TjI5a3F2cklWdlNudWNyQ1JtNm43YWxvWUUySlZ3dVptNnB4eFBxc3lCSzc0Qng0dTN1eGRnSGVyXzN3MTRwVGJUbEd6STE3dUZnWXlDRXVia1NqWnZoVmp2cjVfWEtoQkhnTDI1b2pzYlBsU3JjRmo4enBiS3pNQVFDZHAxcEpaNlNfNlA5dW1pOEdmYmFzeGpNUlo4OE12QlA2T2hIR2lCdFN3cGFWaWdhNllDSVFZc2JCTnowLVRTUi1oaXZGUldR0gHzAUFVX3lxTE82ZzN2VnNXYlhUd3NWY1F6RERiNzlHSnhrNGZxdXRIeWg3RzMwQ2Nkd3NISUhRSEhwd0ZGN1BMYmlEaHVxNHRYSHExREJNdW85SjEwX3FaQmJsX3BzQ25xY3g5Slh6ZmtDMDFNUlF4eWFPZDFwT08wUzdpLWotWlBtVGxqSF82ZGhGTTRnQlQ4SnhBeTJ5dW5DcE1SejBUUnhvNzFHSHZVY0tIZkpqQWtzd3NYMHcxaVBxZ1UzczN2ajhhdW9FcE5EQW11YWZTc2U2alRGeUhLQnFLU0U4M0QtMzREc29EdXE1bUNjUjdjWkxyUQ?oc=5",
+      "title": "UP passes ₹3.63 lakh crore interim budget approval for first four months of 2027-28",
+      "domain": "The Times of India",
+      "date": "2026-12-17T18:47:00.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNGJzWUlsYlR2MVFYeTlmOTdReDdPMFlmU1BQTjFkcDRRQWFaVHhaQWJERkE5U053QUxXMWZuSVlEMk12UkdTdFlyaHJVU3UwTzVSdDVQVmQ1V1QtdXlOdDd6Ul9iYXFHUHlhdmdGZ3p2RGxQeklRUFg2cnBOYjd6X0FOZHNqYmRVM0VEV3FuMlpXV1pTUGF2d0V4WmFmNHhRRDVENUJXN0VTS2hMZ2tiemZFUU54UkZuTllpTDJxOGNRb1FPWVdRUy1iYm9tb1R1SV82bU10Q2ZXU0szNGfSAeQBQVVfeXFMUHNhTjBsUGJvVmpFQjA3dkVZQmpOSkdqSDdpYW1QNTFQOFVFRF9fbHRqMENBNVFLcGFydUpZcUZTQXlpNlhMMUhFOUVpSmsyOWRWcHJzY2dteV9pWHFzbEJZTHNhcVJiM3lQMFplMjl6T2ZvUVk4RmFWMndpa1BvbFR4bDZ6bHNabnlYRHlDSnNkUFZ3SE1jRXN0Zm1keVJFS2ZfTGtYaTFseVlzSXk3WU13MGxxSlVVdjB3cjJOZUQ1RTdwSmVYdWFlOXR5Y1lHSDRMaGlmZjUyWnpJcGZmUjN4anlE?oc=5",
+      "title": "Andhra Pradesh CM Naidu calls tourism a growth engine for State economy",
+      "domain": "The Hindu",
+      "date": "2026-12-17T18:29:49.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWTMzX1RBRHFZUE00UTJiRzdFVDdFODJIRjhub0d0TUNyTDVnZ2huU2F1X1RlUGM5ZGptUVF5bXNUa0w2Q2FheUNxbUtrMzhFT1FaYnVnVk5kdUFWLXp5dWRBTEtkVDRFOWtBSlVGbUVZWTFqc080b1dGZ2dtSElFNWV5NlhyUEJXYkVzbkhGeW5VYTZDSHRJSDVRZER1SnByMVdMNzBFRXVKV2dFQnIzRmVkX1dCaTVaT3ZUQlRnRHM5cVJPSjhqdmM3VGNKUFVwdHE3UUxDajExTWlNVS0tRVk1TDlidDRoYWlsQjgxUm9Bb2UtVVFoZdIB_gFBVV95cUxPeUM2NFhKU3pERHF1dlQ2VG5pVW9IaWU4LTgwVmNzMzloOHNoaXNQbnU2d3ZFcUdmUDJjUi1HOGhPNXFBcnFEblNWWUJJN21yQUQ0N1hSUmJxVnpDaUlvY1hvSDJQaHJMbzNHUjAtcnJMY2RHZUlBRWsycUJsYlVGTlFXVVNQQmdQWjg3N2k0c2x4T3d5YkF6QUxRM29MQ2xhYTBvZ0tzVjNxelFIaEJrWTB0OUY5ZkpSTzFHd0Z1QjRlUVJJVk9maERnWG1sS0lRZlNiQS0wN0I2aUZYQXQyTEVnajBiUGtzSmZvekhtbUpkRXlWWnF2dXZGbU0yQQ?oc=5",
+      "title": "How Noida's Biggest Bus Terminal Failed & Wasted ₹157 Cr | Exploring Noida's Weak Bus Infrastructure",
+      "domain": "The Times of India",
+      "date": "2026-12-17T18:12:02.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdDhLMUdTdWRIOFlXOXpncVdFdWRhWkFNanVRSEoyTlVwVEpWb3VucWpEMzZnd3BrRExmSjZRdmdVQzVUbEhfTUdJWDE4cTcxUHZHc3JaYzZGTGk4c051R3F5YzlxM0dGb2JSbTZjTGxCa0VPYUxPMUVmVUpiak04amFQTllZX0pPTkRNNHM3SnhWSTFocjZ5TTNrdVgyc3A4bUJYYUhfNnhIbDJhZzlDWkl0Q3E0b1EweE1KS04xTFk5TlVOX3RV0gHMAUFVX3lxTE9jN1pYUDQwV0tGQ1VJSE1Ic0JFeWJVOG1oU3hXb1A2ZEhzN2xjWnNTYWlLUmVvbnM0VHVBQTJ4ZWZNdzRCZG1jbG8xR0E5M2tfLXNKbWN4RjVCR05Zc2Rkb1hwSkdiMllFaE9MTFNPRlZDR25ndDlFal9pd1J6VlNUbjhacFBTSGI0R3UzVTJFTHZwazFLemJ3WnJDWkd4Y2NRNkYydDJEY0ZoQUZoMFBtTHl6MkFqZ1dCQm1Xb3YzOVBOeDM1UmwzT2lodQ?oc=5",
+      "title": "Amaravati Villages To Get Community Halls Worth ₹8.55 Crore",
+      "domain": "Deccan Chronicle",
+      "date": "2026-12-17T17:56:34.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa2hwUEsxQ3hrSFVtWjZMeEJfSmhwMTFLaWVBVUtfNFQxNGtpd0ZKTTBLQ2N6Yl9ZZ19sMXFGdTlGWnFLNmExeGQ0NjB4eEIwejNvYzZDenRqeE1zanpZc3JnUTRWX0Q5ZGs5SHZ4MW5SWGViSGJON1E2UWVrdXotd3I1WWNGOENSTzRLZV9uVWVLbVF0RERsZTNTemRRRnBKQUl4Q0JmRmo5UlBCdWpQem9ENWJYbGppa1JyVllHRXZDbGdTS2x4VnN1bTNkU2FhdVBFWjQ0TdIB3AFBVV95cUxPNHQ2TDBldWN0QmhWZlBoYWJkeWx5Z2NIT2pvVlBaTUhJNEVhMHZ0RUtBLXhSbURhSUhHUkVZTV9QbUpmeEhWaFF6ZnRtbmdmckF3VWFPLV9iZWs2UG1PSlNFOFBTd2c2ZUF4RGlUY0ctWVVzamZfY1FLMmdRTG9KcnVzcHE5U3I3dU1ndGF0c3llUDYyMThqcWFyd0xQN0hjdmVKZ2FFZHlTZzBiS1ZKSjB1NHdFcEJzUGFGcG14T3E1Q3NHZTRHU3FobnQyd2hNZTNXQ2JuTHFzbnh6?oc=5",
+      "title": "Industries surge, but benefits lag for employees in Uttar Pradesh",
+      "domain": "Business Standard",
+      "date": "2026-12-17T17:46:52.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeEdzeUkwZk5RNXZsSmZMSFJkclBOWTNLR1JtT09fYTRzOXFHNExUSE4tYmtNLUY0QkRQOFhWa1pHSEJMRnB0UEYxc1dfWlJKWFQyd2dpazB2YW5ZSkdJMG8yNDJBRWpUellrbUlaT1YxdDFkblQ3TmdrU3RST0hfckY0anBUNHN4RXRtQkFoXzdxUU1ISnJualNGaGEtV2xEN2ZoREJENndZMWRMczNubU1oeUJXLTBtNE9HT0FsaEFBQdIBxwFBVV95cUxNVF9IQ0pwY05SWDNWTEs2bXhlVFp3eTFpUl91bHZqRmJnYTViZEdrY2M4bFBranQ2VkY5UGFkSU5MX2ZyZURwMThhX2ZsVFpCZzgwcUR5b2ItSm03VlJRRVJQdGREWWltTWtwUnhJY05CZ3FGYTNFUXhta2hMXzRWTmdMSDBSRFR6ZGk3dW5FR2gwbE1DdkhmR3lFOFlFdmlGVjZhSHZVRFJaVFJGcWpPQVhWZkFWdUdxblpNOG83UkhTdFNWX1VV?oc=5",
+      "title": "Noida International Airport appoints Sanjay Khanna as CEO",
+      "domain": "ET Infra",
+      "date": "2026-12-17T16:18:45.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOE5mZDhpaW9ERHF5VHpXdkk5S1VxczVmN1hGTTBaVjBSd0ZlVkdMbUU4Q2JPMl9EOW16VHJST1pIdWpaaDd4OU1IUTROTkFTOVB2dzBDZDNIb0ZHOF90ZjFNTmtoX3RiVjdaQlJUVjR6T3RzTFQ1czhxekhmek5UMlJhR2cwMGkzclVnZVJHTHdEbU1lTmJSOEhROHFnVUhoX0g3U0x4Z0xxd1J1VkJwbmVUNGl1cVdwSmFlMjVfYTQySjN2OUJHOUVBNDVCTjZJTktxbVlJeFp1RHJE0gHjAUFVX3lxTE91UXY2Z294ZnZsektheTljc0t3SXZOWjFWc0NlRXlkMEg2am1FVy1mTTh1LTJvaXowblcxU3FLWkF2cjNCZ3hmVjFnY2lMRVVoUjQ0WGhQTkFDRWFRSVFEdUtTMXZUcTlBeXJBcWVScy1QWlNvM3d1WGFOamZvbzBnUTlpRHhXTF9RZVRDY2o5Um1LakFmUjBaNmMtZEs3ZnpLV01RcU5RV1ZTbFhLd0NneUZESm1XczBTZEdaeU5iVmRGUjJUWEZ2ZlZwanpscGZKSnB6dnNHLURVc0M3bGF2dEYw?oc=5",
+      "title": "Amaravati Quantum Valley set to export indigenous systems to U.S., Europe",
+      "domain": "The Hindu",
+      "date": "2026-12-17T15:36:28.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbGlXVEtKWEpkUGpyOERoVjhQS3pWMnppc2I2cEJBbUNMNm5EMlB4V1lGY2lORjhBS2NTYkNYdmQ0Znd6VkFtdG9ORmE3RGNkTTk0Y1pkbEtua0M3MjN4aUFZVUpSUVYxQ3JpRURSM05EbVB6X2J4Ul9QZXVMdFNPZ29KdF9yRVpqZDlsalRldXZVeC1WV1ZRT0hvbjV1M0lnM21TRHV1akxmUDc1dFd2dUpWMVVlRVRQN1hnTEJQc1prY1ZZSFE?oc=5",
+      "title": "Naidu pitches Amaravati as a knowledge capital, draws on ISB’s role in Hyderabad’s growth",
+      "domain": "The South First",
+      "date": "2026-12-17T14:12:48.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOWMwdmg0RkFHSmUtYV9mZUpac1Z0YmJjbDU1R0RKVDVhRk5Na2JkZlZ5UDZYM05OZUVuWXZnV2dJX3V0RUZlRWY4WkZGckxRc1NodWd3ZElxZGtPcU0zRGhJeHRnZXFqLVdkaFgwRS1UcXNjaGZnOHdrNTFPQlFZa0tBX2ZiUldSNnNsT1ZqdDhuWHItdUlIMVpna0tINlNRYUFFT3ZFMGVZQ0xvMjFHMF8ya25lYWNBQUpYTmpyTU9PY2JaUjNjRmNnRFI4VlpNMGp2QndLclU2eU3SAeABQVVfeXFMUGxOWEJjOFdMazFnQkNDQTBoaHFkc2N2LTlYc3cxMHVvSlg2SHB2VXdhd2FzOG8xTlh0cU1NX1ZLV1hrWHUyTjM2ckw3RTItQWhTN1FiNkUyS29FNlA2SnB2OTVwcTNXaldsOE5NdHpvcWhnYi1vczJIeWRjWVhaNWlGNnFibHVISVR2MDdSYURXSGpvMkZ2cFQ0VFdKNnlkUDg4Z1R6TE8zd2o4MWJzVDZvVTV1QkFOUzlTUE1PbGROdWRGcUxEcUVFSldnQmpGM2lEdXdCTkJfTEdnV05lWTA?oc=5",
+      "title": "UP pushes digital waste tracking, recycling to boost circular economy",
+      "domain": "The Times of India",
+      "date": "2026-12-17T12:43:00.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT1pRU0pqelZrUGRUUGxsTXJUeE9xZ2lFNWxrTW1YSU9SNWtJVFhoSy1EZFlnZF92TVA2RHJmSEtJeE1kZnZCbDZfVURPSFNUZEJLNjFhVE9oU3VLQkx5MnAyZGFhRW9jdm9ncGZKVkdKT3h1Nm1acXQ3dTZ3aXlNend4RlRYa25SUWxnM0xBaFdqMC15NS1xVUNQMUdyVl94bDlRZkFiOUtSVm42NWJpaFJQRnkybzlLUFVJRmtaXzZhdlnSAcgBQVVfeXFMT1lnZVdtTnVNVDJVRjF5Ymhkd1BsMXo4VzF2U0Jsc05zay0zT2JnOUU4Z0tIcV9STmV6eldDdThHM1AwZmVOX2lkbWpWbnF6ZDVNZllfbVRtaU5qeFgtSHJhUmFpazJzWWVsNXMzTDE0ajBGQVJoemdNUHdyZWg3YXpNNnhLVG1ncERPV05HX3ZiOGhmSmZSbGYtSm1nNVFVVXhKelE4dmZxQ1Y4NHhUd2xCTDVtdm9KYzlxbVFsYkJqTU51eFhQR2Y?oc=5",
+      "title": "UP tourism fairs, festivals get Rs 15cr budget push",
+      "domain": "The Times of India",
+      "date": "2026-12-17T12:42:00.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS3N6WnlBZjc5cTRWUV9OcU5UU0FOWjNqVkktbGx2NnBTamhfRHJaSEtCRjFKajJ4ME10c2EwdE1iWnpQb0dTaGdXRUVEYV9LWHpubWFpLVJzNDA3VG9JVUh4Tlo1VUpmNVhUaFU2eGRTNDZ2QXExNlhiYmROM2FHRTY2V3ZVelJwTTktTlBaa1c4TzZsSkpPZFZOUWkwTl9nM2ZKVTF4MW9NeW1IU1pNVXhJWmVZZ0otdXpUSE01X2tBQlZGTEt4MnVNUlVLWmdILXlCVHZ3YjU?oc=5",
+      "title": "Andhra Pradesh targets 1.5 million tonnes of green hydrogen by 2029, plans 5 GW electrolyser capacity",
+      "domain": "The South First",
+      "date": "2026-12-17T11:57:27.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTUI0OEtmUDZPcXNDNEZVY1VDR0M4UVVjQzBHTm5CSVIwdkpqd1hwd1puT202SWxJM3I5UmgwcVlsZUk2UFZFZUx0Q0QtN2NHVHI3d3BKcllJeVVIN0lUTC0zaTc1Rmc0VXpDdWFFOUFSZFA5b3FVcjBBaEdWVlpTMmpoaE5lLTN0Y1BBOXAzOF9HTDhwX1paRHpPMlR2R2NCcm42WmtVcWIzTkV1RllhNnZSdm9jS3ZDM0hnS3MtY0FUNU1aNGdEVno4UWEtYUZpNk5ZWERib9IB3AFBVV95cUxOZkxIZ1JBWlhQSVlmaWhTSVlndVpwbVJWd2x1UXByVnEyS2VibTVMRXZMN0tPSS14M1FQTktJN1d6RGVZbFRSbXc2QWtRNVU2REVNcUV6cEhNRkk4NW5yLW1zcG5DQ2xtQVIxQXdVT0dZcllpaHA2TjY4TUdwTEtjNFBXdVVrZGVXWklqQmtaWFIxc0NkSlFYSDB2VDh6WTlSbmFIcmtNUU9wbVhQMTYzamZWWThERjlhYUpaRE90aEdrS3l6Q3RVbm56Y3FTSWNTMjdMMklEMFlnWmkw?oc=5",
+      "title": "Paddy payments top ₹5,100 crore as elections loom in Uttar Pradesh",
+      "domain": "Business Standard",
+      "date": "2026-12-17T11:36:10.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPV2w3eGFyNHpENUlkZWlLZk55X01BUlR1aFpSeUUxZmhaSmFFVVNzWUdaaDgxY01hSW9FUU9OSGcxemV3c1poY3EtSjRPY1Y1T1dpNnlkX2JDMGpFcUt5MzNoMVBoN3FvUHlRd0p4UjFrUndhSDByVTB4QVVkMWhrVkpoYWtGYlA4ckNGUUNlMFhLZllZclNRZmZ1ZWNxLWhYUHdoOWhwaTJuNEhrVHZKeG85T2FWZWdmbDZrX2cwWWNzLTdkbGk5UnJ0d1E4RFo5c2NsQ3IxelZxeEFIa0JuNFFwbnZxRVRZMzdKZHN6RnpUMlViazY2QWZTa2hmNnNGN1VLRFJjRGFWMG12aF85U1lLZjI2WDZhcHItM1hVcXZpQ1QyanZGWkZaUFPSAbMCQVVfeXFMTnVmRnNaVmlDOGpva01tSjI2OHhLRU5Yc1ZmSWZnMmNidDBMdERLbTljcWl3Zm1Lc3FmenpPdE1Ycno4UzdIQVhjdlNrZW9DQmowNUUwYmpOSFZ1M2p0MkhKS1dkM3JmSVBxbDZnWktXN0szdjQ4ekhYU0swRmh3REN6UjlBVkxzUEl1N3BiZDF0Y3lRaFVnYXhVaHNZMTZ6cjZ2Uk9MQ19iYjBYd2NXOVh0Y0Qyb2wtbFBZNmkxdV91WXAtTkoyRWFMeUl5OVFteTVOcDRYb1dIUGlkbWJoS2pkMHRLUVcxSEN6ZWFnR3FtR0hheGpNYkktMlVzYTNZRXBDeklUT19PUHoyUjhXSHA4RHJvckxJZUFhZ1BrWXQ2X2wzbUM3T194Q1hoYWxDZndIbw?oc=5",
+      "title": "Uttar Pradesh Budget 2027: ₹80,446 Crore Boost For Women’s Empowerment, Farmer Welfare, Healthcare, CM KAMAL Yojana, Free Ration And LPG Refills Explained",
+      "domain": "Jagran Josh",
+      "date": "2026-12-17T10:09:51.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/windmills-over-25-years-old-to-face-stricter-repowering-norms-tn-minister/article71826539.ece",
+      "title": "Windmills over 25 years old to face stricter repowering norms: T. N. Minister",
+      "domain": "thehindu.com",
+      "date": "2026-12-17T10:00:00Z",
+      "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/sg9qkh/article71826557.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-17%20at%2014.46.40.jpeg",
+      "states": [
+        "tamil-nadu"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.webindia123.com/news/Articles/Business/20261217/4534035.html",
+      "title": "Spinoto Launches 3 Dark Stores in Ahmedabad, Eyes 200+ Service Hubs Across 5 Cities to Transform India Automobile Aftermarket",
+      "domain": "news.webindia123.com",
+      "date": "2026-12-17T10:00:00Z",
+      "image": null,
+      "states": [
+        "gujarat",
+        "maharashtra",
+        "karnataka"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.webindia123.com/news/Articles/Business/20261217/4534029.html",
+      "title": "India gem, jewellery exports to EU may nearly double to USD 5 bn in 3 years after FTA: GJEPC",
+      "domain": "news.webindia123.com",
+      "date": "2026-12-17T10:00:00Z",
+      "image": null,
+      "states": [
+        "gujarat",
+        "maharashtra"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.webindia123.com/news/Articles/World/20261217/4534022.html",
+      "title": "India - Philippines ties got new strength: Civil Aviation Minister Naidu announces launch of direct flights between Manila and Delhi, Mumbai",
+      "domain": "news.webindia123.com",
+      "date": "2026-12-17T10:00:00Z",
+      "image": null,
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.webindia123.com/news/Articles/Business/20261217/4534033.html",
+      "title": "MET & HTS 2026 - International Exhibition and Conference on Materials Engineering Technology and Heat Treatment Show Opened in Navi Mumbai on 16 December 2026",
+      "domain": "news.webindia123.com",
+      "date": "2026-12-17T10:00:00Z",
+      "image": null,
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://www.hindustantimes.com/india-news/vidarbha-irrigation-backlog-to-clear-by-june-2027-riverlink-project-tender-in-2-months-mahajan-101797499622061.html",
+      "title": "Vidarbha irrigation backlog to clear by June 2027 ; riverlink project tender in 2 months: Mahajan",
+      "domain": "hindustantimes.com",
+      "date": "2026-12-17T10:00:00Z",
+      "image": null,
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/ranveer-singh-starrer-dhurandhar-the-revenge-locks-japan-release-date-for-april-9-after-record-breaking-rs-1800-crore-box-office-run-101797496375945.html",
+      "title": "Ranveer Singh - starrer Dhurandhar The Revenge locks Japan release date for April 9 after record - breaking ₹1800 crore box office run",
+      "domain": "hindustantimes.com",
+      "date": "2026-12-17T10:00:00Z",
+      "image": null,
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV0d0SWtORzBtOGJydjJEUkpSUVFOdWdIdG1VY0N3Z0NMMU1XT3BMZUVaQVZfZzdGZ3prRXBUNFNSbGxjTkV0aUlQUmd5cEhIcC1jdXBSTktocHctUWJ6NmM3eU93TEhWTktFMkZ5QV9lOURpQUVrRVQzdVpHVWRtOEhUZjQxZ0wzY1poVVBkaG1aTk9jUVBMZWJPdDhlQlJhTXB2QnNydm96R3VPX1dFeGt3ZTVMZEnSAcQBQVVfeXFMTTZ0T3FnaVdXV3VXYzBGWVpEekhGVTREOXFHUEN6TWFNcF9EbzRMaDNyWVVJd296Tmw1Uko4dERQanczR1cyV0YwdUh2NVlnVjlsWDhBTS15QWo2TVhxUmVkZEZKOUprakRzazZRemNTc1NxbHVtT2FzYzFEZ1lvZkhiOTQ4UHJrVFFURzlCRl8yZDl0cDdJeGN2RDJhcTRxNm8wWWszRVhVZ2JXUHFGMUhaV0h2MXgySmNVUXRlWVRXVzVsWg?oc=5",
+      "title": "Women, Farmers & Welfare Schemes Dominate UP's ₹80,447 Cr Supplementary Budget Ahead Of Polls",
+      "domain": "Outlook India",
+      "date": "2026-12-17T09:57:31.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTlVDbGphV1lPTFBvRENVQ2gzMEN2RmMtTEJxeS14cEktYkQ0MHhwT1ctbUo1WERGcFVGQkw5WFBZT25RYURkTnJJOWVHUGx5aGxGcU9oMzFJY0hsbGxBb2FSbDRERWZ1LWVKWmI1WWNDVmVTZEVpbUxwbkVvUDRuMUM4RERnLUlLcFhreGhkVUJQT1ZLWjZreFR3eEMxS21jczY0QVJCVEpxbkZ6eUFLZkM2Y1owS0IxVVVDcENPNlE1SmZpY2RkVWxyUWVodHpaQlExVzBzY9IB3AFBVV95cUxQMDhNMklJaS1WOURqcU0zeVA1amF4Q29HVTQ5MGNLX3VsNjBOdF9IZEZteE9oYWhINEFab0xkaTZYNEF2clV2dzh4WUFsNEs5Y2E4bHFjWXo3QUFscWNxb2JES2ZWRGVzcGQwRUJGR3B0MHI4RUNqTnpoYXhZOGpPOURBdzhXbzF6TlNib2NJU0N4MzI0WnV0d2M4RUx5aGhUSExfZ2VlQU5oYnhZMEJQQWljWUFqZkM5RU9Lak1FTWYtT0tVY1VWTFNvWGtJY0w3MkszZXEtcFJTdGZP?oc=5",
+      "title": "UP govt presents 2nd supplementary budget demand of ₹80,447 cr for FY27",
+      "domain": "ET Government",
+      "date": "2026-12-17T09:52:55.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWlFBSXlyV2M1eXJUR1BHTkY2Wno3Wk1SWlRMc0pQaFBrUjRZeC16aEZhUWJRbWl0aUhLeFNnLTJfQzMwYVdPTEpab0s0TUg5OVJ5N1NSMjg1dTBEdDRMMkZGME5FQUNobjZrR3U0dUR3QXdrWkpQWWtfTzVlTHJ0MksySGJ6SE9obks5b1M2YnJxWWg2M05iekU0blJ6ampCeTRIX2EtemtNNzBPYzI0bm45REVIT0RnM0lOOWd6cXBzeFlrTEc5dzNEangyTGpQUmw2VVU0VkFmUdIB4AFBVV95cUxQTkM4Z25QUXlNWWsyYWtGNGR4N1UwUmlfUTFuVElESDNIdGhWTUlwX1JIR1F6cnRtMmhuVWtNb0dHQlFNTzJnTjNzbGx1S19lR28yMklfN05NbGo0Ri03Yy1jN1JVbXFSQnFieE1US2dDeDhkUzQxbUtwc2VoVVNzWGlnTHIyby1ySG1ud29JS282blY4NVZTQWg2Q2o4YTNaLXFWZjJlSzRkdzBrMFNVZDh1MEFTaGpSRGU5VjR1R0M1U1hnanRPZmpOcE5DZ0FnMi0tMW1TcklXemJ2Nk1VdQ?oc=5",
+      "title": "Yogi Adityanath’s big budget bet on women: Rs 60,000 crore for Kamal Yojana",
+      "domain": "The Indian Express",
+      "date": "2026-12-17T09:25:13.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQml0ZS1DcENncEdTaWdMUW1JLWM1czdBdXBoTlFiUHQ2U3NnWVVtU1QzTVVnY3JMMFBuemdFNTdqLUhFYi1oenRfRFBsQnc0cnh3Q0NLRVlYSGdWdzZrQkdFcm9tUzhFRjFicF9RSHpMYWxWcWw1MC1KNUFrUHhrTVB0aVNQUXBNc3N4cmtjSGFmODNORmQ3LWJEOS1HWkNUVDNnN24tZ180Y180NDdzcmNIZDh5Zkxkc1VhUUdsSFF3M1JBc183YWJGMjRpV2E3SE1ValdvWHZFdGV0QW5mU9IB5gFBVV95cUxQTGpsZFRmS3pCYnpqa3BzRmZrMWUxUE11Tno0Wld0N1ZKUFRsVEJiT0FteGhxWUFpTzhxN2dMV05kQ0RfSWNSUk1PZmlvVElZdzAzVjJONFZIRVJlbDlDOF9DSzNOeGdhSmhWRTdwZUlVa08xNjcxU0ttVEdGbUJ3U1BNSXBjaGdXWTl5dnpaOTN5bV9fXzhtemtodk9xMWhlZWJoUUlRenNZbzlpalI0Nko4QktQLWFFN3hnRXJUbzlSWElWTHVNREFwYVFKTmQ1ZVV4cGQ0cnBFbXF2UHBPZXJLWEhxdw?oc=5",
+      "title": "Women, farmers get 91% of UP’s Rs 80,447 crore pre-poll supplementary budget",
+      "domain": "The Times of India",
+      "date": "2026-12-17T08:44:00.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcWlTUkVIOTl0SWFVMUpDRlBmdndWdFJSaVFhdXVmVy05VVNfSU1ySm50dDdBLXJkMGVsUXd1NXplaEZEMW0wRTNRajRWdEJ1SFNEaEg2enlVTDhqSGhtSEFRVlB2RGVsUXBlQjNnd0xoNmxMcDNUX2NxbXdRUFJXcmdIV3lPQWpEeXItSDBjY3RqbFROVFh1MS1VVXJ5aWZDR0RTejBvTkpQS1o4ZEFPV3N1X1pBSC1XOUo0Q1BHNXF3TlgxdnZWS285TV9MdWZRb3ZZZkNYUDVfaV82X01aUGFBaXhnU1NlQmNEcGFHVUVWTF85MWs3X1E4emQ?oc=5",
+      "title": "Uttar Pradesh Govt presents Rs 80,447 crore supplementary budget; total outlay reaches Rs 10.52 lakh crore",
+      "domain": "ANI News",
+      "date": "2026-12-17T08:22:00.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUFNkQXJDQ0tsR0d4M28yWjNFOXplQjBtZHVoOW90WWhEWkVCWGJQelUyMVhwQl9tWTNvekZ4eGdQeEtrUVo0RG9JQ0tvSENfYktZakQ5NUZXX19xdUYybk9seEFrckRlV2wtdVRBMkJ4X3JsdUlWM2N3TjM5aG1aZEpjSzRZNUVCeGVxc2d2TUt0bFlPUGZFcUdpOXFQeWlaeVNuTnF1SFdUQ0lqTk90ZnNyX3ozQmloRHlsTF9IaWNhdi1ta1JoeXVDWkhWd0VWU2p4MWVBeWhmWmVYcDRwUXIxTHl6ZzcxWldmcmFuSkFOc016TFFSVEFwVm05TXM?oc=5",
+      "title": "UP Dy CM Brajesh Pathak hails supplementary budget, says it will pave way for state's all-round development",
+      "domain": "ANI News",
+      "date": "2026-12-17T06:04:00.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZWpkLXY0RGNpbXZwbzRtWmRhTVNIZVBJMEs5T01yVDQ3VUViekE4Rkd2dmN3eVV2TXhHcnRYQjhKaTVXM1hsYUVON2w1djFGeWFvRzdpYWZXbTkyQzlpZmZIMDU5clIxR3hNUWtVbS15NDFpa2dJb2tWS01JWE85WlNTR1JqYW9jbHRITUdCaWtfRHIzaENHTHN6ZnNfUzZVWnhkaGdqVzZRQzl0YUh3Vw?oc=5",
+      "title": "Andhra Pradesh Attracts ₹3,200-Crore Battery Investment",
+      "domain": "ESG News.earth",
+      "date": "2026-12-17T03:48:21.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVU2R0RZaHBsZy1Fdi1EZUs1cnAybF9XbWszLUtlNVo0VmsxTXZ4RDZLbnFnZzcyVjVGVzBYVC0wblpTQ0VqNEZrallzaHBWV3JBS1oxTDBvYjR2dTQ5aGtqTTllTFlrYTlIMDIycnpwaVhaTU83NnBTUUtIRHN5S0ptakVLS1NicTYyQ0NmLTBWS01VQ2stTXRZbTFHMTFDMnBvcVhjLUJEZw?oc=5",
+      "title": "Indian Navy Receives DSC A22 Diving Support Craft in Visakhapatnam",
+      "domain": "Hello Vizag",
+      "date": "2026-12-17T03:08:24.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRHVOZF9lVld0N2JLX3hTQTU1TnZrUEQ0SG9EZThNbzFDN0tHRDZycFJKTGM4blNWMy0wQnpRdnZXSjB3ZjZvQjFsVTYzWUVQeDZrWjRKdVNKd1pGZXkwM1R0Vkdxbm5VR3RYb1o5UVRQUm80RkRRSkdnZlFNS05vNGdKUmZJZTNlbmdPMWJtQnU?oc=5",
+      "title": "AMTZ Launches Genomics Centre of Excellence in Visakhapatnam",
+      "domain": "Hello Vizag",
+      "date": "2026-12-17T03:02:24.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZmFmQmQ3d3hzTThaekxsZnZGNHhtUEU2VnFZR004VEEwMzNpQlcxeFVxU2Y3eWZlT0ZyakpuN0cwTElYZndNZXoyTlRHLXNneEJTb1JqNUZhbnJwdk9YZkt2bTNqYld2VUpvNjVfcEoyaE5YT3dqXzBZbjczZmZaYzFPOGpsUm5tMXpyNEJycy1mejBjLThJaUhKeGd1OG1YV0FOVnk0YXFEd0lWRzEza05FX0tqSzFxM2lacUJkLW1kVHdfSnNyTVpZM3FjM2NFZnBtV2d1VkZSWnlVMFhKa1J6NzhCT3Fo?oc=5",
+      "title": "Final budget of Yogi government's second term to be presented today, says FM Suresh Khanna",
+      "domain": "ANI News",
+      "date": "2026-12-17T02:52:00.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQa1ZMOTNKVjhDNE5wSzN0VEZKanVFLWNlc0cyaFpMMzZzYmgtYUhITy04bWE2S2hjb0dJVG8xT09YcmRVdzkyZ0RuN1FaZGxTZlQ3R1NoR2tnZVRJdG9tUGJHRVV0NVZ5UE9JSnJycHQ0MHhTSFlVXy1HU1g2aWFGcHdnd2JfZUd6R1NMVUQ3LWF3WGVhUjFVWW8xUVdsNmRHdFkxRFFGNkFUY1ItNXViSzQxY0tYQVUyS19TdGVVa3FiMVlkcHhCbFhaemdhWjh4dFVzOEZMUFY4RHYyVTZFS3c2ZER3dDVUWDJXQ2o2VXdKc3pHb3fSAfsBQVVfeXFMTWs5X3VmYUtPeXhkbGxwWmpSUlNzRVd3NDRKb0dfQ25scUQySVFPaGo4YlV3Z2taSnF4NEZpX05ZYUdLdTdLcTFBR3ZVVk5kX3VKeS0ydDBsLUJmUUVPRDRVMllaWW4zb2VLMVgwWHRWeXM1WEQ4TndTT0JIbXhqZjVDSXRXM2dNQnhIcFBreWtsRUNGTkpVanhWaHhneEpGTXZnY0lMU01IUlJOVnU5THp2ZV9kY19sSTAwU3VpQzlxYjhhUWVIS1ZBUFRPekVXall1RWJrQWtJVEtjVzV3UndFTEwxenBPSFBFZTZ0aDNseV9BN2ozWVZabG8?oc=5",
+      "title": "Uttar Pradesh govt’s second supplementary budget today, big chunk likely for CM-Kamal scheme | Hindustan Times",
+      "domain": "Hindustan Times",
+      "date": "2026-12-17T02:12:40.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxObkhqWG42dXQwdHVhaThMTjBTcTB4RlZKdjYxYmVJQVFWU05rQnBoYnhkVjFoSjdHakhvQUtYTld3Q2JUSnBLTFBWT1FnWVNFNXhxUFNkcXJsSkkxX3NFTlVWVGNTWUFjQ1RpaFVtQ2J5QTM3UEtkYjBqbzM0TGtJdEFYR3RlYkxtREs2enJ3bFRpVUMwaWxvdmVfWmdudE5QN1ltMHVjOHdWMXR0SDJmNW5VNWlXcExSaFVYV0U0ekdTWE91Rm1RdmhPc1FzS2F6UG4xWDVjSEhLc0FTSEpwaEZmYnBKMUVFSjBpQThEakd4VnY4NnZIWlp5bmRheDItQ1ptdVJfSTRmdlZkMmZWR2gyRHF3X2h0Nl9VYnN2enVmdFRxRXg4WERGY2NXNzdUa3fSAecBQVVfeXFMTmkwTXVvSVRLbkZpLXBUOTJrcmVtZVRCWDhXQ0t4UTlXZDF1UWd4SmFESUlzclJqa2FZaXI2VndtemtORmJkbTVDZ1g5SHNNNGZJM2RMZEZNRVhzWmlEb1JKeEpEdXpEV3FycVVySm8zZ2tTck5lSzN2QnhJWFkyRi1TcGtjc0ZsS1VPSlRhMFUyUnNIWS1sMUE2alREdFRmTkVBVXFKQlVlMS04dUkxTkI3ajNYcE5MX2JsTDFScDFWa013c2xxaDN6a2tQN1dlN3gtX2o4eXJqQmxld05ZMGxzR3hpYnUw?oc=5",
+      "title": "India–US trade deal to open export opportunities for Andhra Pradesh: CII",
+      "domain": "The Times of India",
+      "date": "2026-12-17T00:28:00.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORTFUTXhrdnN0ak9VMTczYXcwRHNSczFxMGdFQXZhYUxxYXpaejVqMGdKUFdmZ09oWk9aVjNDUDJNWEREdzZQLVhiMzhGbzFublZ0REh6Q1RzdnM1dVhBaVpOelRBZXAtUWpjYVdhNUl3NUZOVHFteGs0ZXQ0NndtdWI2OHlwdUVQMFhNT00wVzhnYUFYU2RUQm83VzhkbXhmVFNPOEdYZVdfNE5McWI1V1NyMVg3SDM0dklOUF9HbjPSAcYBQVVfeXFMTXpXNE5Ka0U2MDAwSDkwM2JlekloTEpBMXNLWlg1TW1ab3BuNTFEWnBndkJqTHpIR0xUTmtDMng4YVZQYmY3cWt1TGlrcVgtY0otUGVQR2hzd2hJM0htYThMd2p6eEtNTXUzUHpwZzlKTURyYWhJcnpWMUswZ1pOZ3FMa0c4QWxsekdiOW5uOU16X1dwZEZKOTJjeXRCc3gtbXVRaHJwREp0YzhvQWVHWGo4aFRReDZuLVIxaXJ4MVc5ajlEbThn?oc=5",
+      "title": "UP pushes logistics investment under Vision 2030",
+      "domain": "The Times of India",
+      "date": "2026-12-17T00:22:00.000Z",
+      "image": null,
+      "states": [
+        "uttar-pradesh"
+      ],
+      "inTitle": false
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQem5sZEdLU09Lcno2RzhlampyRjE4TWVuTUpfQVJSYXR3T09xcHJWQUowZXlMYmZZTHUtSnBUQ3hibFpkNm9WRzlHdTR4VW9vZHZrb09qWXdBVlJmbDVaWTdVNkdpZng1T1JVTjVXNlZTNF9vdS1fbk9aNzRiTFZqYnl5d0VCYVpSNnpwbXpFTnhSazNUS1Vxak9DOHRRQ3UyOHNFdWM1Mk4wRnFycERMTzBnU1N1LUdyamhkNnZnc1c2UTE3andTYWdoMnl3VG5oMnUzb2hUbE5DQ1lSMFM3dEZWUU11MmpVLVcyN1Rn0gHzAUFVX3lxTE1RNjJqV1ROcFQzcjFQbDJXVDF3dzlDcmVXbFEydXc1VE1lSU9NYXAxUnpWNEVJMjNFTWdrSEhMYVAxSnRvaFpYdjdrcHZYUTNqNXFnSFkxOUpuNzczajVGRXR1S1dKU1NET0V2VnpBRVh3ZFlqVzktUWdwWUNkSXJuZEhRcjhYT25zV1VDbTdadXNQR2ZfbXhIM3Z5cDNOX2RzTXE5Y1lkY2pmcUlxLXF1RVN1SUxpYUc5eTFYWWdiaVVzRjlSNDlWNGhycVE2THpFcUxGcS1pcmYwaklYZmdwc29uMDhYMXFIUXRraldEUXNkNA?oc=5",
       "title": "Karnataka to set up hub-and-spoke network for burns care, BMCRI to be apex centre",
@@ -122,6 +488,28 @@
         "tamil-nadu"
       ],
       "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQmxsZUtaOWp1OGJ6dFpHTjA2dzd3aDdpQS1FQjdyRVJCZlg0bVJIeHNVZHRoNVRfQ3VBTzhlaElyQXY1T2ttMHVYWk5WczAwM1htX29UaGpHNU5RS1YwczM3Y1pkRXZlM0NXWjhMNHdoX2c4eVFmS04yaE5PRGc5YjdiclZwd1M3TWpFZ0hTWmloalJyVDBPRWEybklOVWpCa1ZyM05rc0cyVWZBRUpuS3VuLUdaRDRaaURkaVMzbzcxWU8tOFVpdWpnY0hndXJ1Q1E?oc=5",
+      "title": "World Bank reviews Amaravati infrastructure projects, WASH and road development plans",
+      "domain": "PropNewsTime",
+      "date": "2026-12-16T18:30:00.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObWM2LVJmV05iQlNYY2RuN0pVX0Y4WGNhblBJV1ljQ1ZlQzgzQk9SUWlFbnA4TWxZVlBQYkZ4aDY1bGdTMlFTYnFKVlY1ZEVESkxBdkgwTk9GWTVKdW5jWnlkT0VRdzhHVmZ0U1dMeTZjUTVuY1NMWWFWMmZaU2pPWWRHajVjWUEyQjBTdU9rVjNJSkROOVpNY210UlZMYWVId1Q5X1ROVWNrRlJ4aTA1N1NxaW9fRUh2RGwzUFJNdWxxa29NTG9TWDNNRFh4Q1pIUHA0b0lIUlNpWkFiU0VuYTNPVm5sQ1huSWF6V2NCbTRVajdaZGRTY0dlQlpNUQ?oc=5",
+      "title": "World Bank and ADB inspect Amaravati infrastructure projects, including water facilities and proposed signature bridge",
+      "domain": "PropNewsTime",
+      "date": "2026-12-16T18:30:00.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
     },
     {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeUpEbEo2TGYzQ1lzNnlRRFhrRHJSM3p6NnltMWVobnVoeTRSeTg3MGF0Tmw1NTFPYmhfV1FfRjJjVTlER3dfa25sUXZybWVJU0ozWjFEY0pZX1ZORW9CRGMzY1prbkZrVmNVN3cwR3pZa1lzdFpZb2FaUVB2UlZGaXUtdWlibTVIMU54eGdqT3poeERjTC1oLTQ1RFNEQWNTSi1qNmFPUVdJSlBFdFp3?oc=5",
@@ -309,6 +697,17 @@
         "karnataka"
       ],
       "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeHVoVmZKNmhGZ04yMC01U0xpNVpkZ0R3NWZzeHpVQXpWeVdFRzZ2RWotdHJ5UXd1bHRCUU45NUwzVVFIdm0yMHcwckNhbXFCS3RhdUdhUjE3Wkprcnlxakk5Wnc3dUZLcGlDM1lfUFBRdThjdGVsZjJqX1NDVkVWUXJLWll3dF8wY09YUjJoSHJLWm1JNzJWeVowWThocHkzWnNCWnlKLVBTUVN2MkNz0gG0AUFVX3lxTE1EM0xOQTZpd3BvX2swaUR0WGhOc2dnbk92M0xNcXB2bExHNUdYRmtqYnBUaVF5NExxQmU3em9xd0JjTEZTRGpmQmRHWEtoamxwREU0dTFUOUdEN0E5eng1SmlKZmVCYUMzX21VSW1PdWZscHlnYVpad3Z1YlBfUU1uQ1RkaHNkMmc0VVNpVjF5RXgwVkQtRnh2R1hUbzVmOGZzbzlFNlY0SnpMdGpVVFhhYTExag?oc=5",
+      "title": "India-US Trade Pact To Boost AP Exports",
+      "domain": "Deccan Chronicle",
+      "date": "2026-12-16T16:34:16.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": false
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYlNXckZqbWF4cXhJV3Z4VHh2Z3hxeWUzdWlLQl9KUlozcS1hTkRvNURKZ1NaRmxMVEUtUkF4UXpfWW90XzdDWFZoaGxkaUdfUzZUSFJLYm1kNzZ3WEhkQXoxR09QWXlENmRjSVdXTkZ3cnBTQWlvYW1hSUJOM3V1Q3FscVZpTFVUSUszMlBZcUp2ZXZEQlF3QlJjNFpxemtaN0tiY0JQd1g0OXlibWVUQ2VKaFY4ODI0NFVjLXJ4R25Ya1nSAcgBQVVfeXFMTTVoRkhLeENHQVE4SEY3Rm1JMWlEaU9oaWJaMldDX29wYjY1X1ZpZ2sxd24xUWh4bHpvZUkyUnJteV9UWlRwMlFteEJUUkQ3VjM3RnJidGx5dGpUV3BKUWRqcF9wSTBkN0YzQnVId1JPQXB3QzFOeFAxRGc3ZjZnNTJyZlJMeTlOV0M2VUtUMmdTZkFucVVhS0NXSlJob0ZyRG9NUlJ5LVpfamlPMkdnVEFPbTY2RTBpNnAzNGIxOXpIbUVfbmR5T0Y?oc=5",
@@ -608,6 +1007,17 @@
       "inTitle": true
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRXJ2SXpIZXYzc01oWjZMYXJPUzRDejFnRndZY1JrYmY5bXNoam52eTRuMThqUUhFTWhid0NZcTVQaGpzVWg5RE4zMmVFNnJsdjE4NHpDTUctSFJURGNxbkJpNXp2N2UxQ0IzVDJ4dU5pLS1zamlqUDVOeHhYZmRqdXdXZjdmZWVhMXQ1dVZzMElCT21ta2NDbmlIX1ZONHRmN1Q1NUI4cXRUdThtblp3dkZPaVZpYTV4bFJQeg?oc=5",
+      "title": "EDT-India Opens Manufacturing Plant For Automotive Displays In Sri City",
+      "domain": "Electronics For You BUSINESS",
+      "date": "2026-12-16T13:35:57.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNzNkazdJSld4ODNMNXRNeUp5REIyNXdxNHNHSlhZdXYxYWxqTEgzLWxqVDBmb2xIMllUM3JpY1hyNHJ3Sk9qMmZpSGN4T2FJMWZPTktpOUdEb1dIbzNOSVpqZFBEWURpdl9pMkwwSFhqdkdiYTdwalB4WGlNTjM5Qy1jcXVsR2lJczF4N003ZU5MZ1Fqc3YyTmpRU1oyQVlhbEdBZ1lXa2lScGlDbHZUMzc1UkY?oc=5",
       "title": "Haryana-Africa ties rooted in shared aspirations, trust: CM Saini",
       "domain": "The Hawk",
@@ -817,6 +1227,28 @@
       "inTitle": true
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYURRMUF4dFVGY3BKZ3BkRGZXaDgxTHRPamp0dWNCdmk1ME11QW5yV3MwSVNMT01VY29FNFJkMGUyZFNLODZnY19CQ05hdnJlY2pVTUZkOTJZRGVRUzl3dFJmUnY5MElORXZIZHR5ejJmaG9QVkZHOHRGWnA5WXhuZ04zeVUwcE45Z1ZYNlkteFFxZDRtVkpFaktSZDZNa0UyMFZ1SGs5OE11aTZWTE5JSDR30gG3AUFVX3lxTFBBVW1CZ2NQdWNQdnY3WUNzVVNrcDJMcmhuV0J6Y3R4TnVfTjgzcy00QUpjZS1JaUtCWlNRd2NCR0FtUGJqVElOX0xQbTFCc3dnVnlNenN4OVpGSEhwcW95OGxMckEtMFVlMjN6ZDQtcEJPYVc0TDlhVXN1Z3I1bTNtOUdidEJMMDZ0djRNaDdIQ3NwOWFZcm1va3ZFbE1CLW8xd2R4am5lRkcyWEF4YThTTmdtMkJaYw?oc=5",
+      "title": "India-US Trade Deal Boosts Andhra's Farm, Aqua, Pharma Sectors",
+      "domain": "Rediff MoneyWiz",
+      "date": "2026-12-16T12:15:53.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOenNoUFc4b1dLVy1PLTJNMFlzbjNabXVkX1QwZGVmbHg3STNSTk5BNmwwTjFrWUVGWlhpY0NNanMzcTFVdjdoeDdrX0F5Ym9hbEJJeHNkS2liT1lHcFpBNEFCODgxSnp3QVJyblg5S1BfN184TzdDR1hObEVSQkZwQjVrZmFmMTdrVm1uYVhfV0dJSFJGUmJtbDRZRmNCQURSWFk1ME45Y2pLTmxyak5XU2ZZZ1VqWE9sZ3RLUWJTNHVKemR2LWxZM29zbE5YMFFlMDhGVG94eVEtTTIzdlNUanUyaHpEeWhSMnB0NDM0VWxEQzJUdkdr0gH8AUFVX3lxTE8xUm9IRFA1U1R2OEtvdlFEQUxkMmh2OUtyV0ZFMGZ3U2RyaWJhSjZqYTg0ekNBLUJoY1U2clZzdktFNno1YmhpX1ZBUXNJdnphRURWVFJYbnBFeWpwZnpiOThfa2hULXJrdGpNd1RsZEJaYVluNVJlelAxVU1reG9DbXdQMW5nbUJvWEJiWjJEYU5RNEh1WWFmR21XRGQxMjBBTUVsb3JWakU0dkR6NGg1aVFEWW1qMU1UNHB0TjlTMU1EV1IzTEg0enZ0MnZ2X0hQdFRRWXp2T1M1Y1dtU0Yzd1pDTDAycWU5Zk5jejFmOVZxMi05M1g3R3Fuag?oc=5",
+      "title": "Andhra Pradesh CM directs police to speed up investigations, reduce road accidents in state",
+      "domain": "ET Government",
+      "date": "2026-12-16T12:01:15.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOUXc5T0RjT2VzRi1ZV3F0WndmbUxRci1Vc0VhSHRKLTdQY3h0V0ItaVBPVkxMX0swcVUxZkNNMWtSd0FjZUE0YUJoTFNzbXBhWVExTVlfbDhaM3VRcm1RU1dqdi10U2tGVmdqZE1zc2sxazZxeVJqQWJqUUwtM3g0clRqS3RSeThYNXU1Yk5DTlRUMnE1NVV2TGZDRFN2VlM3U2dhQlNvdFQ2MGYycHJGaDlZRDJKNVRxRDFLMUMyS0VlWlNKakp5N2J5NnZkczM4UGQ3RHdCMjV6SFNKbTFhQXJnRzlzS2hvUV8xVHpGZDJzU1dwNjZuekNma1JsdjhMcEtnUVk0MzdLdW5KNld6WEN0SUMxenRRSVNIblhLR1NGX2FyOHpwdkUyRHpqb1pqVU5kUF9BZVdubm9QYkNjT3VTdw?oc=5",
       "title": "Karnataka Targets February Deadline for 59,429 Jobs",
       "domain": "Dailyhunt",
@@ -857,6 +1289,17 @@
       "image": null,
       "states": [
         "karnataka"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaFlFRVVEOTk5S2ZMV3FyR3FCbF9QdHd2RTM3Vy0tblRWZ3ppT3VyWGhEcm9PbTRaYlFHSUhYVGdzMk1sMGQwWFNlbFQ2WkI4dHJTNkYtaHVSbHNwOC15b3ZnWVJoVUFFX3pyaktjX244RXNUejhWMkpOSlhkQWZqMTRFRDFaVnNHbzVid01mUHl0ekNVaTNCSUQ4MjM2SHZvbTdmcFUwWjZIZVpnalJDMkpQQktWcnBWT1lwSy1XVl9sNEt4TTVySG5VZHBJc3FsQUU2LU1FT0w5T2pZV1HSAeQBQVVfeXFMUGJBVjE4SlNmRjRzZ2dWSWYtR3JCSnljUkVVZllfUEhjZWw0Z2lhTzNMWW93R2N0MWVkbUJhYmtvT2NHVEo5dVdtdmx2eGpTQUZldjZjcnhwMzBTeHBNaDF6SzZPcHBRNXRIb1RzODh5SEI5Z2xPOVp5ZzBzZEluT3BzVXd6eTNaMFJiTjdpeHNxQ2pENXhIRTZBSnY4X1U5WC1QclhfR0p5M3hpNk13aE0wY3ZqZWU3WEJJWUV4Q09rVkFRUGpOOEc0SFpzZkEzNElNa01VUkhHbzJ2YkM4N0JfUk9K?oc=5",
+      "title": "India-U.S. interim trade pact will help Andhra Pradesh exporters, says CII",
+      "domain": "The Hindu",
+      "date": "2026-12-16T11:11:59.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
       ],
       "inTitle": true
     },
@@ -1033,6 +1476,17 @@
       "image": null,
       "states": [
         "gujarat"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHA0NVFyYUdGLUFHOVdPblhydFM3MndTY2tSaTVWMGpwVXhJdWVuZ1RWdWtuQkZJamZ3THJPZzViUUNGSmxBNDlhUWxaWV9hc0JpYlBIUklGVUV5SHRudGNuT1Q4Znl3MHF1al9scEMtdHJyVkVnNmhJTEFvTFJsTURRV1JRZ1dRbTlGeU1nRkM0NXN2bWtCLXNyUi1HN2ZWZFcw?oc=5",
+      "title": "OfBusiness Expansion To Generate 12,000 Jobs In Andhra Pradesh",
+      "domain": "BW People",
+      "date": "2026-12-16T09:49:04.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
       ],
       "inTitle": true
     },
@@ -1219,7 +1673,9 @@
       "date": "2026-12-16T07:30:00Z",
       "image": "https://chitra-api.kreatio.com/api/v1/wps/6a1401b/e9d2d8fc-8725-40c1-91d3-ff7c0fca03bf/0/ANI-20261216040211-600x315.jpg",
       "states": [
-        "maharashtra"
+        "maharashtra",
+        "gujarat",
+        "karnataka"
       ],
       "inTitle": false
     },
@@ -1230,7 +1686,8 @@
       "date": "2026-12-16T07:30:00Z",
       "image": "https://cdn.dealstreetasia.com/uploads/2026/12/rupee-unsplash-1.jpg?fit=980,653",
       "states": [
-        "maharashtra"
+        "maharashtra",
+        "gujarat"
       ],
       "inTitle": false
     },
@@ -1244,6 +1701,28 @@
         "maharashtra"
       ],
       "inTitle": false
+    },
+    {
+      "url": "https://www.thehindubusinessline.com/money-and-banking/growthcap-ventures-targets-1000-crore-for-second-fund-focuses-on-deeptech-and-ai/article71821056.ece",
+      "title": "GrowthCap Ventures targets ₹1, 000 crore for second fund, focuses on deeptech and AI",
+      "domain": "thehindubusinessline.com",
+      "date": "2026-12-16T07:30:00Z",
+      "image": "https://bl-i.thgim.com/public/incoming/o5geqv/article71821083.ece/alternates/LANDSCAPE_1200/Funds-mobilisedGCTFNRCD9.4.jpg.jpg",
+      "states": [
+        "gujarat"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://www.thehindubusinessline.com/money-and-banking/moodys-opens-gift-city-office-targets-indian-and-offshore-issuers-for-global-ratings/article71821228.ece",
+      "title": "Moody opens GIFT City office, targets Indian and offshore issuers for global ratings",
+      "domain": "thehindubusinessline.com",
+      "date": "2026-12-16T07:30:00Z",
+      "image": "https://bl-i.thgim.com/public/incoming/ig8wam/article70968788.ece/alternates/LANDSCAPE_1200/2024-08-16T105444Z_580176711_RC2XG9ANUFYA_RTRMADP_3_USA-BROKERAGES-INVESTIGATION.JPG",
+      "states": [
+        "gujarat"
+      ],
+      "inTitle": true
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92Ri1HdndqWWVheU5lbU1zRXFjb0FzaEV4X1d0NVRlWHZOVUVvUzI1ODduRUVnem45RHU4VEd2U3ZBT0JrUmZFeWU1SmgyYi1YTl9MWi1EME0yT3YtdWNoMVhyNFNNX0tZNlJEazl3LTctQVFxNndqZ1p3?oc=5",
@@ -1472,7 +1951,8 @@
       "date": "2026-12-16T05:30:00Z",
       "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b2211abb659d-both-the-issues-were-open-for-subscription-between-december-09-and-december-11--cumulatively-raising-162058431-16x9.png",
       "states": [
-        "maharashtra"
+        "maharashtra",
+        "tamil-nadu"
       ],
       "inTitle": false
     },
@@ -1486,6 +1966,61 @@
         "maharashtra"
       ],
       "inTitle": false
+    },
+    {
+      "url": "https://www.autocarindia.com/car-news/upcoming-ev-launches-in-2027-441587",
+      "title": "Upcoming EV launches in 2027 | Autocar India",
+      "domain": "autocarindia.com",
+      "date": "2026-12-16T05:30:00Z",
+      "image": "https://asset.autocarindia.com/static/news/images/20261215_114100_81be4df8.jpeg",
+      "states": [
+        "tamil-nadu"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://www.vccircle.com/formerpeak-xv-execs-vc-firm-mettle-capital-floats-335-mn-maiden-fund",
+      "title": "Former Peak XV exec VC firm Mettle Capital floats $335 - mn maiden fund",
+      "domain": "vccircle.com",
+      "date": "2026-12-16T05:30:00Z",
+      "image": "https://assets.vccircle.com/uploads/2026/02/Peak-former-execs.jpg",
+      "states": [
+        "karnataka"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://bangaloremirror.indiatimes.com/bangalore/cover-story/find-a-barricade-put-it-to-good-misuse/articleshow/136774482.cms",
+      "title": "Bengaluru police barricades: Bengaluru Police Barricades Left on Roads Pose Safety Risks, Draw Calls for Accountability",
+      "domain": "bangaloremirror.indiatimes.com",
+      "date": "2026-12-16T05:30:00Z",
+      "image": "https://static.toiimg.com/photo/imgsize-407691,msid-136774504/136774504.jpg",
+      "states": [
+        "karnataka"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-check-the-latest-24k-22k-and-18k-prices-per-10-grams-and-weekly-price-movement-11797395210811.html",
+      "title": "Gold rate in Bengaluru today: Check the latest 24K, 22K and 18K prices per 10 grams and weekly price movement",
+      "domain": "livemint.com",
+      "date": "2026-12-16T05:30:00Z",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/16/600x338/COMMODITIES-RESEARCH-GOLDMAN-SACHS-0_1766736831053_1766736849288_1797395397297_8rtN_7ad4e8a9-bd36-4316-a993-288a88f9aa06_OHGO.JPG",
+      "states": [
+        "karnataka"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://bangaloremirror.indiatimes.com/bangalore/others/pink-line-reshapes-south-bengalurus-property-prospects/articleshow/136775114.cms",
+      "title": "Bengaluru Pink Line Metro: Bengaluru Pink Line Metro Boosts South Bengaluru Property Prospects",
+      "domain": "bangaloremirror.indiatimes.com",
+      "date": "2026-12-16T05:30:00Z",
+      "image": "https://static.toiimg.com/photo/imgsize-2786101,msid-136775144/136775144.jpg",
+      "states": [
+        "karnataka"
+      ],
+      "inTitle": true
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPS1cxSEpSdmtWb0ZfUUlYXzRQaThTa0hjZ0xWRm8yWVZmMC1lR214YTEtaVpMdG8tRVJVTzN2RW13SkNKVkZ0cFBMLWJDMUtnYTNsODFTaWJaV285TGtCM3dtRzJ1MkprbDFnTUZoSGVZTUl3YU9WWDdLc0c2Zk5zeTdYelBVWVBpMG1obGEtcEtFNDVJZnRMYzhGNndYVmpycGhBa3dPcDRtMk5HMG9wb2V0ekVGLVZVU3JRWW1UQUFCZXJfekQxbVNCUDVqNndyQTZnYmxvbTVtOHd1MTYwTW43ZW1hUQ?oc=5",
@@ -1587,6 +2122,17 @@
       "inTitle": true
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdmhfeU9VQTZROHpoNUNTYUpNM3ZwTFJFOEFkLWRPS2I0Ym9NOW9PTkhxX3pRYlBrbVllOWpzYVAwY0NtLWpqM1JxSW0xU3Q4YVUyQ1FBa053ZFRpTVFOSFdTRnlGekxFd3FPc3FfdXlWX18waGNiY1pyVGE0VDFZS1JuYlNMYzJ2aWZTd2dubFN4cHdhRFZGbjBJRlZIQU8zYzRrN1kxTlBYS2p6LWI5NHJ4SmJnU0hoLVNGTGQ4TEdJQ3dvdi1aOW9TMl9Oa3dHX1YwQUFodUvSAeYBQVVfeXFMTk1sTWNuVXJyNnE3Z2Q3TXBQSVNEX1gzOHRQWGxUTTBGMm85UEpsX2k3eWtUOTJsNnRVZ2ZNZUpSRmEzRC1sNThvem9aTmJqTDR1bF9MaUhWT2M2Skp4dFB0bU03eHhuYlJycWo4RllNaXNOclFTWm11M0xDR2pPYUpXclZDQUpFZmN4SjZlOGZaUGV6SDF4MFh5Q0JhNi1Jenh5UjdmWXRvaGx3ZjJFOEV3SzNGOXpsWFdNdjM4X1FNS2ZIeEx5UVVJc2NQTl9JeG5PYU9YNGljdFFVVXhaV0lFejJzMmc?oc=5",
+      "title": "‘India-US interim agreement, CEPA\nbenefit industries’: Andhra Pradesh Chambers",
+      "domain": "The New Indian Express",
+      "date": "2026-12-16T04:01:09.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRE5QOFdmcFdIbUN3eHZhY2lPa0hYWDNrWG8yQ1NOSHFTcWNHODdkRmVxXzZMQ0RBTGVaZU8tc0tqQXpWdnZwLXo1MXQwRkF3RFdiU29wRkJ4NzFjdGZqZWk0VEtEX2RyZUVpRmJ2dWFBS05nREU3SmNMZFU5T1BXX0pWQU4zWmZyOXRnV2lmZ1hmR2s0UWRTSkJBV0dXWmhUVHB5Q1FQbkNCNnpJ?oc=5",
       "title": "Haryana Police Constable PMT Candidates List & Date 2026 Out - Male Constable (General Duty), Female Constable (General Duty) & Other Posts PDF",
       "domain": "FreeJobAlert.Com",
@@ -1682,6 +2228,17 @@
       "image": null,
       "states": [
         "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS3l0WnBIYVdRWjAzX2VQWnNqcWFqYmF3Z3I3WWRqWGhtMDZBakt1NGdxdnNlOWxRdDFRbHVOci1aZDNPbENqbTVIcXBONDJjRFVtWkw2NG5jLWlERk9ubVo5cjJwaWo1clI0WFFUN1lvZ1ZBQUNicWhnMUdfMm9jQ18tU2RsREl5WnUyMEdaTkxCSk9nSWpSV1V1WXVVOVVCT0xJVHFmSnJJdExjZjRRQlJtTGJJd9IBuwFBVV95cUxQRkVzRzUwVm5aWk5BUk9QQkp1c1QtMktKcC1oWG9hcHoydkE4M05hUk1jYlEwY2Jtb1dfQ0pNSS1vVmM4OVVqOTZpLWRNRUFtRHZOdGh6ZHo2NDY3QVZCbjdNQkk1OHZnM0ZiN0c0U1ROVXJGMHlYcjZXcktTN2sxaFhfaTFzVURSbEtwbHdHNXlZaElJQWd5WTdmYXlrX0RDUjVwWnFpNkJ1aW5oVDgtUmk4U2hmcF96bkdJ?oc=5",
+      "title": "Why Andhra Pradesh has the potential to become India’s green energy hub",
+      "domain": "The Week",
+      "date": "2026-12-16T02:30:06.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
       ],
       "inTitle": true
     },
@@ -1939,17 +2496,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSzlXOVNVM0pORTd3ZjFGRW5FWVZWY21QVTF6dmxEZkhLUWNkUlJNa3pYanhXbzBydFRzc0dsVEJDVFRPcThjSDQwOEYwUW1ZT01SejZ4SkN1S1VjelVqNWJkems5YUlnb0ZrVmE1a256eDJHLWV0ajJRM0xOMk9mUnlIem9TQlBYWF9TeDNabjVaRGJoLUR2dEhGalgtNmRLS1dXQmZGRllaLUxIekhPZV9FcnZZbk9Vb0lMM1JkRVMzYVhJcDEtMkdsTWhEZjFDSVQ4eFdsbHdzTW9rdXFxVlBpNk1Xb1HSAewBQVVfeXFMTkhCRUpfRkJ6eXJ4M3NTQTVMa0E4cnJ2SDFaVngxdmQ5YUlCbXhkTEU5cEJlUG9kSzBLTFFuSDlabkxRYklSQVRqbW1iczlkSjVWRndmM0M3TEQ3UHVDclVWelAzRnpnZHcwS2pYZl9WQWs4bV9MRmNoREtFQ0VFWHNISTFrOW1LdUJLTHlUVGpURXFSX0xLNE96Y1RTS1RUanhET1VNYmNtaFNlLWhkQWhYYVdFY1o3RER3czlzSzA0MkhQZEJHeFprY0txb0ZhRjFYSGRrYXNVSmtRMjM1N1RKMlRRVDd1NXZNZ2Y?oc=5",
-      "title": "Bengaluru airport kicks off T2 expansion, eyes 80 million passengers by 2030",
-      "domain": "The Times of India",
-      "date": "2026-12-15T16:46:00.000Z",
-      "image": null,
-      "states": [
-        "karnataka"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQlA5QzdkMmhuTXZBZXN5d1l6RkdlVk9tZ3JQZFY5XzJpR3pZWkl0U0F2TU40dDZUVVNHSTZEV0wwc0lZTTZsVTYtVmVtYTVRcnVRSGpaeVNMdE9Ud05oTFVjWFJMR2FfQjRBRkFHbGk2bmllU3hfYUp3NmE4ZzBadExSaU9fZmsxMHN2blU5WW10TW9mYzdvdkQ2MU9qeVNvQzJ2bVozbUtqVFRCYndPcFVyRWNNTDZQMGZjbGw3TEtFWUt0LXpr0gHMAUFVX3lxTE5wY2tmbnJZZ3lzYkR2Y0UySDdrSnhDMTMzUm9ESUl6V01qc1VFeTItMmRyMFRpLUFFSXNMQUs4OTZ0OV9oQXZZYmN5eXBKckUxRWQ1ekxkM28wODVzMVlIQ1EyN1loWTNjVEtBc3Z4Z0dOelFOXzB2bnhfWVgtcml1UUo0ODRvdUEwenF1NmJWeERZVnYtMFNoWHZHVUdKRFNsanNkV0pkU2tTd080SWlXaGpQVk5lMHdXNlBVallVSVduOU14SEk2cHdaSw?oc=5",
       "title": "World Bank Team Reviews Amaravati Infrastructure Projects",
       "domain": "Deccan Chronicle",
@@ -1970,17 +2516,6 @@
         "telangana"
       ],
       "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1LOTk3STJ2cU9vbGVVa3otMzdoN2d0OG5qaEttVnRNMTlfOTRTUV90d092dG1YdERHUC1r?oc=5",
-      "title": "Karnataka CMO announces push to speed up state recruitment",
-      "domain": "Howl.Link",
-      "date": "2026-12-15T16:09:36.000Z",
-      "image": null,
-      "states": [
-        "karnataka"
-      ],
-      "inTitle": true
     },
     {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVTFXUXdUM0xVNk1lbUpLUms3MXdwNUE1RlhaZ0hOXzIwN2twTEtqU3dIallFTkgxZ1NKZGZsUktiaVFtdWJzcmxIbkpOWko4OUo2ZVpxdEtDaFhlYnpKaDZ2cDFBU1FMdmdRa3NfczRUT3ZxUTM4bmlBZ1oxUkRUblZtaGd1MGlEckJMNkgwZGVyMHgwQmgzeEQ3Nk5RcThjWnpiVllVTTVXeWR5bk9mdnRBWDBUcy1ZOVl6cVVFaTNhMERlLUpLOUpPUTLSAdIBQVVfeXFMTzctTVN1MV9zRXVsSHB0OWYwSGhYdTlaLVlVRmZUU0tvTDZaaE1FY2lMZHM2Y1VhQlI3aVI0ekxWVTQyWjVnVVY4NFBseWh4T2oxXzNCd1VmWnFWSVBQeHNDV1pzWkcwTnpNeUVTcmo4YkV4NFJlQzV6bHZ6N3Vnb2ZpZXEzNmdmcE5BX0JHQmdtNng5dHo0RTJmbkxrSHczbWVTbE15VzFmSF9MeWVCTG5FaHdwVVREb3NZWkp3UFdZb2FQUVhQXzZtQXhqbzdXRWFn?oc=5",
@@ -2071,39 +2606,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVnFfTnoyVXVzTVZjeGhRLWE2bTQyQk92OHl2cGZoS1VaQnF2Y3A3MVVlZU82cDN5VnV0RTdrZmlUMmhMVmdhQzVUY0hIOGc2QkxRMGhsUG1SdGVtOVNqTlBpVGQ2Zy0zZkF5LWlEZ2ZDaHFnVEQzeHZCSU1lNUJ5VFVHNkdEYTd4cjhFanlRcFp3Nm85TTBGa1kwbjYyRktxb0RISzJZQzkzcDd5SzRIaVZZUUpZSXFDOXBJZFhNd1RwOW5EbGlBYVRqUFBNcmFoWkdVanlEZkU2QTVW?oc=5",
-      "title": "Dubai International Chamber showcases emirate’s competitive advantages to 80 digital companies in Bengaluru",
-      "domain": "برق الإمارات",
-      "date": "2026-12-15T14:46:11.000Z",
-      "image": null,
-      "states": [
-        "karnataka"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMUJfVjVoYWZrMFgtMGdPTmJydE9adFRjblg1Y2VaMnlWeWNJNTVPVmxKV3AzUHJrVGU2aDU0Q3l2MUcxeDJlQUxvbjNsbjRmcWY1bklFaEZnWE9qc3pBSzFvVVoyS0R5dGFpallCX21ZOEZ6R19VN1lYUTVvNEVBVFEyOV9DaEo1RlpERHFVQmZlcjNDTmZGLVZDWVBqOXNpbXVHZGQ5TQ?oc=5",
-      "title": "Karnataka HC Stays ED Notice To Myntra, Sachin Bansal Over Alleged FDI Violations",
-      "domain": "Inc42",
-      "date": "2026-12-15T14:37:40.000Z",
-      "image": null,
-      "states": [
-        "karnataka"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU2M0ME5kTS1qNzQ0NzR6TE5kQmc0SDgzREFEOUhaR3hocXJMNkw1N3FCUGZDOUVTazI4QkpSYmVodkw2cE1aQVVTdDVOR0R5d05McXhzS0xlT2VuRE1rS0hmeldmbGRvU3ppNmEwa2YzSjU2ZEhEQzhpalJfUzBFaWYtd3c3Y3pOTVl0eG8yQ1pONWtTVXVpLUFaX0w3bkVKdmNseHctX184dTBVXzVzYUZ3S1MzaUR2YzNaa1BpaW1FSFBwLS0wZnVnY3ZINDlmYW9wYkdMTlN6SjTSAeABQVVfeXFMUFEwV3JLbFNObjBtZGhoWXFHdU9xSURpT0hkdGJMa1oySnBBVGhZbktza2Vic2c5bmJiQk1iVDVfQXJVYmZ5RGJ5eS1jLUtnTjl2TzhEZjRUMl84azljX2w0RHpQYlQ5azJzOGdNWjZtZkN1b3lzb1dqbmtnYVhTVTR6bDNIdGozZGpDRmNPdnZSZWZ0UE5JUEs5cE52NXBSeGMxVFlnV0FyRUx5WGE1WkppTmZYbnhRYU5hUWJDblRSTVpXZnRiam0xZDF6RVAwby1VZGxwSmRZSXBFY3lta2k?oc=5",
-      "title": "Bengaluru Airport Steps Up Expansion To Handle 80 Million Passengers Annually",
-      "domain": "Deccan Chronicle",
-      "date": "2026-12-15T14:31:48.000Z",
-      "image": null,
-      "states": [
-        "karnataka"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOTJHT3dRc0VOMldNeVdpMUJkRE9uQWdnN2xCOW5aZmlJbXRPbWdQZU1wdFZCMWJkZ1dVd3MzS1JLNlJ4VHFiTFNXOHB5bzczN1VNaWh1M3FyN2UtdHA5VEpBOGx1NVVHUmZURDNQZkZTMHBGdXpLdlp4WE1UU0xUeUs5TF95SnMzSG9zOFYySlFTOWtFNkN4ZXh0cm15bnRsWi1iTENINUxUQnZaT1dnUl9FYS03bFI3cEJEMVN4Q0I0X3hBbGNRV0J1aEwxX0ZyaTZ4TktXbGnSAd8BQVVfeXFMT1JLeVFBQlNJdE9DRk9CN3g4dE9jZ0lndUpIQWFJOGstcEVsMjRJUkdKSTBvb0M2NWNiUjZ1NkJ6TndMdVJhNDZyLUxCc1pVWUs5VWpxOXNacklEaXZFSGpjTFc2MmVsNWxxaTRHbU9RZzAxYXFlOW0wY0ZqN2xScUQ5LVlXcmQxNTRrSW82ZmdCM2Vuc0NHSDNpTkpIVk9VOFZ6ck5xWEhTd2c1X0M4SFMzTE5RNWExRnZtcmF3YlJPNGJtb2QzQm1EcTJzZ2VUV1BuR1VZTXBYZHc4WnREbw?oc=5",
       "title": "Telangana Govt asks tenant farmers to enrol in Farmer Registry",
       "domain": "BusinessLine",
@@ -2159,6 +2661,17 @@
       "inTitle": true
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc1JQTkZnaWdyWXVfVWRrRUxqSkhjY3gyb2diQ2EzQVFYQ2E3TncyX0FTNkNpejVLRU1HYkZ4aXlXZHZTQjVfdGk5dnU3d25ub3pNcEhnc3h2ekZuWno1dEExWnp2b3F5Z0RVcUNqcFUxMkp0bUhnSlZNRHZTaFZxRTQwSFhvVjVuTHpUWG4tZ1UxQkxieVFIMndrWFNReTh6bngya2RGYVjSAa4BQVVfeXFMTjBtMkg2eTJSMzNQWGhrbUczTFcyYUk3LUw3bjZNbXFJVERnUlZlTlQ5S2lCWlFWTHg5LWJUakVTTS1mall0bUJPWnBQMWhFNGk1VUNCeEtkSGZ0aTRib2NMaTdfM2p6ZDdWQTJ2bVhvcmhVTnByOXlKTXFaclltR2hGSXN2b3lxcGd0QWM2M1NOS1ptWjg2YkxFbzRnX1JnRGFCQW1FZ2htaWVsM0xR?oc=5",
+      "title": "AP Chambers: Set Up Export Desks for MSMEs, Boost Trade",
+      "domain": "Rediff Money",
+      "date": "2026-12-15T13:29:30.000Z",
+      "image": null,
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": false
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb1l3MUgwLXNUc1gzRkQwTVB3a09DdTY4MkxTdFMwRGIwelFKbl96ZjFONjVpQUNINk5nc1dtZi14b1RjYXdIOURpcU5HbFNpQUFaRk9RaC1YelhHUllpbzhZVy1oUTFDLTA3eHB2NC16N3djTHJzcm5SZ0M2M29Ba2FvNkI5eEgwblJhZVRLQ2V5emRxOWx6ZlFVQUEwTnlhNnZvek1aejRYWFY0R2FnenV1WQ?oc=5",
       "title": "Trishul Metals Expands Raw Material Supply Services for Pune Engineering Sector",
       "domain": "Machine Maker",
@@ -2177,17 +2690,6 @@
       "image": null,
       "states": [
         "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYVFtb1F4c3BzOWJhQVNORUZ0Q1RtUFhnWUlsSnRSNVJWYXpGOUY0TjRqb0dOTGV2d3lya1prU0l0bFg5eVRKNXNrOUEydWZNSmV3YWh5bDRnQUF4Sm9LZEhlR0xPY19FOU9LR2FQS2VvNUZkRWR4QWpic2NXWERhanlXZDBwM2ZaWmRIVkpVdkVjLTVDNEo1SUVDNzN1cGhHNXpuWUFOVkV1OHJtVUE0YkRJVWRyOWZfN1cwaUpaSHF3QVpRNjdnRnBiQ3RiMGtJNkNmNWROVlpfWWVBMFVOTFZ30gHnAUFVX3lxTE9fUk1hMzVYME9kbTRpQVlUbU1mQVRQMHR2bTFRRy13dkVfNlVWcnBOU1FaWHhlUzllLTNxZjdkYTY3ODZDZ0Fhc2RsLXI2WEpZd3lKeFVneU1YQW9VSlJmc3puTkYyb0tvVnhFa0dsSG0wTG9yc0Q0WkN4bUY0ZmozUVp1WnJkYUVmak1RVDRIYkdhazNEOExwOGg4azRaZUdGSmdpTkNlc1hock9zVFdiNEhHa2UybHJtNjRJYkdZRVNKZXJ3TTM1MWIwN1NOTXVKNDM4b09kUXB5bU14WUtyUWtFMXk5bw?oc=5",
-      "title": "Karnataka High Court pauses ED proceedings against Myntra in $535 million FDI violation case",
-      "domain": "Moneycontrol.com",
-      "date": "2026-12-15T13:02:53.000Z",
-      "image": null,
-      "states": [
-        "karnataka"
       ],
       "inTitle": true
     },
@@ -4197,17 +4699,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTDFybGZwM3ZSUmZqa3k4SWNaOHliVi1mWGtJNHFRQ0UxdnVhdGhNYzB3bVdTbGpqdlgwV19jUWhIaE45eEpoYWlIeVF2dDRfdHhXcjRFUjFmWDRsS29CRkdPbG9BVW5LSWtNVU55dkFIQmp1QmNvV2FUczUwcHNrOURQcmVPRl9ZTEsyZFYxTVNBV3Fhc2ZnT1dReURFZFkxRTdlYW5pR3hVYWxRVUZnc3J0dWp2Nkk3aU9YYmhXQ2JJSUJsN3ByUzhDbEpfbjVfMXpFVHdNbV9kd9IB4AFBVV95cUxQaDY3SWVKZU1Hd0EwU3RDNmlWano1akxGSjRXemRZRC02d0VaYll6TVJJY2E4RVR0VENpRDZwbWFWZnd5d3k3SkZUUEppU0hkTlFON3VTbnE3OXh0M0RzNjhTTDBHcURfUFBrR0tSTlJJS0NhNVpzR0N3dWlqMDBpYW1lOVIya0dMS2N5aTljbXdIeXlkeHFGSUowV1IxV3lEcVRlMGtCUXRDLWRrbkFJM1I4blR6QnNGSVVkYi1FRDVPTmY4R1pwSDBkLWM4a1NyMm5aV0Q0REc2cDQ4b2VubQ?oc=5",
-      "title": "Speed of doing business sets Andhra Pradesh apart in investment race",
-      "domain": "The Hindu",
-      "date": "2026-12-12T12:37:35.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYlJMTE0yZGNDZ19XcXlBS0NjdlRfM1ktU1NFa19RdmE0OGpyMW9wZXRyUXBmZHJaZmx1aEtadDMxQ0lGQ2YzTVF3VzlwVDJ6eDVCd1RaLWNjMWxSZmI0X3AydW50NzZtZjVWTHVfZzdVbnAtVEtpWGJOZjFOdFVTSy11cUc?oc=5",
       "title": "ChatGPT, Fake Identities And Stock Tips: 3 Arrested In Gujarat Investment Scam",
       "domain": "Vibes Of India",
@@ -4248,17 +4739,6 @@
       "image": null,
       "states": [
         "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWDNUX1FMN2ZzZVpHbHV6YjE1dm0wN1E3OWJ3T01QMkw5SzZmUjZMclRSOGJ4d0FaRWhlM3dPUjB0T0VPb2xOVTVWeldiRFZaUGo0Zmc4eDNQNXFtbzl4OGhsSDBPVkF4dmwwVUYybk1xcXNucFZ6UzlPOE11RjRSZDZ3TU53ZVJoNjl2ZzVrVDRYQjJoVDFNWEMwRWlkdUJsczU4NTRqVy1QQ0kyb1FZ?oc=5",
-      "title": "Andhra Pradesh Approves 2 GW Electrolyser Manufacturing Facility",
-      "domain": "KNN India",
-      "date": "2026-12-12T11:07:48.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
       ],
       "inTitle": true
     },
@@ -4373,17 +4853,6 @@
       "inTitle": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR2t2S294amo2eDdUbENXT2tJOFlJMnBCdUNKdjJTTVkxUlRSRXBlMEVVcjdHR3RYM1ZoTk1JR3BsMG1ZNENGWjUtTVN1dzU4alJhNnh5LVRKN3BGUUVjSGdSWjBfVzhYeWd0dXdwVkhJVHowa09VRDY3MV9iY3AxSGtiNE5FUXZxS212Yy1rNkJwb3hYcXNaYXJLelBzNXpaVS1icG1ENW1fYjRMNkFB0gG8AUFVX3lxTFBzRDBiRWtMUGFLTnppd1plZFBaWjVyX3JfTzZUVHhwZG9vSVlHdXdzdWZXSExkVm1TQ1gtT0ljT3hmR0NzWXhRUU82SVJkTkhjV2xTdmZFQjJWVlRZeVVsdTB1S0dSWmNhVVFpUTFlYzVNLWdjM3NrU1lMVVNaWGx6cUU5Mm1iTHRkNlM5WHdmVDFzc1ZwWmFtT1JaeHVxV1VKOGYwZ0IzOUgzQjVQWXEtZmtBdElZTjJraFc3?oc=5",
-      "title": "Five workers dead, several injured in nitric acid leak at Maharashtra plant",
-      "domain": "National Herald",
-      "date": "2026-12-12T06:10:15.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlg0UVdBYmpCNHRmdVFUZnppZTROQkZOaTA3WV82Uy1uVFlsV1puWnB2UEk4TlVqR2hUclk5WkJiMkxzcjd5dmNsVVhsRV9mUXpYMjFjVERmSXNmMW9jcXlUeGdxTlJicDlhWG9uQjNyLTA3YXdZc1BFZmNuWmE2RVp3?oc=5",
       "title": "India's Lab-Grown Diamond Exports Surpass Natural Stones; Gujarat Plans Industry Policy",
       "domain": "Vibes Of India",
@@ -4391,61 +4860,6 @@
       "image": null,
       "states": [
         "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORjc1THJhV19YY0lBZ0hTWHVEM2pOXzhXZVBJdnJVSFhidGFTVGIwaE1HWmNHUTNHZ1BtSk1WaUV0SWNVVkd1QkI4cWlKWmZFcFpZR2dnaldnWHpuVHI4ZVY3bnZCSEJTRU9fdU5FelZ1U0g2N1NnWGRLbUdlTHVtb2lHSFdWb183ZDREQmczMURuU05yT1pZZ3h4WHVzNU5qSlJMT20xSmNYR0dTSERUeDJCVTNydDFtel82TlotVDlhVUhYRnM0SnU4UmdpUzNmVGpF0gHYAUFVX3lxTE5HVkV5Qkcxdzc2YnRRNGpJYWd5S2p2RDlwOE5fdlBzVlNkQ0ZjaTlYUkctS0J3c1NIWi1Obk83MDY5aFMtQkxRa0Y2NnVUZXpkWER1NkVZWk84M3BzbjZ0OVBSOTRpa044QXJoXy1rQXpPVDEwNzY5U3A0MmFrZ0ZYZGJNOE82M2RnVG02ZHBTeW14UnZLU2ZRY1lIdXFoM3Q2OC05ZFp3Uno0a3hkY2hZOWthMk9KMU5Bb1pBbS1FUUs2RFpwLVNKTEZud2FOY0RDQ0Y3cC1Icg?oc=5",
-      "title": "5 workers dead after gas leak at Maharashtra chemical manufacturing unit",
-      "domain": "Business Standard",
-      "date": "2026-12-12T05:57:27.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeE1aeUpzQWs1VWxHODU0eExteEVkYk5Tdk9vbWd2eV93b1JQRmZTcWlFbXZwS2dfaVdrb2RzblhiOWZaUTM4MjlHaDBLN1pOdTBlR3B1aS0xZVJ2UlI2QlVGaGRrUzBlMC1fODhYWHVjX0M2R3JSQ1lWOENOUWgtSHNfNHExWVU3dFUtRmF5OHVPa2NfNWtRcEh3WW9TSGlkUHZfaHlwQmk0Sm55Tndjd19RUWJVWUJkbVlwZllVN2NPdzhMUXI1Mlg4NNIB0AFBVV95cUxQOXVYaFA1WlpTaUNiMlo2STBMdW5RakZRNExDRm8zXzM0dW1tYmZTaGQyOW1RVVJDc0I2bWpjR0t2dGxWelJfWDJUVHkwS0ZpRkN4a1JxamtKWjI4SWFTWnVqSzNEY1NFaE9MRTM4NVRvcVEyeTg1RDZUQXhyNmdPVzdVY0VyWWY2Z053SXA0Ulh5QVZZQzNfSU8wa2pvRWdORHF0d2phQXYwckZDN2dxeWsybWdZbm9rLUgwYmZrYUo3U0hobXpaMWxUOUYtelFG?oc=5",
-      "title": "Nitric acid gas leak at Maharashtra chemical plant kills five workers, eight hospitalised",
-      "domain": "Telegraph India",
-      "date": "2026-12-12T05:51:20.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQXJ4VVc2LWVTN2FMU1VmMkpxdFhxVW9BTDdaekVPV2lkYmI1VlhjSGlyWnJ5Q1lqN05YeEF6Rm1tRXlJbmdpaFNoX2RZX3MzYi0wY3JFM1lpeTVzakRfMmFLRi1Ddmo5Wjl1ekRjeTBwLWFmSVpZSk5pckU5cXNwRUNMSzFKUjVlRTF3OXpkSjJpQ05hSlZBUFZaT2NRZXQzMG9EVzlPRUZ1dC1jTUMxTjBJN00tTFB5Wl9XbWVEbFJhVDhnWXfSAdMBQVVfeXFMUERMLWV5VEFCSkR1VWVPNHlTNTRMYVFMQWtHWHVtcy1VekNuX252RTU5ZlNmaUY0N3ZmRTQwQk1FaklxQlk3MHVEM1N2dnlMaHg1ZFoyWjQ5cVc3czRRM2RiQ0l0czBYVm5aemI2TUc4WWVTbDQ4bTRiYTFneV9pSFVrOW5maTF3Y1hQRWg3aGozQUl4TXFSVGtyVXByYTNYX1Y0OWg5SFpPcHZza1AweDFZMF9rSWVWVnEyMEJRYy1HRURGSXptWDR5eXZDTUJQbktLVQ?oc=5",
-      "title": "Maharashtra to generate investments worth ₹10,000 crore under AI policy: Ashish Shelar",
-      "domain": "Fortune India",
-      "date": "2026-12-12T05:27:06.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOemJkcGJnNmJqSVQ0OU1tSV95ZHFUUEpjaHdTa2R0SFpHTXE4M3JlaEdaT0J4UlowRVRzWU1FWnUxUlBLZkIyRVpMbUJCb0JocmlQSnB4N25ZUjRkMWhPN2xyRXlBV3BIYzI3SDhhQTBicjJIZGNPQ28zNWVnaXNvTVJnSUxaMUxVYXE2OGNiZkpNSUt5cnVwdmVMdUE0U0ZuM1JuUHk1aGdXZ0I1MkF5VjlUVVBiSTdhOG1GbDdMcnd6aUNnV1RZ?oc=5",
-      "title": "Maharashtra: Nine booked for allegedly cheating Bhima Cooperative Sugar Factory of over Rs 1.54 crore",
-      "domain": "ChiniMandi",
-      "date": "2026-12-12T05:19:38.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVGhQOElqQVdaUHFhSWZUVmkzRmFqNGE2SjZVdy1OWkdFbm1uXzBjT216UVdYeGgzNVBXNF9OTU1lLTNvbk1sYUdmdTRPWC0xTVZGTV82U1hfUEJzTTdsclNLbjdXXzI1QTI3ZkZQU1ptZi1qeTlkcVJ4dEpHZXFQSVJzZnFSdEdEN3RFbk1mblJWNHBPSmRDbndvUm9BYzRybmVSWnVBc0dNbHpTQml3cjZDa0pVazF4dHd2RGd1bDNMY2fSAcsBQVVfeXFMT25yb3dDTHRNV1hqTjA3M0l4QUxrc19DQW5XaDhKSmpxekZQbjVSbFdOdGVENW01N05IcDEwNzA0WEpHVWVGSF9MTThDRFZnQWpDYWQ0OF9OZC14Q1F5ZGo1TldRSmdJZ0RIaE9UWWpLazRLZTJFWUNXalBhRl9hYzRWYXZCeThpZ0Q5Wm1vTE56eFNoVUl4aHJPLWpCT1E0VnhHRlNia2dQOURZRURSUFJmVndDcWF3NTZ3d2xRSUtIeU84QzVZM0VjR0k?oc=5",
-      "title": "5 Killed In Maharashtra Gas Leak, 10 Days After Company Got Pollution Board Clearance",
-      "domain": "NDTV",
-      "date": "2026-12-12T05:09:55.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
       ],
       "inTitle": true
     },
@@ -4459,28 +4873,6 @@
         "uttar-pradesh"
       ],
       "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORDdYUFUzMGV5SzZ6NFVQa0RxUThVQ2g2T0RXTF9RZnNKV0NrUnNDbjhQTHdTdlFjY2JaVTRpS3JycXQ4Z3VkT0R5OElWYXhEX0syZFdYV3Q3OGtONkFScTF5ekRib0EyR1l0SWtNMzVCdS1kM3ljcUJaRkJtbHpITU5NZldXR3lGQXBLZ3FzdUJmVVRVdzdUNWdoLTRqb2NqV3UtRWtlNGpGa20zRm5TcEJVMFBRRkFoLTlKTEFsd3FlVURoTGdPOWFaN2wzRnJGOV9EdXJaWHJBaU1MUFRhNE5rNFbSAfIBQVVfeXFMTl9ZZVZGekk2YlRUZ3RXSGVqY1llOUp6OWVhMXRDN0hMbmYtWDhHTVlpOWRsNWdoRTE1cllaV2xFaWgzc3ZpaDE5MlVPMlNQQ1VSeXRDMVVvOUx1ODRaZ25SLTRZZTVRNUtwTS1tRmdHVDJBREhkcnJ6dVJFY2hVbEd5UFkyNk41MkJYclZRcUtyaHNlY2hpODNXSHNpLUFidUJEMEs5dmNGeVplcV9kYU4zaHhWOVJlVUNFM2hiR2dyaVJURGkwYlZ6UHgxX0ZSYXRGWHlFTVZvTThqQTNneDFjME5IdXpzOVQwMXczem1QakE?oc=5",
-      "title": "AP DGP lays foundation for infrastructure facilities at four new IR APSP battalions",
-      "domain": "The New Indian Express",
-      "date": "2026-12-12T03:47:07.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSDlncUdnWGZ1RTBBellDbmFRQjBkX0xaYVZfV1VhS1hEa0w1eUl0Z3U5X3pPNDhJSS1iVHdLVk1nZFM5TGRQWmx4Y2o5ODRxVnZsbUs4eTBUYS1Nam8tVHQxVEdQM1RrQ0Q2bHN4QTRjX2RfRklNdnZmSzlaXzFvVU4yUHVBZnJRWG1vT3hjVWkxdFRXRU9IenN4Vm0zLV9YTElmNWNTWDk1Y28tLUpDSjhUWWM2U2lVSXlhdURNbmpQUGRGekNKUkpMaG1fNUpw0gHeAUFVX3lxTFBQZE1DV1BUVW5HZDBTY0otcFI4YXNQYjl2WmUwU2Z3RlktaVJtYlVsSmRUMEt0RHFYYWl6TWhxZU1VdlNZUG9fbkhBOXZxN2Y5OE9zYS0zdXRRNDQyaFIxb25qRmY5T2w3NXNPX2NuXy05ZHNMdWtLbUlqSk5VMHU1R2dXbGFNSTl5bGgxNGV4NXhjaDFIS0NDNDUyWXBydlJLbG1UeUYwUTlCNVhOTTI2ZGJ4MXFKY25GMXRBNnFkc01BMG40bDdpakZhcW80cVctWFBybHhxR0dUQ003Zw?oc=5",
-      "title": "AP CM Naidu directs power dept to fast-track green hydrogen projects",
-      "domain": "The New Indian Express",
-      "date": "2026-12-12T03:06:11.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": false
     },
     {
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORWhEWnZwdU41Zl9fd0JFcmZ2VjNEUHAwNG1mV0FWUEYwSm9HeHR1U3E3dWRyNDlmUVFhUk5kYndCbHBtWG5JNXliZ2tIM1hIZlZYS1BLdkJ0VUtzemVUWEZqaWJIbkN2bktiVURqNkRlRngyeFFEaGFzMUJjck1VUTI2WGpNVWhaZi1FYW1keVpBZGptc1MtTg?oc=5",
@@ -4528,28 +4920,6 @@
       "inTitle": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNQ3NJVnNYWHFydlBjX0Vkd0hqOGk4aHRnaFBEckptckptNkNhMGg4UjJWcUZ0bkIxZXhYY0FINGNabWhodmduUGgwVE1QOGxwd1dSOU1tbFpBeTNFY185ci14Z1RYdzlfZXNObzB1WEZDWW91dHJTcXI4TWZtb19FM3kwZ0NfSkdobmNyLU91Y01Lb19ycjhYRmplci1EaHlyc21NZVFBYlg3Tk5ldzdrNGMtRHRrUlhKNDVhSENnX1FyYkpSMmw4WXJxQjh6c1cwTkluaU1wdDg3QnpHc211YXBLLUd0eHA3VG12WWFrN1ZsZ3k1OXNWMkcza3Nzdy1CWFJxMUI3cWJDTFlrTmhjb0czRjZEaXNfdE5VeWVRblh2TFRH0gGqAkFVX3lxTE1jaTN2Y0xkUXFzdGRYU1o4V0VGNDJMWTM2TEhjVDRyek1RcW9tX2wxQzdUald3QVVVRGFKVWJfOGREWVUydFhxTUtQT3hJVFBZYWNtbVJpSGhwQVQ1RWZ4VDJ0d0lMcm9mSXFyS2NUVGtTYm90S0dSeHBGbUtweG5LWjJ4end3cWVLbURVYjFYSHBSV2dpNUUySzRuYXlUSmhyQ04yRk1tRHN5c1dmZjNQYWZuOU1LcmlnaUJoZk5lVVJGSEg1MHVRcjZwM3BLR0dvVjVUbFdnMUxJTmNWRmd3VGhVR2gtMDJ0UVFfZHFDak5EYl9NQUtmS0FtbEUyTnF5S0RQMU8xdDlVaURMTFFfQVpMS3hRcHh0V3E5cFBpY1JUb2hrN0x6TFE?oc=5",
-      "title": "Andhra Pradesh approves ₹2.2 lakh crore green hydrogen projects, plans 48.8GW energy export corridor conn",
-      "domain": "The Times of India",
-      "date": "2026-12-11T22:40:00.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2FSZkNXZUpsazhYOXJhWEdCNVFLQk1jN2lVamd3aXZxaHVTdWhnbEdOUVRLaVBXVW52WWpQM1hSZjVhWDhrT3hhdVdZNFM0b1ZQY1R6R0lMTjNVRFRtbFVaNmZpaFpwcVo0WE1ramlnNUVDS2YyY1U0cVJmd1lxSV93WG01Wm1ZZkljUUtsRnZnRDNmZklWWHROMWF2cERycFJZYnIyeEUxUDhUY0l3Qy1DSmpHaWZXZGttQ2drZXB5cGw4aXJiU1VlTHjSAdIBQVVfeXFMTzRYdkRhYzNBMHA2TTBmU0I3YXV5ZEsyMjNvZ3pFNFFqQnRndlpiRVNWQ1NXdkVxQzNjclVPQy0yVmJRaUVGd25GX2FGNVExbm1pSGoybEVhYmZtTHMyOGJfbVFCZnp2WkVoSnFSbGFIR0VOUlUtRWpqQVJxNnZDQlI5ZVE1VkNfQ0s4R1BqX3ItMlRjbFNEWnBuRkszWE1zdkcwWGF4SElQRkxSZko0R0NUSHU5bG51U3NoWXdzMjVHd0RDSUI5UzZGWXFYZEJycWRn?oc=5",
-      "title": "Amaravati Plans Multi-Pronged Strategy To Attract Investments",
-      "domain": "Deccan Chronicle",
-      "date": "2026-12-11T19:30:43.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObi1WWFVZa1dObnhtV2xEYl9aT1JLbmlYOHdTdjZDbGVGR3ZhNTNXWHdLdVlQRk1pSi16V2txMnRBUkt4bjZ4SWlDa2xJTG9VWlVwd2pmNmdBRy0zMDlfMjBYYVo1ZTdDbk1pdkI4Qk1jRE5CYjJYWjRFNzVZT3NQM2tlVnVQMlk2eVNJRlBTV0hsRnJ4SjYtMFVBUldHdUI0MEE3NHZaQQ?oc=5",
       "title": "Adityanath unveils Uttar Pradesh Startup Mission portal, UP Startup Policy 2026",
       "domain": "DD News",
@@ -4557,17 +4927,6 @@
       "image": null,
       "states": [
         "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQm16SGVCMnpxZ1RlQmJCQkxhMEdxaURkNncteVV1engtN2hnbGh0bzEteGRDOVZpemtBbmdrdVdzVkJKUkxFSWwwcHcxNGFEbWMyanB5R2w3LWtUbjd2S3AxVUEzMWs4VF9ZRFRXR1dYX2R6RTlxdV9RSlUwOHYyQzh2Z0QwalVfNlc0a2NYd3dxLXZFUEZIUkpMZTcxd0JpM0N5ZFZxRUhxLTJjRmJKZ0daYU9vVlFHbkY1N3JfaDhVdGNkOVBjOHpTeGh5dw?oc=5",
-      "title": "31st CII Partnership Summit 2026 Brings Global Policymakers, Business Leaders and Investors to Visakhapatnam",
-      "domain": "DD News",
-      "date": "2026-12-11T18:06:57.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
       ],
       "inTitle": true
     },
@@ -4583,17 +4942,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQkY2OE5rS25RVkJQZzBQQ3BpemZ2UlVVb2J6LWpfTXBMOTlHY0dXalhReXdBNTRJTXo5ZmJoeDNFY2sxUWprbDMyZ3B1MjdlbXFQcHBNQVB1aXN1NDFnOEhDZHFRQVhmZ0steXp1TmxIXzdUbF9ZMWp4MENuYUZmblE3X3VOcVpDNUY4QllWQXVYMW9DUUNCMUxDV3RvMlpuT29lMGExd0cydTZIY25NWlo0cDVieVBveUxiaUFRLWluSjhzYjBWYTA3NNIB0AFBVV95cUxNbkp3SXhYb3M2ZldDUmszeEZUQlY1cllkQmlBTWY3b1RvaFRyRXlUTzE1UFFIb3o1ZGFSbUg4VnBOdmZmYzVsZF8tR3NOZ2xobDFvZ2JFNHBPcFh0VUZrVXc0UEUxN0tHdzQwREc3Qm9oNEFoVU9KZmJFNEk2cDU0Q2V5M0h0TTZoeERuN2lZaUhUV3BYdnZWR0wyNDJRblpPVEFVSVk5ZEpWaC1jSjZJRHhxV1U2emRZNU4tWVJfRk1JdW1rMWgtNzBDVy1XWUg3?oc=5",
-      "title": "Tirupati Economic Region Targets $0.9 Trillion Economy by 2047",
-      "domain": "Deccan Chronicle",
-      "date": "2026-12-11T16:50:51.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": false
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLXZOTnlDbi1BcDZZNlEzWGd1SXJoMXRFTXFpa3llWmp1RGN1WHVfd3Y5RTdSaHluZGVBVlcyb2V1N21keVI1RnBNNU1wUlVpc1VjV3VKXzNfTUlnMnZCbWZHd0R3NTlGT1VIazhma1liUnlLcTRHNWxqVUg2V19BSDRaQ2k0NlZxbGRyUkxVdHlENzk0OFVpaXUzLVN5a2MyX1VwaXFSTUFNcFZXY2pvXzNFNA?oc=5",
       "title": "PepsiCo India to Invest USD 93.5 million in New Snack Manufacturing Plant in Tamil Nadu",
       "domain": "PotatoPro",
@@ -4601,17 +4949,6 @@
       "image": null,
       "states": [
         "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa3UwOGcwMVQ5UDNxbkN0MUhrejFkRkxxbVd5RzNyRVNZLTIyaUF2emdsMjA5VUpsTFIwTm01cDRYb2hUaVVkU1hBeGpSVFZRTlEyWGNaLXRTMGVlQ1FRUktpdFR6VWZaZDdlUHlQdUZCanF3OWRvcGF6dHFtRFAzQXFybm0xNjNTeVhSNEV1aWNNZ2FGSVhRQXNyU0hCQ2lpS0xZd2ZWWEN6dGNiNWpISWdKR2ZjcGUxMHZsdUhLRQ?oc=5",
-      "title": "Triphos Power signs battery storage investment MoU with Andhra Pradesh",
-      "domain": "PropNewsTime",
-      "date": "2026-12-11T16:30:04.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
       ],
       "inTitle": true
     },
@@ -4649,17 +4986,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcjVNQzFMWnJMTnB6c29GcERHeVlQX2RNS2w3bm5kOXl6M2xLeEVqRFBDWnBMelFHNjJuWF9WNFZ1UW1NeHNPZnFNV0ZzemhwNVRBamZReXFzTmFGMmFzbDNJSVJqb1R0Zm5zLTJZSXZwbndwaWJ1akRmWk1wNU1Vc1FtWEVJTkR3S2hwZ01uVlY5eE9OX3pVM2JYNTdIY1FSeXRtMGJSRmxtNks5UWRQV09VYlF6VldZRlE0Sl9SdWExMDFVS0NaMGVyNlE1c19LamNlcy1IT1RsUGJ4S3lJbjlJQlXSAesBQVVfeXFMTk5vR2Z4cndIZ1cta2tsN1VscTB6aGtTQkxpRnB3aXYwbEtWMkVld19tcnFDbHRVcjNpTzkzV3J5T2Zaa3d2bHJwQWQyT2RGaHp6enJ6cUQ5emloajRuY29aY0xKejlHSHBZejNiVG5ZQjROV2JCQlRvdkhwNlExdVhZS0ZnLXVWTXUtM3FhMEdHMjRTWnBOMDU5MGRBMDRsb1BOSGhEUDVvUWNGVmVjdk14MEZ4blV0X0dkZjV5SU52b1B2Rm1TVzZPMjFHQ2hDT3c4cEVtd0ZSSFNrcms3QlZfR0JVNHpONlJROA?oc=5",
-      "title": "Visakhapatnam’s 12,864-acre Bay Tech City notified as Special Development Area",
-      "domain": "The Hindu",
-      "date": "2026-12-11T14:42:40.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdWZDNEkzQjVqZkhfMVExVnFobjdaeU1mdVJERDhzOG12M21OVW13TTlYRmxWdTFDczNNSk44a1FzU0ZEMDFXQ1BvbjNRZDVERHFwY3FLM1VvQVRPV19XdlUzME5ESi1rV3FwZnZNSVZHTUxUUElEbDBOOW1BdGhVdXd2Qi1yZU15YUVnTlhhREtEMjc0cmlVT2hkekZwZGhiaXFXMGUza1V0ajVuc0YwSDlzUjRTQXJnYXpsSm9QdUlRUWU3VXlaYTg5eDVZT050cC1UaG1TNldVNTAyQ3ZRMXd4SFMxcTF0RjRsR3dCV1Z0Z0lfbnJUcGlHUE0?oc=5",
       "title": "Lieutenant General Sanjay Mitra Visits 11 Gorkha Rifles Regimental Centre in Lucknow, Reviews Training and Operational Preparedness",
       "domain": "SSBCrack",
@@ -4671,17 +4997,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY1I3UTItczN5cWY5ODUwRG5seUlCVXh4QTZyUGFBNDhrU2hyYTBqOFVLRHF1d3pYZC12eHNTUVFVVHN5VnhITnFiTGxzTVpRdDlBS2xUNkdCU3RCTUVDQUptZ2tGdm5LSk5QenFpbmladjlCZ2RuS3hIengwTzZISElzcVZrVXhqN2dnbTUzOGRITTdBYWFTS0ltcm45alRuYnlTenZ4T1BOZ1FYN1BlYUtoMnpRNmJNeUk2cXBnejdXSkhzTkpJb3VTOHhVU1VSNjBZRnJlMjlCWWhoSGF5SjB6aFdYck5t?oc=5",
-      "title": "eNeg Mobility to build new electric car manufacturing facility in Gujarat",
-      "domain": "Motown India",
-      "date": "2026-12-11T13:35:49.000Z",
-      "image": null,
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX1JmeWdjZHMycjRrcmFfWTd4ZVM2cFItbGg1MURKZ29jejJrZTZwMVFEc3JTeTdRZENzS1ZHYkhwSktEX2Y5bGJWQWJhUXJLcEVwaWlzd0lWQ1Z3dXpXbnhkY0JxYnZnMzV1Z0Q5cFBjRWR4OFhlcm9KRDdSZmd1SHlmUGNad0Y5eUUtNWpzTktiQUF2MVVENFFxbVhRQjhOWkE1NXJyT213Y285YkFMQW8zaHZ5S1dOOFM4MmdzZ9IBxgFBVV95cUxOVFEyTUxvaXRYLTRnU0EyOFZycHRRSGxmb1hYaUNkbTVsLXBNaXkyTGxKTDg4NTJJS3ZHT3dzbXdUN2FILVpKaHJnQjNrYmNRcFBMWi11dkRrZUxMUjgzQWpuX0NXME9oZF9lSGwySXJ3V21Qd3dzV2ZtRzVUVk11MkdXMDFwcy1yd25aY205X19VbV9UWVZobm5CUm4zcVhCQlVpa2Mxbng4cURIdWoycGZkQVJyUzlPcDJxWW83N1RUMUl6T3c?oc=5",
       "title": "BBL in Chennai: Whistles, bucket hats, lamb chops for fans; Power-hitting presentation investment pitch for IPL owners",
       "domain": "The Indian Express",
@@ -4689,28 +5004,6 @@
       "image": null,
       "states": [
         "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT21oazd3NHRSYzQyd0RHbnMzMzhwUUF4MkdNaXJNOGpWMlVpMTNWZklYYWY0cHgwVUFxZ2w4YTNlVGx2RG8yY2VQYXNoQjB3ZkhUZTMxWWI4T1JNZ0d4T25ZN3R4Nm1YcjJrRU8xSDlMelZRR0lZNFJWNDhYOWpCcWNuMHN5R0ZXZVJneno2ZHB6Tnd1ZTZjQk52Qm1EZ0czWXNHdG9OZEpRNlR2eTVJdnFYbHVuYnBoalVpVW1HWFd0M1pPVTRaZW9HaEtDc1VtLUstVkcxZ1o1cC1CcFRDV0Z4TVM3b09PUGfSAe8BQVVfeXFMT0Z0eXhmd1gydThNYjZxdEZPZkpVWWxDRnh4M3NoQUtaakU4d08zZDBpSUpKXzNRdDB6Qkx0VUtQejBpVHd2YTZ0ci1FZVdmUjAxSTNCdmNyNzdMWndPaVA0M0RpSVAwcHNHMjNlVC1QOFlyWUctcElzRXJzUDdVRmR6Y1lwX3E1akxpQXduZldBV1ZpZXg0bC0yemlrdVJkbGI5Y1NseXd1S0swWmRreGQ1VzRUQVM5Nkhld1p0Uy1VaWl6OTF4YmNrbmEwQ0Y1N1BLdGVSaFZmUnMwQzdPb2N2THhlNnE1bkJCcmVDTkU?oc=5",
-      "title": "Andhra Pradesh approves ₹11.37 crore payment to SAP India for HANA cloud services",
-      "domain": "ET Enterprise AI",
-      "date": "2026-12-11T13:00:35.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObm1wTmx5c0NjTGRWWTVKYlRUWXh6U3FwODZNcElXVWVOU25aWEVXc0NnYk1oZnBLM0xNS1BtWTh6R0h1RXM0Yk5HUTRWamx2dG9zMFdmbFBhN0ppLUhaSFVRTFZaWmNLU0xjajlWbEhqU2x0SUxCZU0wWWNHSHlTVlhCRHJ2MVpEMWpuNXVMckpIaG1BWXFXQktvdDlWVVlqTDV4dEp6bnJqRjZkQVgzeVR1ZnRBZ0d4cUpTUEFoUFlrdw?oc=5",
-      "title": "eNeg Mobility To Invest ₹700 Crore In Gujarat For Electric Passenger Vehicle Manufacturing Plant",
-      "domain": "ACKO Drive",
-      "date": "2026-12-11T12:55:28.000Z",
-      "image": null,
-      "states": [
-        "gujarat"
       ],
       "inTitle": true
     },
@@ -4749,17 +5042,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVFdIZHpKdHo4eXd2MHQ3TnB3ZU1PVDR4TnlqdU85cVpXTE5rdkI1azhwVS1VcER6WUw0bWJQbFdkMlkwZTF5M1JyZ25yVGNJMzZGX21sT2pldGt5aXhVb1lpMURfbjZ0cHc3aENTa1Jab0lFMVJ6TF9nUGw3QVNxcmlDYUpodHZwVXZ4ckF0Y3B4YWRjUEVSYUtUTFBJa1BNZ1BiazZTbFliQ2VYZk55elBBUFktRmNtZjB2eTRsRVhZSFBUODJHadIB1gFBVV95cUxQb3NBR3dSWGVIS1d6YWxKRFJxanVVLUJSZDB5LTByZkpPZXRtUG52MWlSSkNRWGhnaFlGOHFzbG9SZ2N3RkQyZWp3dEN4RU9uc3RwT0NmbzhfRmppTG5tbFpZLXI3Q05VdkdGYVpuRlB1a2U4UThqX2pwaUM5dF9UTnFadnJGclZVUW1NT2szb2ZvZlM0SmxXamUyT1VVVk1LNGwtbHRUVUJhN0hSS1hjWGN2aHNfMVd4NTR4NlUwaFRaU0xZekJET2E0dVhxdE42ZHJELVBn?oc=5",
-      "title": "Andhra Pradesh targets Rs 6,000 crore mining revenue by 2028-29",
-      "domain": "The New Indian Express",
-      "date": "2026-12-11T11:56:55.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ0V4SHM4dnZEYUNoYmpLa2JfYkdHTjVNc2FuTGN1Q0czNEhkckRrSk41ZUs2QjFfNGRxZmVJV1F5UjI5dDQtMnNpeEI2S0d4aGNySjhMZ3JsekJWdGlRX1ktUXVzWnU3TjJsd2llcGI5SUtid1hVM0lJd3pFNk93RXRkdXRBZUZDYms1aUJhRGtkcU5BV1c5TnQxZkZkeDNsamFzQjJJdmZyYUhST292MDVWd05VbmdwVVE?oc=5",
       "title": "HFCL to host institutional investor plant visits at Hosur and Hyderabad",
       "domain": "scanx.trade",
@@ -4768,39 +5050,6 @@
       "states": [
         "tamil-nadu",
         "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGpJWXR2d2haaUMtTE9tZlVwNkhUZ0FsY3RubF9qa1VFa1RGMTl6V0E2RzRiMG9TMDQ3SVBxNThrcXZ0d0JIdm0wdDJxVktUSE80dnVhbDNnR3VjLVZxTDZlQldyd09aSVFJeWFvbTJqT2EtVXRMT1F6bm5aaWN3X3FNNTEtWWc0OXpCS0RQSFZhUjAwdDlWN0NLdHJCVFdyTG00VGt5Znp5Tmh0RENhdnFhYw?oc=5",
-      "title": "eNeg Mobility Signs INR 700 Crore MoU for EV Manufacturing Plant in Gujarat",
-      "domain": "Energetica India Magazine",
-      "date": "2026-12-11T11:55:06.000Z",
-      "image": null,
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTDEwdHNxRlZ5ajFWX29kODZjazJzTHRNMW5KeWgxby05UG5WTlZFc3o0UUpmeW1YbGhETHVtaTJYQzNZS3BkcHF5M2d3ZHZuV1k3WkZiSWVNRnl1SWZLQ2tORkdHbVd3WEZmYkxmdEd2UWNQb040ZG53VkZzbDVNeFFxTWpHMFg2cVUwQWlia0V2NEhIVWRjMXR1VkpxR2h1c1dCOEhYTFcyVHh0Q2I2TEZ0eF9KNXBXdmVDTkEta0JVMVVPOWo1a1gtdUFNRlctZ29BQlg4ZkpXdUNBSkthSVcxTHJZdUxybERDbDZoV0QzRVXSAfoBQVVfeXFMTlNRWUFiNDJhNi13eVJOS0IweGJHTmd6U2d3UzNTMmVMNWdZNEJOTklaOS1lbVpyd0twWVVGM2k3SjIzc0htY2FxdGtrMVFjSkVRbVFMZ0d1dGdXWFhOcno2WDA0dktoNkpQR3duQVdrOS1ZNjFJbGh4WjNHcWIxMXR4aTJuMjNMQk8wTm5GTjZjUF9Kazg3M3ZJLVNNUjNzaVFVbDVpVFZyWXNZeC01OVRsOHRJV2VnX2J6dlBsS1ptUEpqaEktTjNKeHdQMTNtV3FVUk1ZNVFCQ3JyTk9sMjEyNWp2aC1hQndDVE1ubFoyWXQ1cUJsQzJBZw?oc=5",
-      "title": "Two boys among four killed in road accidents in Visakhapatnam, Anakapalli and ASR districts",
-      "domain": "The Hindu",
-      "date": "2026-12-11T11:40:27.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYVdDUVZETzVfLXNWQURlaEhSeXdEV3RpRzZZbUdQdlJjR1VMbEVmbWVSMDlUekI5a0JBQTBiSlJScUwxLXFNLS1SWUY5dVJnR0tqZDZGNHU2LW1LcFdKN0VHRlVCSkQ2bnFzMXpwR2gtemZxZG1xZFBxSTY5SDNIOHdEemxQODhTSVlmUFhkbTdLcVpjbmROYW5BVnBMbVYxVXJUekFzdDFac2N5WTB1NWIwR2NnbXEyMUJ5SENTZw?oc=5",
-      "title": "eNeg Mobility Signs Rs 700 Cr MoU With Gujarat Government For Electric Car Plant",
-      "domain": "BW Auto World",
-      "date": "2026-12-11T11:32:06.000Z",
-      "image": null,
-      "states": [
-        "gujarat"
       ],
       "inTitle": true
     },
@@ -4827,39 +5076,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUy0yOGNxMHE1V0p0U1lQWWdPdUVYWXp5cC16LTgzdHBmbm40N3JnZ2d5STlrbzZ4RmE4RENqdWFNT1FleDRoZ2VnMEFlMW1PNFBFcnpJRWRKd2NuWkJHNGFJM0h2QjVsNjhGV1lzSTlIOFdlSmlBdFlLaXJqcXdpcWlZWmhRcC12WnoycXJqSUMxMmVCekY1LVM5NzBaZVVIM2phZThsMEZZbWZ5Q2VGUVZCdTFjV21fYU44cQ?oc=5",
-      "title": "eNeg Mobility plans ₹700 crore electric car plant in Gujarat, first SUV to target ₹6.5 lakh",
-      "domain": "evo India",
-      "date": "2026-12-11T11:06:34.000Z",
-      "image": null,
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb05MTTVZamF1clhGd0lGalZjNE85UmhqZkpwSHdWU3hxRFdSSldWaUNOUURIY0xiQUdiWk5ST3A3RlRMUkJWbHhCSjBZMUxraFVkbU5mcVBaQ3VFVFZJLURPYmJpazJsT19lUGgySXlLazBrdWFuOGtZMHJuTExOczlRQ3c3SzAxc1cwN3FBQjNaajVDOHdYaFNHRG1OSVhER1RXR2YtRS1RbEF6cnFqbFFJRGJ5aU1nb3BXTk83aUdEVEV2UU5tN093M1pES0dVWHQ4ZndR?oc=5",
-      "title": "Gujarat Offers What Matters Most: A Destination for Advanced Manufacturing and Emerging Technologies",
-      "domain": "Machine Maker",
-      "date": "2026-12-11T10:56:31.000Z",
-      "image": null,
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNV2wxdzFrWnBtLUlXa2xPYWhHbEZ2a09ONU4tS1ZiWUJQMFBrZVB6dmJRQVMzVzdwa3hDWWhPMm5NTl9ocnpPTW04WXdId3VXbFBCcjNYZkVzSEVqekVJSGtwU2V3ZFFNQ0huMTFYbmlCWjZaV29mYTJKTm4xejlvelJMZjM2WkFLMkUzekVVQTR0dnlkVFFYSzRHc21vVjFlNldEY0haX2llblJzUHh5ZDVQdmdNLXBLRnA1X2RlLThEMzR6dWZzWkpGa3NoQXF1d2FCbWRzSEpBWHZrRE5iMEtMQk1vWHFfVnlMcER1bWg5QkdUU3hYMjhB?oc=5",
-      "title": "International Stone Fest 2026 Inaugurated in Visakhapatnam in the Presence of Former Vice President of India M. Venkaiah Naidu",
-      "domain": "Indian Startup Times",
-      "date": "2026-12-11T10:52:08.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY0h4MFdkUm1NaG8wZVZZVDhPSldoZXI3dTRyUWlNNkZSdUhmeFFDRXBPVnFJX0NNVHp2TE9PRmdTUmo3SVBEdURCSTFmNFctcFpfZlBpSzBLOW1ZWDJYVURUMDROMUJPUzdSWFlXX2dRMWpidHZrWlR4dUc0VVNOTUVxRGQ2WlJaNFZveVlvWGZSMGk3MF9pV1gySHJiS2dMM0V2Qk05X3V1ZGpSTFFIeWF5UzU?oc=5",
       "title": "Minda Corporation Approves Rs 127 Cr Investment In Two Plants, Joint Venture",
       "domain": "BW Auto World",
@@ -4869,39 +5085,6 @@
         "uttar-pradesh"
       ],
       "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXUyQU5ONHp0Ry14NjVvbHRvQkxQT1NMT2wxSU40V3h2UjJlaldCN3RXdDlkQW9pVmk1MkdaanNXOXRSb3JhX3p2QXJCSnZDVjZQNlpleFZQTHFJa2tXTHNST1N1MnJiYUtJSG1PLVZxZXM5eXFvVFk1TFBOZzlQX2JfNmZHQk04LTZDVFIzaGc0ZndGdzAwS19VRUhsREd3SFN2M0NZc2RsRUVVVWoxclVn0gG3AUFVX3lxTE1PbnhOSXV6ZDdnM2U5eTE3NUhQMVNtWUJhcXhEM3FqZG5qUWR4MUxCOVJSWmdSbTY2QW52dVMwTUEtMi1MUWlhYlgyMGFHSEs2UUY3aUZqSV9LWFhQdXlSeUFrOFBFcG1tSkFVSlJIcWo3aVlIbFhZeU1MbnEyYzFzeHA2NjFsSkVFd2ZmNnNCendIYVpuYy1CUlhRSWpDMjNOQ1lMT3g3LXNPak1ndFBaVWg4UENtYw?oc=5",
-      "title": "Andhra Pradesh Approves ₹11.37 Cr for SAP HANA Cloud Services",
-      "domain": "Rediff MoneyWiz",
-      "date": "2026-12-11T09:54:28.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSndzUll5VlEwU1p2akJyMkZaZzJOc2U1aXNmaGQwdTk3UEgzQXNhd0JTYzItckZST0I1M2VpWHFkY2dsU2VvcENYbWFkZTBZNTBrR0E3cnNtaTNDWkxuTk5MZG1aYWZPX1JPTUdvYTNJWmdmZ2VjeUZRN1lMdm9QdEw4Y2Uza19KcDZ4X0hxbnZIUzJ6VGYzTHZ5d2RHMW9uWEJsRzgwdGEta3VrTFpsMm9oV2FzeG45LWR4ZU9DcS1ZWHJJV2x3ckVwWkdyR3fSAdQBQVVfeXFMTjlhWlcxNjh4cU1RQWJVdkNwSm96cndSN29ndmtNVlNycExfSmFBd0lJUFQyY1ZOMWZQZmhjdXV6THVPaGMwamZENGRRcjl1aFJyN1VSdy1IWFQwaVVRU0oyYmtQeC0tcG1hOEZTck5hbkI5RmhROFRUNHVPSXVzN3V1dDNzZTBVU2d6OHp1aUtNcEhCeWowbEpmQ2d4OGpOTDNNUmw2aDZERGZVa1M2VWJsSDQ4WUE0OFE2YjZnZG5JSmhST2RtRFEyOXo4eWQzZ1d0emQ?oc=5",
-      "title": "Vizag: Class 9 Student Killed, 3 Injured As Car Rams Autorickshaw",
-      "domain": "Deccan Chronicle",
-      "date": "2026-12-11T08:59:48.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdVpzd1Q3MG5iUnRRRlJKcWhLVl9VLTRwVnZlTE1CQmdIalUtVGR2MGptU2ZaNDRfa0VheDg0NGRuTkRNYnBwNGE5M2RqajV6VnlVSTh0bTJnNDZ1MjJDWEtTbWphTERPMG9jYVllMk5aYmZPS3pscEVlMl9TZ2ppZmFoSFpTNWV0YkRpM3VsaEk4NV9QNXJZZ3FEM28yM1d4Slp3REdQYWY2V3pEQ1hHcXFLWU10blV0X00tQ3YyUmhLN05GOXBwMjhhLU0tSlFrVUEyaEJJY0JiRWVxM3fSAeQBQVVfeXFMUGNzMXNNd3llTWVxei1vdnl1VnZIV19Ib2RnRjdNUGhWdEdSeExKWlVlbS12Z0sybGVMT3A5NTRFYjdSWVJaOV9fWHRRc2YtV2R1YnNxTk5BeDVvbFJCVFhNQl9jQmxWRWpOVUJpb3Y0dmNJcnZVMGctOVpsWmppVUtjM294eEotUXJLX1JWWXoyVFlNaGFJOXRGMlFaa29nd0ZRV2hIWk1waVhRdWdMSXNMV0hhaEl1dHBIaDhoMjUwLTk1NlV6cVZiS3pwMWJqc2NZRVgxbG9GYk9mSTdWVDVuVVV0?oc=5",
-      "title": "Raipur–Visakhapatnam highway to cut travel time from 13 hrs to 5 hrs – When will it open?",
-      "domain": "The Financial Express",
-      "date": "2026-12-11T08:18:32.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
     },
     {
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdW5nUGl1NVBtTHJXZlFJX3dhazBrOVJVbzFWY05FSURzWHZ6amRLdU05R2NjQVhFZ2ZQQkFOaHZaUEtfMmdIaktiZVg4WDU0SnRidWRtZks5MGZ1dlBFX2RDdWxfOVZVSUlTMDR4LTdQcGFjU1FaaEVoNWtXMm5hcUgzeTc2X1NKSnB4akdZRkJ4THFuWlkyajFR?oc=5",
@@ -4959,39 +5142,6 @@
       "inTitle": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEU4elF6QnBUSTZhT1ZVWmhQZ2pueUhhRmFPTGhsOTJqUXc1Q0RsNy1QeXoxU1dxQTZXSnhlSkdCQzd6UXpUZFB4dm5LbFJGdDZzZEt2RTF1LVNaRHZDWmRnUjFRSWNrVXNfR0lBTVJqSlNfc3I5eks3Z1hJUlFmOEE3V1p3VlJaZGlKazlmOTk2VjJYVFVrTkVMal83RlBSOVduYVI4V2JRNEhVblNoM3FBRzBYTURSZ1k2NEVWQXMtNkxxcHEw0gHUAUFVX3lxTE03RDExNld2cURBYUh0S0oxbmJQSTdzSzF1RURxOGM0ZVhVemoyLWRNN044Z1M3ckxZdnhiOFBOMkZTTG1ReU1GMzRoYzZyZDl6UERpQnhCb1VsZ2I1MHN0X3prQmpocjd6U3dfVU9ycFh5eU1nc2FrMHJRTUJELUxaWW03Zy1OUldyN19qZm9oeHVLME04RDVERjQ5VkZseTh2Yzc4UEJSSE1kUUQ4c2JVczhsODZrZFlRSmZudDV3amdkOVBwTVJlVTJ2Y2VTWllGcmMz?oc=5",
-      "title": "Andhra Pradesh’s GSDP increased to Rs 16.25 lakh crore: CM Naidu",
-      "domain": "The New Indian Express",
-      "date": "2026-12-11T03:01:18.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMjk3cGlXMnZQZGowVzhhR3o1d3Y1SlRKSEpsXzVrOWR0cUZ2ZXdQaUFqN2U5MWlWRFdKWHh0bkZjczRRa1pMUmVvVVFER2JjR2tDdS1sVU5QS0x0M3hXVzdTTmZKSVZVNXBEMHpLTVIzczk5RWxGM295TGRuUmJROVZrR2hhWUtWYzV3ZWI5cWp3bEF1dXdsRmo3WW5lM3Q4OENfMEswYlZuc01LNkZFaVVVUUJTLV9XenlOVW5NRlktenJqZWtxbTlHQ29oYUVZaEduZW5kV214NHFSQmJtVHRPQkhwd1XSAfQBQVVfeXFMTWduNTZDWFhtVjB3alBnaTFKeGRodks5RlJXTVpaYXlJMmhWOEFsZHdHZVlrS0dTQ2xWV1JFWkhsRUNvRzVVWm9vbWU2ZjVIdFo2R3pJTWt1ZUhaa3ZBUUp3Y0Z0UGdtTE96cXVyNFFWRlllOHpteWJldkZ2bGVZclJYRTh2MGxJYVBOQnFTX240M3E3MHJZd0pXYVE2U3VSNklTMXFsNDd3ZXlyYmpiYmtDaVo2Wk50bkRBdldlUDQtaWNHQ25GUU1XSTlYYWx4ZHRMZXNlajdjRnZiWUNKN3FTdzQzbzFHeVlMX1pPelRaUTdFUA?oc=5",
-      "title": "'318 industries set up with outlay of Rs 7.4L cr in Andhra Pradesh': Minister Nara Lokesh",
-      "domain": "The New Indian Express",
-      "date": "2026-12-11T02:24:51.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNY1RMOGJWSkJFOW93VFVWWW96Q0F2c2JxbHIxSDFBbDhWSmdEc3BTb1FheUx0eTd2ZE5DNkVob1d0WURpRkFuR3lJb2lmd1IwTXNvVTFxbVczaTZFU1ptZUdVUER3X3liQ2hubTY4TFlkRTVrTG1kTWpvcVBUM3RTeXY4M3Y2Q0xMT1A2VTdkMFBUUzVRMEwtQ01jVF9tSm8tOWVxakJ6M2NnU3dNdnBPcDZOdmZmaG1CWDRvdEgxU1pha1k0YUw3bUdxSTVVOE9RZUNibnNmNUVJUlRrZ2hSc9IB5gFBVV95cUxOWjg0TFlrMHIwNmtqMGZ4aEpvQ3dNN3owakJXeGJFNzA5V1dWWWRtTGhUVjc1RDlmUDl5TWNRNUpsdmcyem93a3d2NWFDM0t6SWpXODBPVEotNUhDU1NnT2lYRDJES3VmSllzNkdacVhoZlNjem9kRWRoWFQyUUk2Y3NYRmVfSmRmRkZCUlQ2Y05CcmFtOU5oWGhYTEFxWklyX3hQQnQ1M3dZb1JESUlJM2hhN2FFNzNicnBBNHVCSzh1YmhVQXZZWWpmSmFwd29WTmwwTGwxeEhNWHlmSktkRURSR0Vjdw?oc=5",
-      "title": "Andhra Pradesh outpaces national growth, revenue rises over 18% in 2026",
-      "domain": "The Times of India",
-      "date": "2026-12-11T00:25:00.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU09ockZOT3ppeTVDbjZ0SWpCLVVRZlNMSDBtTHE4cUV5TjgzT0h2bmRHR2VsSTBfRnluTVhtMzlfS1Nla0FqUG5pRUNLT0plbkVIVGZrdGNIWG1KQm5vYTMwb3dteEEyME9oRC0xZ1lRRGloVnFXWHY3UmxLby1qSFFQQXhkcnhUeFZzN3d1OXV3S1Q0dnpHa0IxUWxXN1BUd2pjcHdseTdkdFhZd04zellCbld1NnlsQ3dnWEJOSUgxalk0UFlxVGVGcFNTbkU4bEHSAdIBQVVfeXFMTlNPaHJGTk96aXk1Q242dElqQi1VUWZTTEgwbUxxOHFFeU44M09Idm5kR0dlbEkwX0Z5bk1YbTM5X0tTZWtBalBuaUVDS09KZW5FSFRma3RjSFhtSkJub2EzMG93bXhBMjBPaEQtMWdZUURpaFZxV1h2N1JsS28takhRUEF4ZHJ4VHhWczd3dTl1d0tUNHZ6R2tCMVFsVzdQVHdqY3B3bHk3ZHRYWXdOM3pZQm5XdTZ5bEN3Z1hCTklIMWpZNFBZcVRlRnBTU25FOGxB?oc=5",
       "title": "/GCC, ADB discuss funding options to improve Chennai’s infrastructure",
       "domain": "The Hindu",
@@ -5025,17 +5175,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGJfQzBqaHd6VktlbkxJR0xiR0VFTFdMRDNrXzdnYTFiaElHbDM4cjNYcVJ2SHlTVmJaR1gxalJSYkNMRVVXSlJvM3pzcVN1Tkg3blpkemtuandkYzdmNnJhN3pfV2o4b0pjNEphbldpSHRsU19Tb1ZpLUtCRWVIWjhBekJsd1licUM5V29VdGwweThuSV9QMXJQU3pTRFh2OTdORTAzWk5RQdIBrwFBVV95cUxPbndoTWhSNnNhdDJPWVE2WlVVZkZ3NW9mc2V4eDRpSWl6WmhvRnNOZU5aTU5nanY4amgya1p5RXdpS3pyZVEyWmh1VXdtTGp3aldXT0M4eUJoSzJZNzRmVXpfUEVrVWt5UkNIU2xBNEFKWC1EWEhiYWotd2tDODU0NXFRMGMtUDZwTDV2R3dLMnpsN0hZTXlPOVlaWkttV2pyYVVkN1U0cGxYQTFSb0pv?oc=5",
-      "title": "Tamil Nadus TVK Government Opposes Centres Navodaya Plan, Hindi Push",
-      "domain": "TheWire.in",
-      "date": "2026-12-10T13:45:17.000Z",
-      "image": null,
-      "states": [
-        "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMU5iQ0lDNGlucmZGMWN1a0tSLUFXNHgydWVfdVdIUU1BYklpelV4VklUdUQ2dHVveEFnTmFSNEVvcnZkbEo5TDhMaWxOUlhGM1hWZjZRa0c5c2w0bXc1NWhUd204S1d5d0lQbS1PM2pLX3Vyc3A5X19JcXBmcHF0MDZFdGRpUF9ISkhjZTlKbHVUOXQ1VlRPYXpTX3NVQWxlVm9yR1ZOazFmLXFRcXlJZzkxWWJfM3hZN2JtMS1NM21ZZHh2ZXNPdUg3eGplZUp6eDBkSWJaeHR5cnd1aTc2QWlJSHFhcHk1LWptWHd30gHzAUFVX3lxTE9DYXNyeFl3cU9fS2g3ZUlWX1ZyLVdfNHRkRUpFLWtjQkNtZDBDbWNEOWQ0ckVRQU5aOGZUWkZxdkE2TmdVd2JOczlZLWFxVkxlaDduZ2R0ZjdlTVFZdllwMnZtN2RZck1oWk9yZ2VMZmN6dEpOY1cycEstTDhiOWl4VW5pMHQtZW9tcUhkSEZLQkRNNGZwTnZBX2YwVERHN0J1SjRnS01mRlJrcVNqTlVNaUY1S3pVV3RZTkVER0F6QUx4ZHAwcUtFcHRETUZyUzdLb1dfYXQ0ZlFkUEg4Rk9fOWdfeThSbDY1X0lHRExJYWdmMA?oc=5",
       "title": "Uttar Pradesh to evaluate five AI solutions for deployment across state departments",
       "domain": "ET Government",
@@ -5056,216 +5195,6 @@
         "uttar-pradesh"
       ],
       "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZUlFUS1wZk42aXo5dnpOTEJOVjA2NnJxelJ5N2pYWV8ydHpMd09QZDNEa3l0RDk3WDh3X2xOYncwRG1jZ3RSd0ZHTUVhX3pqNG5sam5TcGFfX3pXMURPY0hiY0RrZEdLRzB0NE9vWVJNOEMxZHJXQ3kxY1VOU3FmS2VnelBKSmlNSjVxcFBCbktIcl8xRWJOTkl1b0JfS0c3M2RHT0NBNjY0ZDhyX0Z1Z1BMbEhNLWptQlpfUkRYR3BNYVNLbnNRdWdVS3JaZzNIeUVtU1FBWdIB3AFBVV95cUxOUVBzZW83Y3luSkM0V2VCbkZIMURGdElOTFZQLUZXLW1sUzh0SWFRbVhNemVEMmxlamJ0b2piV29PU2k5UVlrY0hkVGJjWld0UjE4SjhFTktFa0xuZ3dFWmVJZldPb3pRMlhVNlNnVmktekhnYzJZZWpHRHVOSGMwWFdLTTQ2RVFQa2N4RU5FamdYTU5UbEwxS1RDaGp1bmpoUm5uanBTQTA0alFXZ2hIWnFpYjczU1hLNmNCM2VaNy02Y0pldGhuMWJVNlZsQThfRjFNLTl0M1pGcVZP?oc=5",
-      "title": "Minda Corp set to invest ₹97 crore in new manufacturing facilities in MP, UP",
-      "domain": "ET Auto",
-      "date": "2026-12-10T12:43:00.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaEV2TDNEZm9PcWoxWng5dEJaVnlrMEFnYl80Vk5LdmZkVWtpZERFdU1aQzlEUUVIMTQyQXRRZm00bnZpSmlJRWxRUnp5U1hUSDRvWmFFS0ZsdTRiMFRqeTl1QmtIX3lFYmdxaHpfSGRRRVlidHRhU3N2N1BtU2VMMlRMWGc5cE5jX1p0V3djbEs2U0tjVDdVNzBnaGVGQzd3dTYzajg1ZWtXUy1XU2lqX2hxRmJCTG01cG9XUjVDc1NJNnZWMnhrRFVYQUo4QdIB1AFBVV95cUxNSHNQR3haTGc5Q0JoS1lueWVES2hqTGdiejFuRV9QaHhoYk5nYm1oRU9wNG1DdVFtNGcycWxwZUVOTjBaNmMtTzhELW1jdmpDdkpNUWU3ZFlzeFNwb3NZbHlIWTRFNWhBS25SUEplYVROQXhyMzdCTV9xbF9TNXQ1YjZuaTVGZ0gxYkhsNFB5NlI3X0lCUHcxV09WcDRIRXZMMXpGSHhOZU9vbmJON2YxUXZ0Q3V5ZE5RWVFJNkZOOWFGMUMtQVFUMmF2NGRJWFd3ZFQ4Rg?oc=5",
-      "title": "IOCL kicks off process to set up green ammonia plant in Tamil Nadu",
-      "domain": "BusinessLine",
-      "date": "2026-12-10T11:56:46.000Z",
-      "image": null,
-      "states": [
-        "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWGRoaTk0ZnJGdkh0QU12el80dE1TODk0TEZtcFRmSjY5T09fUnFUSVRRRHA1LUhyM0NZNGFLR28xcHd6a2dlb0FuSEd3blN0YjVFd01YejZ0Rm9jNEdKTm8wRGRJZEJubngyM3FDbkVQcW94QlZPZm5WeHdCVDlWU3JCd2FiRTEzXzRxd0REbXNBd1ViYnMyY3B4Vi1DTk9PTzBVYlRjd1AzZGdaRGs0QldXX0dHck10bmROZ1RpSU5keXZDUjNnVHpUblVscFJuT0FSdGtsZ2ZUZVBEYzdIeG9ZRlczT2NuT1E?oc=5",
-      "title": "Tamil Nadu Plans Hosur Airport and Coimbatore Terminal Upgrade",
-      "domain": "Construction World",
-      "date": "2026-12-10T05:44:19.000Z",
-      "image": null,
-      "states": [
-        "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPellEckZHUDhpZWlvblhINlAwUXdaNURnVVJiTDJva0o3MmJYbnhQbTVaTmRYazZTaGVxN2Uzbjlyd1ozODVtdVFfVzUtbU02TndXcWJ2VTliRDlyMkQwRmJZNGZNWGdWcWdrN1BadzhWYTV1a1IzUGYzTTBuQzNSbUd4X00tNTZZbFU4UENfS3lCZnFrbHZBRVBMWTlEMG1qdTFtNVdFNS1obDFlaGN2YTBLM3RHdDUwbkhFdlNtN0JqTUJlc0x6OWpzcGxjcXVId3fSAdcBQVVfeXFMTjVuWVI3LXFaT2NhRjJjczAxVTY0ZHhtWE91WkVOUWdGUlJsS1NTYW5nLUVGTUpWOTdST3E2aGVEWFRFMTByNVMzek5KM05vRkdRVFVNWTJpYmJhU1Q3MGRBZTRsZTE2aUpVekhBYS1Gb3oyU0JUS2FpX0dfQmdwVWxvOERIUHN2WU44SWpCY2lLTWxXcTZHT1d0T1c4em1XWGFHOU5PUUd0cnRZSFhVRXpfU3RhRnB3SEVocFg1X1k3d2Yza1JJTTU4ZEMxMDN4dUY1VGJyaFk?oc=5",
-      "title": "Lotus Greens urges Supreme Court to revive Noida Sports City project",
-      "domain": "ET Realty",
-      "date": "2026-12-10T04:49:39.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYTZWaEFxalJpbmxQZ2lZbV95eHZWME1yQUVLcVkwQkN5YnI4NFduWEVuZy00ay1ILWVtbERSLWp6dHB6WVJUXy1TRkR1RVp1Y2hqUGxxVnVxVHJFMzg2MzZhV1gtT2xfMjF6LWpISnh0Qld4SGRnR2VXNEF1ZGpoeU9wMnpvc1ZVZUdwXzZTbW0yVHpnXzRFTEhnTnFKS0FQZ0tyX0VFUjdwc25VSGlGRmFYOU1ITjVFYWd0NUc5YTcyWlRfVDVSVUFfQWQyQ2NrcW8wYWFIY0JtV1NJNld2eGxrVDk1OUtaNGRkX0VqbUNnY2x00gH6AUFVX3lxTE95RGNNWjJwa2dEU1c0QkRVZXVudmF5XzdBUzRNVFFtNlZKaUVNc3ZzWkdrczc0NFl5TUdIM0wzVVRtaExlcVl6VFJ6SVV6WDJiVGZvbzJLVnFOVnM4dTJ0YW1FTG51UVRueFItc0dqUEROMUZBR1hqdEwzMXI3a2dqaWJTaDhSaHlQWFRIdzNpdVRJUWVJOUJ2aWtWOW43NGwwV0djOS1LR0hTTDZhcGptNWZyNml4dlIybUtxdjR5WkhNbzd0MWM3dHdzMmtyWkdPSE16ZERtZzMwcW5IOGFLWkZqZmNOTXZhRTRPb3VnU3V2UnVLNFkzR3c?oc=5",
-      "title": "YEIDA emerges as Uttar Pradesh’s new investment magnet, set to lead the charge at GBC 5.0",
-      "domain": "The Times of India",
-      "date": "2026-12-10T02:32:00.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNazNydjZMelRIVDNSTEcybVg2UGQ2LUU5eHJUTFRIV001REhxbmwxeU5MSjB2TnFxQWNNaEdLNFJPbjRwWEpvc1B2MkV4dEhGRmdBdmFvcFA2NGdGaU1IU19aRzNPNW9TS0NYcFZwUlh0QTEwbmh1ZklzdW5IZjViZ2ZDdDZCU3Q0cFVDdGtRa2RJdkZ0N1NJajZFRGo3VzRLSXJPMG1mX2VhX0VqOEE2MU5BR0diMm53UVJCWlNWWXdjbGVPT0hmbmRXdlo0eFQ0VGdGSEcyMnRzZE1kc2ltdEZxSExReWhxdE9HTFFMZDFEYl9wY3RkZmFDY9IBgAJBVV95cUxNcmQ3N2FLek1sSFFlSFJHdjVoNGVIRzNDRnhGQjJ2QTM3dkJHQ2JneEFlRkFZYU1Bc3BIeXVvcmNsS25lQ3dDbUwzaVBLUnJuWDlTMC1ONFkxUEYwenE4MGRJVkhXbFRTZllMZ21uOEoxLUpaV29pc2NoTTVraUxfMWxVa0dnOE45ZXpxSFRDcXVBWjd6QTBOR0d1V2Y5YXoyOHdaWFd0WEtnRHRCQ0w5MmdTR3R1MWdpRGNOYjRBeUJBdG9QLVRpTnB2c2IzbWdwb3JSX2puemVNOXlxY2ppS3laQXUtYTF2S0VZekM5Y2NuTHgzV2EzU01KTFlRNkND?oc=5",
-      "title": "Uttar Pradesh planning cash scheme push for women in second supplementary budget ahead of polls | Hindustan Times",
-      "domain": "Hindustan Times",
-      "date": "2026-12-10T02:25:40.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS0E2a2JjRnZGeGs0ek5EbGtEZkxqWWVPbEFvY2dFRkMyQk41UVA3VnoxTk9MNE05dVFXcWJna3F0dzZSQ3hwYW8wWDJHaERUbjB0M1Z6NmJSUGNwT3ZzZGZ5ZThJSVRVTS1wZmdmcDdoY215dzZ5MVNIZkdBNnJoMWgxZ2dvTng0VllBckNYUFIwcVZ5Q1hiNndIbDQ0bjVrZ1ppbms2aVlVVTJYSDB0bW53SktqYkFOUXI5N2QtVmZlNUotUUVoU2FtWdIB0wFBVV95cUxQUDJZc3d0SzVWSjNFMlRyQ1BpMlozcGRpc3BZLUVKQnpuZzVXc0xwa0t5eU00MGdPa1ZKMUdNd3VhTXNobVBEdFJ4bXZ5Q3FLd3B0aWloamdVUDFKQm5NUVRhVjdCSHVwdDdtc19VOGhzdERVTkFFXy0xd0tVNjl4WnBNR1hmaTFDTWhWeEU0Vjd6dkMxWnFNUDlPNjk5TWdWNkFwMVBIdjZPaTFyR2FrZG1XazF0aEdpcjFINVdRMUk3YnItUEt5UHFzM0JqS1RybFBv?oc=5",
-      "title": "Noida's Global Luxury Moment: How Branded Residences Are Redefining City's Premium Address",
-      "domain": "NDTV",
-      "date": "2026-12-09T07:11:24.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMlpQdENjWjhWcHg4em5vSE1ndmw1MU11aFVObVZRWFlaMUl2ZDJFakk4MDdhVjd5MEFidzJNbVplQkRNVEtJR0NmVlMtWTloOGtodGRqcWlVZFdqN3JZWjE5dGhlR3NaQi0yNEJEcERnTlIzR1NoTTFiOWpfS3BOV0FGWjM3SkdyUnJzZ1V1ejlNY2JFcWwzbkNZWGtXSDU1a1NiWHI4ekc1NGFqXzdsNjJZMHYyMFJhWXdQdWMzeFkweXPSAcgBQVVfeXFMTnFQRmxUem1nZXZTNm1sbGZkY3hOcmkxaS01Nk85QjB4YU9ndHhNSXdOeFhjWXUzMV9SQU5DRHc1TDNCWnR6eUNxek5HS1hZa09KQ1ZPd29GSm1iZV8xZ01sV29pSHdQbVR2ZGVKeEZ1VHYxTGdhVWxULTBYTGRMUlhzSHJ6Wnh1RERQLW5yOUZvYVNfdzNiRTJzcHpfRFZHaVN5Xzh0NG1lWVQ0Z1JrMEZjUHNnWlNLNkgzMkZiSTl6QkNvTUlDMjU?oc=5",
-      "title": "YEIDA allots 50 acres for Rs 775cr packaging factory",
-      "domain": "The Times of India",
-      "date": "2026-12-09T04:22:00.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM1V3Y0JES0dWZzRFTUlPY1lXWEtUc3MtNUgtNkNqLThFbFZjNkpmV29DazJlQVE0U1k3eDJ3RWZYVnhValhtX1NPSXZjV2ZQZ1d1NThqMmY2dE50UkRHcWlkWUU4QkZBMUIzajhMTVZpQmtPUlJBckVPYzVOcTN4SDRPMGd5Rnc1Tkh0SExXTV9SSHlrdFMxYlBiN3pvNkJEbHdwS1psZ0I2TXl4Rm5FcXdzRVZSTV9hZlE?oc=5",
-      "title": "Lucknow policy dialogue calls for repurposing farm support toward sustainability",
-      "domain": "International Rice Research Institute (IRRI)",
-      "date": "2026-12-09T02:33:19.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHI5MHdrOG50TFQxaUhPYnBCbFY0SkQxVmtuQl9ZS0YyeFpQVWVYM3Iyc2ZPMnlsS08xRklSa3RqSjVBVzJOMFVTdzdQOThnZVRuRkZvdnRja09XRjNoWkU2NUZtb3E2dERGVUsxQ05qTHE4dXZUUV9CU0E1dHluSl81WDMtNTlQSXZsem5YbmkzZDV3Yy0yZjRJZkt1NEZ0Y09CV0tWdHVDcUlzNTUtakRJVGMzd9IBvAFBVV95cUxPejZRSWYzbUZTNHp0WWdWcmFzMGVKU05iODJhZHNReW9oX1dpdWVwRlZyUHQ4ZkFjZC1Sd2pMTkJmck1qYUE5YkZjRHFzeUZYQ3pHOUwyN1RPRGxDVF9VTjBNSFZFVWZwbGxmaUVxbXRncnd6UnhuaDlIUWZfaW50WlpHVHM2WVNIVkVlM1VkTGtMcDZLNmlkdVVZaldqQjNuTjBRdkJCaEdQUFFJYnZ6akQ4RjVVZXR6dzZXQQ?oc=5",
-      "title": "In a factory near Delhi, they are teaching robots how to do human jobs",
-      "domain": "The Indian Express",
-      "date": "2026-12-07T08:00:00.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHhaYlJBbXZ3MFVfenY2MHBqTkJ3UGw5YVQ1MVZnYWxXR3BfV1F6QkhfZHhyeGNyQ0xjMDgtcFVEOFRpY1VsSG1HMlY1N3ZROUtQb0U4WjR0cGZaZWN5MFF5MGtoenA5d3c0UTl3ZlE1bnJKVzl2SkdVdFlYSjgzSkhiTHp6bEpWOWlobENKMEh6SFppaXhV?oc=5",
-      "title": "Worker dead, 3 hurt in Greater Noida factory fire",
-      "domain": "Inshorts",
-      "date": "2026-12-06T10:12:46.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHhaYlJBbXZ3MFVfenY2MHBqTkJ3UGw5YVQ1MVZnYWxXR3BfV1F6QkhfZHhyeGNyQ0xjMDgtcFVEOFRpY1VsSG1HMlY1N3ZROUtQb0U4WjR0cGZaZWN5MFF5MGtoenA5d3c0UTl3ZlE1bnJKVzl2SkdVdFlYSjgzSkhiTHp6bEpWOWlobENKMEh6SFppaXhV0gGcAUFVX3lxTE02azZWSllONTl1X0VPNFNvNW9VUHNjV0pwbFo2QUFQWkU0Q1pKNXBzSi1ocUU4TGMzMjgtclV6R3pLWDU5V3RvTWcyblBQN0tINHl5QWRwTlgtQzFaTmI3TUxyUVo1Rm9hM2l4SFlyS1BCZFZlSFdiYlJqdy1maTNPSGxHdkhOdUhfS25rVU1kRk5vajZPQUwxVVpCUg?oc=5",
-      "title": "Worker dead, 3 hurt in Greater Noida factory fire | Tap to know more | Inshorts",
-      "domain": "Inshorts",
-      "date": "2026-12-06T08:00:00.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcm5FRDhnMU5MSXVCSUtHWnVZTkVJbG1EWHZPeXR2U2YzdTcyTXVOakdJTWd0RHo0VXNkakt3M1NUN3B5Y2VqdEdfeWpIaFY3Q2NuWl9Fdk5pS3dBWXVfdXpueXJaOVN3R2VodGhBejJ4NlFwVlFQbHVKbDNOVDN3OUZkT1pDVFl0Y1dIUmU3LTJFWldKbFZtZzFDaGpjcHA5dVBOZFpaTlNwQ3IwTGE3azBEOTU1eWxXUmVVZ1pMTFRVeDVRQ1hVOXNkOHpIX2t2YVZ0VjNJSkhTUTdTVlRUYtIB5gFBVV95cUxNMHMyOTJJbVNwYnpVaUNaOV9ITlhsUVVodVhsQ090X0RwMmJFUnNqTTRmNEc0MFp2eXlnODNTTXdjUVB1NkxqTUQ5elYyY1ZKTzlxUGNXVFZaR0M1dktQelZNTWJUOVZhRVVmbF9vWk9BZXUyM2VuU19qNEJFV1ZKTVdZTjFjWGFSSTJsR2JxNlNJaTlmQ0VDdmhCQnl4TUMtVFVGdnNaQXN2a1ZncTB6dWJ5QU5uODlzaGVWUDlnQkpJcXhxek5NaEYwSFhxTElxTUZpaG9DOXdlWW0tMXcwR3JFbHlLQQ?oc=5",
-      "title": "1 killed, 5 injured In Greater Noida Chemical Factory Blaze; Separate Fire Erupts In Shanty Cluster",
-      "domain": "ETV Bharat",
-      "date": "2026-12-05T08:00:00.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVFEwWmYzRi1IV0RzckRqLTI2RXFTdjczbEhyQTR2clBoaHNhamdkdjJXbkJHMEFZZU8wQnVjbTNPN3ZKRXo2enZEamtCenBOdG5ROGtfMXRwV1BCWkp2bWFINlc4bzVVOTlXd1NESGNtVExfY2NIbHpXTnJBQkN1YnBMWWEtZnhicE9aYnFobEhSNEljWUlSTWp1VWU2c2tMUXBGNDZHRllfMXF2clh0MXFKNnY3aDNGQlNWV3Zpd0JVdFFqZUhSTkJZSWhDaWFwa1ZINXl5eVZ0N2vSAeABQVVfeXFMUFVMQkZaX0c5amJub3VIRkI4ZzR1VTliT2RFZkxwYkpMZGY2c1hTandySk1pUEUxZFpPdHdfN29DdFFvSzVIRGFfUXljWGV0QmM1aEp5UlBuT2RFU3pIc3VEV0c3U3JLQjBIb2MyblY2NG5PczhwU3R5VDlXUU5LR1REWWxTVTUtZ3pxRWVJQ3JlTHVkZTZkdGhRTWpfdHk2RWJoMUFSanN0N1FvalZqTnVXczR2cXREQXNQZVZIMHJUTW5fM3BfNU5Pa3d1eU42RGRkdjdNX05jOTZNeXl6VFU?oc=5",
-      "title": "Worker dies, three injured as fire engulfs chemical factory in Surajpur",
-      "domain": "The Times of India",
-      "date": "2026-12-05T04:19:00.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CNTd2YVd6U1lrNjdIazh3dnRyYk9UTFk2ZU5xSE92TmdRekI1clpydjdaMFJURE9hYkt6RWNHVEllS0lpZzRkdDNsbm1tcVNMZ2V3bXpHMDcwUmdMeVR5Tmd0eWZaWjltMXhKWFYxUEZDRzQxN0NmaGZYcmFUUQ?oc=5",
-      "title": "Silver Rate Today in Uttar Pradesh (05 Dec 2026)",
-      "domain": "Kotak Neo",
-      "date": "2026-12-04T20:15:36.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZmh0U181aVlNLUJHdThxaktMcW5sa0pnVXZYUU1sOTlIcjB4bi04X3VUbXE5TzB0V1dRc1duaERKOWdwMm44N0lxTFRkMFo1cDY3cmlLb1E4cEFLRHpONHNENTNLMk1Jbk1mbU5tRzZWbzhYWHJEbHhaZkx2ZUhFVWFGOUxZUkdrQkc0aVNYR1Vrbjd0bGl5RXJyaG5NRWE3QUd2eUg0SjM4WkU?oc=5",
-      "title": "Promised 15% Monthly Returns, Lucknow Man Arrested In ₹1.09 Crore Investment Fraud",
-      "domain": "The 420.in",
-      "date": "2026-12-04T18:00:16.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObjNVMGJYbnJ0ajVkOF8wak5UcTh2M0hqSFJGZGp1UXJnYzlQSjBSTGNpMG90cHNKX0ZRejBhcHVpejVOcElSbDJnUFcwMmRQYlhrTVY5UUNmRHpXa0ZWQTV4RmN3c2FZTnlXbnRPNlRkQndsQjF6OUdmNkxZc2VwYkRCRy1GdTlObGp2VktXaVdodjlDbFg5ZktzcFJWMERwcHc?oc=5",
-      "title": "​Six More Foreign Nationals Traced in Noida Cyber Fraud Case, Rescue Count Hits 170",
-      "domain": "The 420.in",
-      "date": "2026-12-04T17:51:25.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd3ZETFJSNzEtVzFTdjZmQmRYdFVWM2Q3Z0xpYzk5aFVGNENLS2Qta2UwdkFEWWFTb1lEd0VlTFdVc1RJT3hPa0hzZ01FRzVXMjVRZ3lUMEphcmVGUk1RRmJtUm5wd3I3bzlmSkRyU1VnaGF6S01GOHNEamFWdjRRZC1BV3RKWVhmcFBCQ3hQRVVUSUJoN05HV2R3YzRUMk05SlNSZFNMYlVrbDBIekE?oc=5",
-      "title": "Noida Police Block 18,480 Mobile Numbers Linked To Cyber Fraud, Expand Crackdown To Fake IDs",
-      "domain": "The 420.in",
-      "date": "2026-12-04T17:46:27.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTS1EdWV5aDZ5TWdFMUxMNThuYXV6MGxXbXFRZGJXU2RHamk4aXFXTVYxUWFYWTV1OHNIbE43aE94ZlJpMGx0ekxScXhzV2JGNlNyeDJNeDB4MDRrcVlHcHAyOV9JYTdjUGFCXzRvS3c5QUgyMElwOUVjV1FLNUROWFdGX29ONU5zOF9JanU4V2FCRHNsSWVmS2tHalRod0tFV2V3dWVDS0VEYkZMbm0tZzBKc0RBQ3dDMWJOMzRfMHhDMXVzaTJRRzN6QmFja0JUOTB6R1BKMm1CSGNEbnNBcDVoeWZIN3dpcnRJQtIB8gFBVV95cUxNbVlPWFZ2TDBMQ1R6V2V2bXZpRFBWS3RZaE91MW1ORWsxVWZtOVBCUW5kc2J1amhiX0Jjd0FTWVVYMVBnX1pOZVF1UnV2RlRGMkc1LUE3U1NvNWpDbm1qemdZMHZRODZoWUZzeW9DcGN5eFhadUFDYzdiNjVLa1NfY1hiTFdWR3p3RThpaER6SVB1dlNyOGVNbGpYanM2Q0cyLXhHcFR0RVFOb2pxX041aXlRbUd2bWJJV2xxYmQ1RGVXR2VxUEtVcWd0VXBwcVkyOF9neVJtcHo3U0wwNUVzS1JBSTItS2tFYl9tOERWRUVfdw?oc=5",
-      "title": "NCLT directs Noida authority to expedite OC applications for Jaypee Infratech projects",
-      "domain": "ET Realty",
-      "date": "2026-12-04T14:26:15.000Z",
-      "image": null,
-      "states": [
-        "uttar-pradesh",
-        "telangana"
-      ],
-      "inTitle": true
     }
   ]
 }

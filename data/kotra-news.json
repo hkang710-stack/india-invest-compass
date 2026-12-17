@@ -1,8 +1,30 @@
 {
-  "updatedAt": "2026-12-16T02:56:45.935Z",
+  "updatedAt": "2026-12-17T23:02:08.067Z",
   "retentionDays": 180,
   "source": "KOTRA 해외시장뉴스 (공공데이터포털)",
   "items": [
+    {
+      "id": "245696",
+      "title": "인도 첨단 제조·반도체의 새로운 허브, 돌레라 특별투자지역",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245696",
+      "date": "2026-12-17",
+      "office": "암다바드무역관",
+      "industry": "전자/전기",
+      "kind": "투자진출",
+      "states": [
+        "gujarat"
+      ]
+    },
+    {
+      "id": "245697",
+      "title": "인도 사난드 핵심 프로젝트 현황 및 우리 기업의 진출 기회",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245697",
+      "date": "2026-12-17",
+      "office": "암다바드무역관",
+      "industry": "전자/전기",
+      "kind": "트렌드",
+      "states": []
+    },
     {
       "id": "245524",
       "title": "인도 정치 구도와 관할지 4개 주 정책 동향",
