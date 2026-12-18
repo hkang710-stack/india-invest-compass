@@ -1,8 +1,10 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useState } from "react";
 import type { AskReply } from "@/lib/ask";
+import { REPORT_SEED_KEY, type ReportSeed } from "@/lib/report";
 
 /** 질문 하나와 그 답 (답을 기다리는 중이면 reply·error 없음) */
 export interface ThreadTurn {
@@ -24,12 +26,26 @@ export default function AskThread({
   onClose: () => void;
 }) {
   const [text, setText] = useState("");
+  const [skipReport, setSkipReport] = useState(false);
+  const router = useRouter();
   const last = turns[turns.length - 1];
   const followUp = last.reply?.followUp;
   const options = last.reply?.refused ? STARTERS : (followUp?.options ?? []);
   const send = (q: string) => {
     setText("");
     onAsk(q);
+  };
+  const reportTopic = last.reply?.reportTopic;
+  /** 지금까지의 대화를 넘기고 리포트 채팅 화면으로 이동 */
+  const openReport = (topic: string) => {
+    const seed: ReportSeed = {
+      topic,
+      turns: turns.filter((t) => t.reply && !t.reply.refused).map((t) => ({ q: t.q, a: t.reply!.answer })),
+    };
+    try {
+      sessionStorage.setItem(REPORT_SEED_KEY, JSON.stringify(seed));
+    } catch {}
+    router.push("/report");
   };
 
   return (
@@ -91,6 +107,16 @@ export default function AskThread({
               <button type="submit" disabled={!text.trim()}>보내기</button>
             </form>
           )}
+        </div>
+      )}
+      {reportTopic && !skipReport && (
+        <div className="ai-follow ai-report-offer">
+          <p>‘{reportTopic}’ 투자 리포트를 정리해 볼까요?</p>
+          <span className="ai-muted">세 가지만 고르면 증권사 리포트 형식으로 정리해 드려요.</span>
+          <div className="ai-options">
+            <button type="button" className="primary" onClick={() => openReport(reportTopic)}>네, 정리해 주세요</button>
+            <button type="button" onClick={() => setSkipReport(true)}>괜찮아요</button>
+          </div>
         </div>
       )}
       {last.reply && !last.reply.refused && <small>AI 답변 · 수치는 원문으로 확인하세요</small>}

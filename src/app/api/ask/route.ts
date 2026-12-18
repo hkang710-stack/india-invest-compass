@@ -33,7 +33,8 @@ onTopic 이 false 면 answer 는 빈 문자열, followUp 은 null, links 는 빈
 [사이트 자료: 비교 대상 8개 주]
 ${siteFacts()}`;
 
-const WRAP_UP = `이번이 마지막 답입니다. followUp 은 null 로 두세요. answer 는 지금까지 알게 된 상대의 상황을 한 문장으로 짚고, 다음에 확인할 것 2~3가지를 "- " 목록으로 정리하세요. links 는 반드시 1~2개 넣으세요.`;
+const WRAP_UP = `이번이 마지막 답입니다. followUp 은 null 로 두세요. answer 는 지금까지 알게 된 상대의 상황을 한 문장으로 짚고, 다음에 확인할 것 2~3가지를 "- " 목록으로 정리하세요. links 는 반드시 1~2개 넣으세요.
+그리고 JSON 에 "reportTopic" 을 추가하세요: 대화에서 상대가 가장 관심을 보인 인도 산업·테마를 리포트 주제로 짧게(20자 이내, 예: "인도 화장품 산업", "구자라트 화학 클러스터"). 특정 산업이 드러나지 않았으면 대화 흐름에서 가장 가까운 산업을 고르세요.`;
 
 // 아주 단순한 IP별 호출 제한 (서버 인스턴스 단위, 1분 8회)
 const hits = new Map<string, number[]>();
@@ -118,6 +119,7 @@ export async function POST(request: Request) {
       answer,
       followUp: last ? undefined : readFollowUp(parsed.followUp),
       links: resolveLinks(parsed.links),
+      reportTopic: last ? clip(parsed.reportTopic, 30) || undefined : undefined,
     } satisfies AskReply);
   } catch (e) {
     console.error("ask", e);

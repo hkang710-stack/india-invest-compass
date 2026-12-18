@@ -22,6 +22,8 @@ export interface AskReply {
   answer: string;
   followUp?: AskFollowUp;
   links?: AskLink[];
+  /** 마지막(정리) 답에서만: 맞춤 투자 리포트로 이어 갈 주제 */
+  reportTopic?: string;
 }
 
 /** 사이트 자료를 AI가 읽을 짧은 글로 정리 (8개 주 점수·순위·한국 기업) */
