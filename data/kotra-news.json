@@ -1,8 +1,28 @@
 {
-  "updatedAt": "2026-12-20T00:48:11.100Z",
+  "updatedAt": "2026-12-23T03:00:47.918Z",
   "retentionDays": 180,
   "source": "KOTRA 해외시장뉴스 (공공데이터포털)",
   "items": [
+    {
+      "id": "245598",
+      "title": "남아공 감산에 주목받는 인도산 고탄소 페로크롬",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245598",
+      "date": "2026-12-23",
+      "office": "벵갈루루무역관",
+      "industry": "광물/에너지",
+      "kind": "경제·무역",
+      "states": []
+    },
+    {
+      "id": "245575",
+      "title": "진짜만큼 아름다운걸? 인도 인조 주얼리 시장 탐구",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245575",
+      "date": "2026-12-21",
+      "office": "뭄바이무역관",
+      "industry": "섬유/패션,생활소비재,기타",
+      "kind": "트렌드",
+      "states": []
+    },
     {
       "id": "245696",
       "title": "인도 첨단 제조·반도체의 새로운 허브, 돌레라 특별투자지역",
@@ -708,16 +728,6 @@
       "date": "2026-07-06",
       "office": "첸나이무역관",
       "industry": "자동차/수송기기",
-      "kind": "경제·무역",
-      "states": []
-    },
-    {
-      "id": "242189",
-      "title": "아시아·태평양 '거인'들의 회담, 2026 뉴델리 쿼드(QUAD) 외교장관회의",
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=242189",
-      "date": "2026-06-25",
-      "office": "뭄바이무역관",
-      "industry": "산업일반",
       "kind": "경제·무역",
       "states": []
     }
