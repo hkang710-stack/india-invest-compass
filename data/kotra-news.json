@@ -1,8 +1,38 @@
 {
-  "updatedAt": "2026-12-23T03:00:47.918Z",
+  "updatedAt": "2026-12-24T02:41:39.447Z",
   "retentionDays": 180,
   "source": "KOTRA 해외시장뉴스 (공공데이터포털)",
   "items": [
+    {
+      "id": "245695",
+      "title": "인도 최초 국제금융서비스센터 GIFT City 현황과 전망",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245695",
+      "date": "2026-12-23",
+      "office": "암다바드무역관",
+      "industry": "금융",
+      "kind": "경제·무역",
+      "states": []
+    },
+    {
+      "id": "245843",
+      "title": "인도 그린수소, 그린암모니아가 시장 견인",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245843",
+      "date": "2026-12-23",
+      "office": "콜카타무역관",
+      "industry": "화학",
+      "kind": "트렌드",
+      "states": []
+    },
+    {
+      "id": "245641",
+      "title": "모듈은 넘치고 셀·웨이퍼는 모자란다, 인도 태양광 제조업의 '상류 채우기'",
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245641",
+      "date": "2026-12-23",
+      "office": "뉴델리무역관",
+      "industry": "광물/에너지,전자/전기",
+      "kind": "경제·무역",
+      "states": []
+    },
     {
       "id": "245598",
       "title": "남아공 감산에 주목받는 인도산 고탄소 페로크롬",
