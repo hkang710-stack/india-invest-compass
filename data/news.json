@@ -1,7 +1,1156 @@
 {
-  "updatedAt": "2026-12-24T02:41:37.415Z",
+  "updatedAt": "2026-12-25T16:11:57.093Z",
   "retentionDays": 30,
   "items": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTlhVLUhhTktzdmphZUg0enNCNkNkV002V0t0YmxDc0FMX2JhU0txUC1Ea3hNS3RfWTF6RzBZeWtzOVQ0UmhkSWt2Vjc3VUdpMXladXVZekYwT0NnUFZTdFQ4V0x3ckVvMHRuQUgtWXJaaEs5N3V6NFhBaTZLZXB4VjBZanZWSUlwUlBWSkhlQ19DWHJvXzBmSjNzekNydFRqRnVDZGR3bjJndWZpQ2lYVnljWThhZmVvSGl0UDc1M09yYUFsQTBHcVQ5Y251alVqQWZYQWlkek55c2UzRmVRQnYyb05tOFV0Vm9OaFhpdnRpUkZlX1HSAfsBQVVfeXFMUEpvVzlWbDB5czRrWTBxRV83UF9aWE9hQ3k2aG9NX3RnNHQ3dHZ6cW9UcWwwNTdIWUV4SzF4UGlpS0VvTF9vcm03OEVvc3FrTWlJLVYzMTJCTTFESHQ4Nmt3Z2Fuc3ZVbl9jT2Z5YnV2WFotM29nY2VhcjhFdjNCay1FcWJyQ1lwUDE2Wmxiclp2aXpPcVJabGpTRFJrRXZoMHNuQ0xWdGFCTTJPbndmSFRVdjZKNnE5RkNBQXUtSk1Pb05UZWxhOGdyZTdIN2RpQmZjblJkMkxscFNHb2lEaFhQT0wzVERVbVY1YkJZb09ZTV9wZkprWW5LUm8?oc=5",
+      "title": "Minority, Budget Schools Flag Hurdles In Telangana’s Proposed Inter–School Merger, Seek 2035 Deadline",
+      "domain": "Deccan Chronicle",
+      "date": "2026-12-25T14:51:01.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZjlKYjVyaEJoMDRXNjlpSnpNZHN4ZzllN0tKNVF1VlcyVGpFemFlZDF4U1BKLW9HSHVTQjFfRnlYam1FTEIzUFZKRDVGV2FSNEhfel9jaEIxUldVNWdMQk1aTWhQVm00TWRlRGNKU3hJYXU4LUtQTnpKX1djQTgyMUVCV3QyUUd6SmZHS0lfZ0NrWEdWWjVrbVhpRmhDaG96d0lDOVRxY3ROd241Rk9mdDNpLWZRd2MwNXJtS0NqSV9zaVJfQTRheVAyaWx5WnlHem9CYXNOaFRFV0tDdl9B0gHkAUFVX3lxTE03YUFyTmRHVjNTRFR4LXZCZ0xmYzNoc1hXZ0JSeTBYb2JxWUlWM1p4VkdldlMxd1oySjFqOE9odWhmVFZRaVhvUU81SlJNWFRmN0lkbWRuUG1qeUpKNXdRZ3lIZVNzVThOR1lSS2l4UVl5MmtrcmRkbU94akRYM1lKSWVHelpQenY1eTVOdG5UUTVBd1dZVzkyRk84N2dMeGQ0V2d0MERpM1BmYzhpNUNXaHVUZVQ4VlZ5Wjg1U3RuMUtiMFR6WjQyWng1akhMS3RVcUJYX1AwWmNkb2ZiVThQTjFaMA?oc=5",
+      "title": "WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes Rs 464 cr rent for 31 months",
+      "domain": "ThePrint",
+      "date": "2026-12-25T14:47:43.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVDRYQ2llYmxjRlZVZm16NDk5UGFDWUtKbVVlamxFMEtSUEZTTTh5TE1qTEZxSE8wZ2x1ZFNRdEs1Qmw3U0NRVjBPLTVIM3VWaFZCcUVYZUpxMnlQZmx4bHM2cTVxRGZNTGpyOWpMd29WOVNtV1JUQ0F5TWJLRDhvWEdTRkVuMzJsNGNoYlUyNGdmN0Jia2ZwYmtjWGtVZmR2bmVUb0NyTlhPMnZBcGljVFVyX3JiaTQ3Z0xGTmVpVEkxallFajBMRw?oc=5",
+      "title": "Telangana: Rural housing and infrastructure projects worth ₹401 cr begin in Ranga Reddy district",
+      "domain": "News On AIR",
+      "date": "2026-12-25T14:37:06.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWU1LX1RxYXpQVTdYM0lPS3RzbXdsR2FPc0dENTliZUhPTElNN3pwalpsS1k4d2VXUjZ1Q2pSNXhySDhHWTFtRnFNMzdWUU1SWk9qNDdod2dvUTNDTHI5VHQtSkhaZ2tMWWJUVy1Hd0MyYmh0cndQZjlNQzNaZEQxWVFiTVJrZnlQaGFhNTFCbF9RUC1PSHIxazNWTnE3UWNaUW56V25HSnc1Zjh0MDhGWUdyYV9CaERxREFZRmlSZGwyZXA2QUFyRVI0dU5EYWZNUTJjOFoydW1XZENaMV9FWXY3d9IB6AFBVV95cUxPazRlb0ZxWVZfa3FOX2h4QzBmTzdRdlIyWExoek5kMlZjUjRfMHpNcGVqMEhmQWY2OWZ6c0Q3Si1aa0sxNnFtVV95UjRZQzZMUXFialY1VGRyQjNBdWE4T1hlam43cWt6Uy1rM1h4Z2Fmczh0Nlpib2wtWTVpNmlNSGFJMGQxQ2JXT1hhZVhlZ0x5M1ppMGRxcThnVnhvTldaMk9mUXdQbnF5NlZMWkh3T1VEOWRpQWFqNFR4WTFYbmFhTkk2Z1VuYjR3azdXLXNTek9nblFwa0tUTEZFdlRtZ2o4cnVsSndn?oc=5",
+      "title": "Telangana CM Revanth Reddy Urges Centre to Expedite High-Speed Rail Corridors and Key Railway Projects",
+      "domain": "Lokmat Times",
+      "date": "2026-12-25T13:31:46.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ0lSOGhwaFVzNUx6WHgtdE9fWWNaM0ZfejR2ZC04Q29YX25oLTJXSzR1RE1Da1NrbkdHVjFzM2JITFB3c1JZODhvbC1EZUxxWHkxV3d5c3RJMElIMktuVzdaU3FCQVZFRHRqeUh1MXRxTGREcktBYjM3NVc3Vm15VHdaeWo2dzVOdE9qakVpOHBEQXdzTDczMHVYRGQ3UmJXcmZ1VUFxOWZVQkdFQ2s5c1d2Q2JTR2tpandVZ0NHSTV6QdIBxwFBVV95cUxOM1Z2RFFORXpxSnI1c3E2MU9OcVR3OW5iUk1RS1lpZkVPTVhfNlNSbXpmN2xrWU14ZDFLV3NlNkR6WHNnZWVjYzFmVDlEU29DekJYNE5neDVmTkpHMXVENWotdmMyUHI5SS1hR2ZnZHBXTDA0STRaV2I5LVRZMkZhY0hJS05TRGhKVFJWMWtuN2FxSGZSc1VBNnlTaUtCSUUtTTA5QmdhWUlmZ0UwSklrYnhUazBobmZaT0ZBNmlBdTBXRkEwUE5J?oc=5",
+      "title": "Telangana CM Urges Centre To Expedite High-Speed Railway Projects",
+      "domain": "Asianet Newsable",
+      "date": "2026-12-25T13:30:04.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93S3QxVEFDNU1BWVhSR2NGLW1QOXhLNzZ3UXdFTFlha1NMclBJQ1NsN2lqZWd0N1JiREpLV2xTcDktSHh2MkIweV9QeGdvZm9oeTJPT3VWNE9KdHJLcTBQVUVJdFdCV1NsX0FCQUdrcjJObm8?oc=5",
+      "title": "Prof. Haragopal urges Telangana to allocate 20 per cent of budget to education",
+      "domain": "Telangana Today",
+      "date": "2026-12-25T13:19:01.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckE1cHg1VU54eWpMa3U0cHlSLU1BaDllX18wUEZ4WEFrcFlGdUxiRGtuQkdGck9MQkprOUpxWWowSUtCTnh5THpPNnpHamNmS1NuVU04NGRvUHVKUXczX3BvdF9qcm5Id1RuNUZ0ZUdIM1hfQmN3LVo4UTc3ckstd2Z6TTV5NnhWRFV2LV9GRkJhbmdUN3I5RElqMmJpRnlzUEdLem5La3pmRWJpTFZ3WXA3RDBQLXVPVjJTWF8wXzg?oc=5",
+      "title": "Two Lakh Houses Approved for Telangana Under PMAY: Shivraj Singh Chouhan",
+      "domain": "Dainik Jagran MP CG",
+      "date": "2026-12-25T12:47:17.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQMVdDNG1YV2xzc2pmS0p0OUlrU05Od1FrWFgxcmg3YVZCUkJuXzNYa19PcENsZ2I2bUxuODhnTWZ3SFdQbmVmSFoyejg1djlzZ25CbWwtYTA0VGxpUHV2WlJ3YjZOT2JKSTVsVHZaajdqdHhzNnlwM1RvT3ROejZFVGNLNnY4RVpBaE9WTUNVbmRBaW5MQ28yd0NWX21qTnYzd19sdlRVcmlnc0xWUFItTTMtZE5HRnMwZkRNUVphY0xNcmREdFhFdjg0OEhrenFVeHBBXzVFTXpQQTB3VVVhSEhGSkpkVWVMbEFMMXVoSmpxSkFfSVo2SHBoeTlGdktmel9MSDhReFNkNFFMT3Bz?oc=5",
+      "title": "Streamax and Resolute open 50,000 sq ft electronics plant in Hyderabad's Fab City, expect INR 2,500 crore investment and 1,500 jobs",
+      "domain": "PropNewsTime",
+      "date": "2026-12-25T12:45:00.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVGQzNEdzRnFYU3pLdkZGZWwzYnlRV0VQY0FwNVVjdFpZeWxPeV9pVjdoR2FhSzYyR1FsVzFuWko4R3ZDT3VJek4zTi1vY2hTZFB3aTJtOXh2YXRyLUVOMGpwUjZYQ3lfem1VQzdSdXBOMHRnMzRzZ0JDR055ZWtUaU9KU1ZGMG5kdm1MdE9KR1BjZlF0dlFGTE1HekFleFN5ZWJiZ3hfajE1cWlEOVcybG8wZXlZVnI5OTQ3OV9LWFFhWGY4eXA4S3UyOTFKVVBLZDU4VdIB1AFBVV95cUxQVGQzNEdzRnFYU3pLdkZGZWwzYnlRV0VQY0FwNVVjdFpZeWxPeV9pVjdoR2FhSzYyR1FsVzFuWko4R3ZDT3VJek4zTi1vY2hTZFB3aTJtOXh2YXRyLUVOMGpwUjZYQ3lfem1VQzdSdXBOMHRnMzRzZ0JDR055ZWtUaU9KU1ZGMG5kdm1MdE9KR1BjZlF0dlFGTE1HekFleFN5ZWJiZ3hfajE1cWlEOVcybG8wZXlZVnI5OTQ3OV9LWFFhWGY4eXA4S3UyOTFKVVBLZDU4VQ?oc=5",
+      "title": "Haryana Gets Development Projects Worth Over Rs 2,150 Crore on Good Governance Day: Nayab Singh Saini",
+      "domain": "5 Dariya News",
+      "date": "2026-12-25T12:05:33.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://www.moneycontrol.com/news/india/chandrababu-naidu-launches-two-indigenous-near-space-platforms-by-red-balloon-aerospace-in-andhra-pradesh-14111404.html",
+      "title": "Chandrababu Naidu launches two indigenous near - space platforms by Red Balloon Aerospace in Andhra Pradesh",
+      "domain": "moneycontrol.com",
+      "date": "2026-12-25T12:00:00Z",
+      "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261225112035_Naidu-red-balloon-aerospace.jpeg",
+      "states": [
+        "andhra-pradesh"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://www.equitybulls.com/news/381228/mahanagar-gas-ltd-inks-jva-hindustan-waste-treatment",
+      "title": "Mahanagar Gas Ltd inks JVA with Hindustan Waste Treatment Pvt Ltd for CBG Plant JV",
+      "domain": "equitybulls.com",
+      "date": "2026-12-25T12:00:00Z",
+      "image": "https://www.equitybulls.com/uploads/Mahanagar%20Gas%20Limited%204.jpg",
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://www.equitybulls.com/news/381236/shaily-engineering-plastics-grants-aed-1-crore-unsecured",
+      "title": "Shaily Engineering Plastics Grants AED 1 Crore Unsecured Loan to Abu Dhabi Subsidiary",
+      "domain": "equitybulls.com",
+      "date": "2026-12-25T12:00:00Z",
+      "image": "https://www.equitybulls.com/uploads/Shaily%20Engineering%20Plastics%20Limited%202.jpg",
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "http://www.calcuttanews.net/news/279524541/centre-for-trade-and-investment-law-cnlu-holds-first-india-peru-wto-chairs-conference-on-gender-international-trade",
+      "title": "Centre for Trade and Investment Law, CNLU holds first India - Peru WTO chairs conference on gender, international trade",
+      "domain": "calcuttanews.net",
+      "date": "2026-12-25T12:00:00Z",
+      "image": "https://chitra-api.kreatio.com/api/v1/wps/3d2a48b/8a8cdfe2-b3cf-413c-8986-161c0dc2d90b/0/ANI-20261225094505-600x315.jpg",
+      "states": [
+        "maharashtra",
+        "karnataka"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://www.equitybulls.com/news/381244/anuh-pharma-ltd-avail-term-loan-rs-25",
+      "title": "Anuh Pharma Ltd to avail term loan of Rs. 25 crores for asset purchase",
+      "domain": "equitybulls.com",
+      "date": "2026-12-25T12:00:00Z",
+      "image": "https://www.equitybulls.com/uploads/Anuh%20Pharma%20Limited%202.jpg",
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://www.equitybulls.com/news/381250/trualt-bioenergy-subsidiary-receives-75-crore-principle",
+      "title": "TruAlt Bioenergy Subsidiary Receives ₹75 Crore In - Principle Approval for Three CBG Projects",
+      "domain": "equitybulls.com",
+      "date": "2026-12-25T12:00:00Z",
+      "image": null,
+      "states": [
+        "maharashtra",
+        "karnataka"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://www.equitybulls.com/news/381226/isera-biological-ltd-inaugurates-new-bulk-manufacturing",
+      "title": "iSERA Biological Ltd inaugurates new bulk manufacturing facility",
+      "domain": "equitybulls.com",
+      "date": "2026-12-25T12:00:00Z",
+      "image": "https://www.equitybulls.com/uploads/eb_news.jpg",
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://www.educationtimes.com/learning/chandigarh-university-cse-student-daksh-arora-bags-rs-48-lpa-pre-placement-offer-from-samsung-research-bengaluru/articleshow/137035746.cms",
+      "title": "Chandigarh University CSE student Daksh Arora bags Rs 48 LPA pre - placement offer from Samsung Research Bengaluru",
+      "domain": "educationtimes.com",
+      "date": "2026-12-25T12:00:00Z",
+      "image": "https://static.toiimg.com/thumb/msid-137035870,width-1280,height-720,imgsize-145238,resizemode-6,y_pad-600/photo.jpg",
+      "states": [
+        "karnataka"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQX0hqUUx3SWdxSEJ2ZEt2S2haNmQ0OWxEbkVOZzc4NGExUDNjR21GeVlBS0RQV3pKUnhZX0NvU2k3dU85WlA3QWlBZkZ6c2JGYTg2OExRMERRNnBETkVwTGtaYmJMak1wMmhZUG1lWUwzU0Y0LXplV3RsYVVyMEU3UWFlWFNEZVAwbXd4Q2k3NFd4RTJra2M2cFdvcXZHNUtNWHRCM0tNQ2ZHYlg2T1d2SVVldElUTHZJWlhSYlJCdUdWdmZHRHFuSWhjX2EwcEgyRk03RnRPVEplZi1GYVVnWklrbkE5TWJ6REpjUnNBaXVWN19VN2tQcWVrRzVRbnJFcmxnWlE3UDhrWUXSAZACQVVfeXFMTThfbVRBc1BpdG8zOFpmUlB5Mmlta1BvSmN5bXdTVm1fclVLYk12TU84cHBhMVI5dzk2MUJwaEtZOC1iWUxBdkgzNTJFMGdFaW5TVU9oSlc3cHpsdEZRemtmOTZxaEZtZE5zX3RCWXIyTGlPQWVJR3FBZnlUc0RldHNJblVIaDBoN0dxOERVUzJISUxqTEMxLTExMWVHdjNJOEVZd3V0NHpSZERBRURRMTRodENaUE15NExHdDFHTmlzWkpEZGZmQ3dKenVneER1TlBjcUhnQ1FvWDVsRW1EaHJDUkZFbzBUZ3ZvaGcyVGNYZkxiRnZHSEJIZ2RuVGNoNmc2Zjc5UGFjLTh4YjFMcEo?oc=5",
+      "title": "Hyderabad to Vijayawada in 3 hrs? Highway six-laning gets Centre's nod; Chandrababu Naidu, Pawan Kalyan cheer plan",
+      "domain": "Livemint",
+      "date": "2026-12-25T11:52:00.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOMDFfTXROS1h4NjhRTUdwRHlyX1JycGw2eUl5aUtXcHI0NFBsNFRzaThoZXFFZjZwa3NSdG00NjlwN3g0MmdQMV9Kb2l2ZzBjMWMwT2d2WjdOYmd0QWJha1g3QmlnZFpEblN6TjA0UkZtVUtkOWo3dQ?oc=5",
+      "title": "Silver Rate Today in Telangana (25 Dec 2026)",
+      "domain": "Kotak Neo",
+      "date": "2026-12-25T11:33:36.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNNlFjTVVNS3B3WGtkUnJrNEVkMTd6MGg0SVYzeG1idjVWTXEzajZuWVNleHZiZ1A4clpEUmdhVllaMDdjWDlWU2R2WDRKUUdLNkNEOGd3QXdoMmRIcDJCSlZrTmNqVi03TFBzYXpxbUl6QkI0UlpNdkRSX2ExenFiOFNpdGNxNHl5cnlVZHl1aF9vQlkxdGJZVEtIdkNPN25fYVJUVjRtdzNGWV9LeEtjVldUcDBiTWlBUXNCV2o4cjBfUWhwcTRSd2FlY1hqcExkLWZpTDhFSkxIVU55S1ZYRmF6bEJ1dmRnMTVEZWp2elhyQ0doQzJtbGtYRGYta01XeVozUktsYmdNTXlrb2MyQkFTRlpZNnFkakNLcXE0dFRRSTB6VTEzUDJYMC02SUdaY0dJUnY2SXN5eUxFZ1hvQU9zYjBSb0ttd3pia1I3alRiUXNKUWVCYXhZTUhGVW12eUUtcWxGbEhIQ0lZZVZSanoyMjAzb1F4VjlQODBfLWhyNEY5SFdySEdiTXNUUUZPWUpWSnlTcUNaNVFtb21tS1dFRnpXQlc0bW9JTzRmUmJMMjhqMnlGZlZjMG13ZGwyWV9vcnJfX2rSAc4DQVVfeXFMT2N5d0FGS2dzcWZqOE9id01IZXdyaTVxYUhveldseFBrZVF3c3dkUUdzemp6T2EtbHZoOVkzWWZSamF1b1dUdDN6emN0bnp0QnoyYVlVaEZkTFBaY3ljRFFpV3M1NVhpazk5UjBscnJDN05IYkFyVHNObkNjUkkzY05IcmtqaXlqRG1NTkZ6YUZNekc4Y0hqdUlyb21JSkUwLS1VbXd3c1ljNHdkOENmUEIwdlRLVjVyMkZSMnNjR1lXU21CcVJXUkk1b19Gb2pOOG1oX0RCNlB0OXM0S0tVUkhkdUowVVc1OUFGOE1YU3hvYnRtUk5GVWlGM0hEU3FiRkl3TnZiYUZxclJLYjRqbWlSOVpXT2hWOUtsTTBOWDlSSU5HbjdmbW8yMjBxNlVpUERFLVY2bUg0Ymt4N1pzcFExbzNhVUlEM2tDUGlSVC1teTJOa3JRMU1XM3lwZEJCaV9YeUhXbEJoSU12amQ5eEZEQXpzenEzdlNVMzRQU3htN3VsMGViOE5ydDJFRllqWXJFbEY5NTMzZVhhb0FfdEFiOWNnak1FWWdMOE9fS1g0S1ExOUVlNk90SzZ1ZFhwc2sxMVNvaXF4NkZkQ0xn?oc=5",
+      "title": "A Gurgaon couple waited 20 years for a flat. The consumer commission has ordered ARDEE Infrastructure to",
+      "domain": "The Times of India",
+      "date": "2026-12-25T11:32:00.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPT1JZRXM3bDBKVFBWU1prelNQVlh2bk9ONXpRWEw0QzVsLWRjYXRhNVFSU2NCMUl1MTJBWUVBMlpUVlo5dktzc1drMTVuendicWtSNHRiRHNtTXF5RkN4WVpoUWhFc1pQNmZnd1FYbWdINW9JYXA5RFZJRHJQRkVXay1rcFlJYjQxQkFDMmNqTnAzcF90ZFV4ZzB0NEp5VjRKSENZdWQzcVEzZTh6V3hPMElNSnRWOVZ5VmpzanVxX1F4aEViZ0FqUHJ1M2RSM3BpLXc1dUxwU0hWSXZLVjNBMkZ6aVA?oc=5",
+      "title": "Telangana CM urges Railway Minister Vaishnaw to finalise alignments for high-speed rail corridors",
+      "domain": "The Hawk",
+      "date": "2026-12-25T11:31:28.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://www.livemint.com/companies/news/why-micro-center-asked-nvidia-vice-president-sunny-madra-to-sign-no-export-pledge-11798189904877.html",
+      "title": "Why Micro Center asked Nvidia Vice President Sunny Madra to sign no - export pledge while buying graphic card",
+      "domain": "livemint.com",
+      "date": "2026-12-25T10:15:00Z",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/25/600x338/Nvideo_1798190244940_ZbeP_1798190248610_Lh1q_9a5bf121-4f5c-4f32-9c51-a6e5e67baa2b_fkBZ.jpg",
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://www.freepressjournal.in/pune/bank-of-maharashtra-92-crore-cyber-fraud-pune-police-question-30-people",
+      "title": "Bank Of Maharashtra ₹92 Crore Cyber Fraud: Pune Police Question 30 People",
+      "domain": "freepressjournal.in",
+      "date": "2026-12-25T10:15:00Z",
+      "image": "https://media.assettype.com/freepressjournal/2026-12-25/emhsfdng/1001294012.png",
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://www.freepressjournal.in/mumbai/best-bus-drivers-will-soon-have-to-undergo-breath-analyser-tests-machines-to-be-installed-at-all-27-mumbai-depots",
+      "title": "BEST Bus Drivers Will Soon Have To Undergo Breath Analyser Tests ; Machines To Be Installed At All 27 Mumbai Depots",
+      "domain": "freepressjournal.in",
+      "date": "2026-12-25T10:15:00Z",
+      "image": "https://media.assettype.com/freepressjournal/2026-12-25/oz2sp2bw/BEST-bus.jpg",
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWk5Jd09pVTZGLUtrd2dwMnZVa3FELU9yUFlGaHAzak1OMEE4ZFE1OHEtR3dhai0wWWFPaHVxRllGWk43STMzYWNlX2E4WUFXaURYQ2x5M0FBWWYtRGFYZXJoaTRGWTZYMi1hNGlQaV80T0RRM1hqTE1VNjlhcmFoQk5wblUxNjg1OEItcE1WZ0ZuQnR3QjhvZVlWZ3l2dw?oc=5",
+      "title": "IHM Hyderabad students showcase F&B, bartending skills at Christmas gala",
+      "domain": "Telangana Today",
+      "date": "2026-12-25T10:08:43.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMklJcmxfbEUyenA0bFU1cEhRMlIydnZjaHVEMXlJeTZnckFTOXRaUTZGRzdyQWhQVV9RZFREWHJ4Z25fd01QRjV1cEZSMldKem5XZUM2MVpUd2JLalpJOWlxS0ZGVE5GdUtHN2dXaWNhLTlqOUNiRnVEZ1hsYmJWNlFSeEh6d2FDbUkwSVlZM2JEbjJqX0QzXzNIVTHSAaIBQVVfeXFMUHZDRHdjRkFuRFk3VjZDWm9kQUthaXN6RTlpRFM4WlF0aUJSTFVYSkh0LWVjYUtOZklqX2RWWFBWd2VNM204UzVoVTdlRGt6Xy1RM3h1YUJqa2p1WlFWYkYyc2VuUi1YWUxQY244REI2Ml82b2R6S0d4MUhYM2lwV1cyTTF2OEsxUHFnbEthMUktVEFGZVdOdXNrM1dlVk1OaDVB?oc=5",
+      "title": "Revanth urges Vaishnaw to fast-track key Telangana rail projects",
+      "domain": "The Siasat Daily",
+      "date": "2026-12-25T10:04:16.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5TOHllZUhoUG1jcTRfU19WalF5SHdsS09laUdvblktR3M4R2hiOVJZOVpjQnFjeDB2aThF?oc=5",
+      "title": "Valencia Nutrition re-launches VITALIZE hydration drink with in-house 38 mm bottle line at Hyderabad | EquityBulls",
+      "domain": "Howl.link",
+      "date": "2026-12-25T09:24:50.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYkNhUU94RDdCU2hGYWpJNFM4WG9peDhGaDkwQXA0TVdlVVpVUEthNERxVHZ3T0k0aU5hQXlKclFOYUppSDJ5eEU0STVIZ3NnWXdzYWNkaTJOQVVQTjV0RFJrV3oyTzlWODNjcHhIaDZhSXJ3a0VNc3VETXYtRDE3M0k5NUZ2NEZGY1JVWjd0ZVZjc1lCcmY4Z2lXajdmWVlBMGZBLVJJWkNmUFlPYko1bG5MRlNSd2ptZDY2eUlOelF0dXRBSDAySlgwNk1MekVzZmduV3R1MHJoM19Ec3RYVHMxQWxvemJaYjA1TmdXelpCQQ?oc=5",
+      "title": "PSL: Mitchell Marsh reveals reasons behind record Hyderabad Kingsmen move",
+      "domain": "Mid-Day",
+      "date": "2026-12-25T08:53:00.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoWUJRcXhEU29sRW9JSlppcTY0bkZ3ZUFtSEtwT0ppbV9rQjBFVm5IVXJ6Tl9MTWhvN09tYkpYb3loVG9CTGtXTmMtbnl2ODlBdklQenNXS29BQXRKVEdJYmhlNlBHMC1FcWtxYQ?oc=5",
+      "title": "Revanth Reddy seeks Centre’s nod for ₹2,050-crore logistics park in Telangana",
+      "domain": "Munsif News 24x7",
+      "date": "2026-12-25T08:16:30.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYkxCTTd1dXMtSXFnM29lRE5kN1FLTktkblNURFdxZi1mWnlUZ3Nvbnk4Q0Y2eHFkUzRPbkstQUdUekdUOTQ3TG5Pb01mcWlfc0d6aHZZX2E2WGdhemVaNDJmd0F1N0duWDJaX2hnYmZjT0NGYTlrUUZ1ODJwdTBJa2Z0Y0sxdVk3el9INzQ0Z2RBV1hEUFZ4b2pn?oc=5",
+      "title": "Mandal in Gujarat blends Indian values with Japanese industry",
+      "domain": "The News Mill",
+      "date": "2026-12-25T08:02:34.000Z",
+      "image": null,
+      "states": [
+        "gujarat"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWVBuYzJLX00tNFB0TUxsRFJrSlhhaDZ6YTNJRGtoaEhhaldZS2JaYzlFUU55S2gzS3h4T1JreWFtNXpPZlRJcE85cjVTbHZ5NGRqY0YtdU0xUmk0d2gtbV9VQkN3X1NEMlNWbUlJT2pKa1JvdVlYNVRHVmFnVnRfMmZXZURlMHRXX2pzWmprRnNaQWtSay1jWWx0MHV0ZUJfa3pGWWZUeE4?oc=5",
+      "title": "Fire at Krishna Maruti's Gurugram plant may trim Maruti output",
+      "domain": "NewsBytes",
+      "date": "2026-12-25T07:36:01.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TamFxbFc2MmZGeXJjSmY1dm1yalRhWXlUQnJMdmFfVUpDbkJEdXFqaHNkTE5BVUxfbEtnTzJSU2ltQUFodGtCbUl1RWNYZ19CRTVTMnVrRm1wVkp0Z3Q2WG9yMVhUVFRh?oc=5",
+      "title": "Rs 10,287 Crore: Hyderabad-Vijayawada Drive to Fall to 3 Hours",
+      "domain": "informeia.com",
+      "date": "2026-12-25T07:08:16.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcTlfUUxjQkVoLXI2YjRYaTQ4aU5pZmZnclJ6cVQxcHhkd1MxWV9CbVktY0RxeGFmV3VZemFrcDJqVlZORWRHWFBVQjBha3hhZFFneEdoVHlxYUJCZEhZcWtiZENUeTBJM2dZUXpIdFc2WWFwNHdVV3R2S3hycVJYc2VIMTFTZm1yVHpHclR4eXA2dXEyNjlJN2I0RENfSFBJeUNUSkNtVDFydjFRVGtzaUlNUFg0eUtmamx1NEtRcGM?oc=5",
+      "title": "Chandrababu Naidu, Pawan Kalyan hail Centre’s approval for upgrading Hyderabad-Vijayawada highway",
+      "domain": "Telangana Today",
+      "date": "2026-12-25T06:06:49.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNanFlaFZIQmY2UklaYnZnT0RyQWNTT2ZXZEg3eHp6LU5PbHRuQ2R5NW52bC1RdTNXdkZGai1Pd3dWWW5RQ0lhNERBOTNGR0lteWR2R1g3M3czQmFVb1hQNTlhcHlBNUhSbmJsQ2NwcldxYXVfNWNicGVJSHhPcTBKWjF5aXNSQnlhR0RaVVVNaEg4MHlKcVh5Z0MzcG92cXJhVkI1TVJ3S3pwdjJPanM2VHM1ODExbUFacnNz0gHIAUFVX3lxTFA3Z1BrMTJValdWZXJWTE5vSnRUT0VjdVRvSENZazVGQ2xUZUF5RkZyLU1GbE5JcUVvRG4zQmVsRFhNOHk0RmY2SUtmNnpmSWh1Wk1UNVRkM0tyZ3pnVW9SbHVVVkNoMkhHYTlralh0b21BZ1I2VWdHMnRSRjRNbEg1dlYtUmkySHpJT19mWHNRR1ZKMnNzODBaWUU0bm1fSXo0eHlTdEhoV3MwUDgyVHhpLVUxSFp3am1Xb3FsUDQzZ2ZndEdWSUhw?oc=5",
+      "title": "Haryana seeks wider reach for Super-100 coaching programme, plans more schools and AI hubs",
+      "domain": "EdexLive",
+      "date": "2026-12-25T05:30:00.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcTM0YnU0QUhTdks3VjRGOG9LRWRyUDB3SjRtWEkxR29OS2t6S0RsZE1wZXBHaTRIN2x5RW1jYjcwODRieDRmemxzc0tzancxSUtsUHNiclJyMU1FVWZOdDVKNktCdjAtclJPRHBDc2FDQ3htdUxSYUdqQllpNkdFRmJYV1d6cVlKX2t4d0l4VTdraURKbkpRLS1BaFdNdw?oc=5",
+      "title": "Tenneco Clean Air India Plants 3,000 Native Saplings in Gurugram",
+      "domain": "Machine Maker",
+      "date": "2026-12-25T04:51:00.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53ZWVNcjV4R2Rldk1wUW41SEs3T3pHcm9keENkZmJuUGtwWFZ4WHR4eUpPS0VyNVpUUzExM0dJb2xHSUxxeGw3N2dKMWV3c0ZQaFdVOHowcWRmT1RZbnJjVTdpRmVYa2doR0owYnZFdnUxVDRvSEVuTHNR?oc=5",
+      "title": "Gold Rates Today Surge In Hyderabad On Christmas",
+      "domain": "INDToday",
+      "date": "2026-12-25T04:31:56.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPblllTXd3V1FyYW1BMzdhdTd6aDctS0NFQlBmeWlmQl9OMGV4TDJtMEItdGVnMk1JZFRLTTloY1hVNlhjZEdzZnV6ZWZoUms0Zl96NFZjc01Wd3VMUzlPcFR0VkY5OG9pdEdPVXJ5VHhSZmhDUXByaVVKRFNBSmpqSjlSX3gzM2JjMG9DYlhjWnFmbDdNZVpxSjFZblE0UW1OMlN1ZS1lc2RJazBiZjE3Ukw3WEU1bVHSAcQBQVVfeXFMT1k2WWwwX0t4cUxpWGJENXhoLUNIS2F5THMtN0RqX2wwZ0ZhVGIwTjFWZlJDOW95Q3NWUTZaRTQ1TXlVU3BwQkdreHNEb3FQdUM3MkxWUW5hTXR5c21QQWgzbzc4bGRjZHdSSS1IZ1FrZ241dWJxWEk3N1kybm4xMWdndkx3T0U0Rlo4TFhWRlJUaFBmOXBUdzV3U3A2OERMbUxiSXJmNnZtYUd1Ti1KVXBDWlpoQTVwZkxOclduNmF1djl6Vw?oc=5",
+      "title": "Rs 878 cr electronics cluster awaits a fresh blueprint",
+      "domain": "The New Indian Express",
+      "date": "2026-12-25T04:10:55.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYjJUTk5uSUlCdzc5OUlKMzJUZGFkZ0oxSlJHeV80WGtfX3FtUnJMZ1kzaGNGYWFQSkdLV2hIajNoUTZCRVljbmR5aklqR1N5MzQtMTlhR0NLZU9yUm10U3BuZlpFaWZsMU1EQmpxRkk4QkdSMXZEMUJKVXZWN0EtUnQ1MVZzaW84V3lUQmRJWUVxYmdDeEd4aVVNdWZINlJVamFoWVFnTl8wQ2VJZmQtcw?oc=5",
+      "title": "Hyderabad Real Estate: Boom, Bubble or A Market at Crossroads?",
+      "domain": "Realty Plus Magazine",
+      "date": "2026-12-25T04:06:38.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQd044bmN3Tkg3cmFLR1hiRTY4SXpxTEJJZmZMRTRpVHlvWXpOMGZrVWxxNVV4MGQxejRPalhibGF6UnpkbmQyRkxlQl9BQUd0ZG9FcnZUaUE5R1RNajVvZGtmZmZ6bUtmVUJuWlhCY25taFdRRGg0SmNkR3A4eXBvbXhESkdOaTlVbnZxX2c5N3ZDdFVBZUotTjJlWFFEM0tjd0plckViQUw0Y3RidzVpcWFYcm5MWEllS2h6Ujc5cGlmX1I5WlRGVlZmNlAxbEtQSHF4NWxNaExNRExwV0VyUmVUTHh2SmFxSFHSAfABQVVfeXFMTWh6QTE2MFF1RmxRUGF3OEZHY1J5bTlPZjgyb2xfX3BTS01VWHV0RWFGYjFob2FiTDdpSWxYTC11WEs4VjgyaGpUY2k3eEZ0VUJNd1g3UndEMlNCQ0ZvX3E1Mms5SWZxMXZOU3pqVU1qa3JuTWZpZ3Rrd1p2WmItS2x0b1cxdTVZeVo5SjBOWWpEVnZTeGRYcmhGSnA1alV1RlNxcG12UTZnLVVON3VUU2VFUnpTMkRmNE92NzlOc2xITzFTTl9pTDJwemRWeUtDZXZnOGwyaVVPN2lWMzQtSEJabXBlTV9KMlZPd1JhYmZH?oc=5",
+      "title": "Telangana at Davos 2027: State to showcase 13 industry policies to attract global investments",
+      "domain": "BusinessLine",
+      "date": "2026-12-25T03:56:11.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBaHlkZ3BBT0ZNWWJxV0FwZ1NrVEF1Vkh3ekVmYU9QLUx0c2syNEpqMzFwNG1SeFRGcDVWM1RDb2YyNXI0ZFRib0UtWWZfZEdBQ2NHVlB4NExkMlQtR1FYUWstQndTM2dPOWIwX01GY2FYSE1tS0E?oc=5",
+      "title": "Silver Rate Today in Gurgaon, 25 Dec 2026 - Live Silver Prices Per 10gm & kg",
+      "domain": "Kotak Neo",
+      "date": "2026-12-25T03:39:06.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGtBc2hxRDM1NXNZLXM0eFFyd1JUcHFsWTBvVmZCQ0x6WndXQ09TcmQzNnhiNnVsamxwMEdCS25ybEtlY0xURTExbERIQXNySXJGU2JZSXdFOGt5bDdpMDhic0pmWDB6WGlTQXBsOEd5NGxQYlVBR2F3UWwxSF84SC1zVmRmdDlFVFpoUFQ1ZEt2Y2F6OXNhc0owZE9oNUZWSHJFdmln?oc=5",
+      "title": "Survey finds Hyderabad IT workers open to switching from private vehicles",
+      "domain": "NYOOOZ",
+      "date": "2026-12-25T02:21:56.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSzFkOURZMFp5RC1kaWY5NTJfNmNwUUVPT095clZJN1A2RnFNdVh0VVJ4ejRPQWZUa3pHZUgwUHJSWGhNY3pBVW1qV3pKT3VjYUJHNkFvZENNWmloS092SGRnampmeWJySktzTmpBYWdMdTVINkJIeEY2b3laV3JHVGdDZXdmWnpZWnVMbzBNM2wwNk1OZTZ1d3NMSmlWNTF1R0R4bGQ5Z3pJUUhxR096Y05HTkRIOEZQbXBIT0tPaXItWjQ4ZTZ5R1BkWHgyaVpXN19XWHVxZV9jbmhwRE5wMGJn0gHnAUFVX3lxTE5Ua0dDbkZ6TnAxeUVVQmIydWN1YVFIb09wOW1SVVl1dlRZY1c0b3V3UFZUZ3lweHZYWEd0Y29TbjJOVFhkdWJIeElBOWY1cVFfVXA2TTRwS1diQUJ5TUpMdy1wWTBMbURTMzlLcEZwdVBQUW9TM2VWNzltMGF3OF9SY0NUZUg1VnBfazBVSWE1WWNYcmo1d2ZEdUl0MDNwcWJ0bndTa1d6SU5fanV5SVRMRi1XdkJIc0xJeC0wQzNia3BIWGNxWEkyNmxGc3RBQ1g3YVYyTVlQdDFPWF9UQW5JNWpDNlFJUQ?oc=5",
+      "title": "Telangana CM seeks Centre's nod for ₹2,050 crore multimodal logistics park in Medak",
+      "domain": "ET Infra",
+      "date": "2026-12-25T01:06:58.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYnlEeGZXUE15cWZ5SWdWS0VpYVNfSGVhM1Jia3h6TERsZE1nUzhsM3F5bmQ4VWxEbEhrSklEd3lDcUQzVGlYNDFrOHNJVmM4NnZxMUVweWVqcXQ3dmdNMWM1Rzhpb1lrb0ZiM1RhaF83TzNYMHZpUUdpQVBIRm5YU2xhTVEwWS1VaHBoSHcydW1WaEhIN1RPWkxST3dOZ0pPbThqOGNhOVN2b0tBekZLY1B2cl8zV2JCb0HSAb8BQVVfeXFMUGN5clJ4RExpTnJMMFV5cDNpVndwSnJWUVFUX2FaOTBadmVhNkxpc193LXYyVXM4MDd4NWZkSHNfeWFLMVFtSm9IY0NfR2toNE9GYmpJX0U5cGRUYXdMQm5ubHlnbFZ4VDUwenN2R3RCU3hsbEk1N2RoamFCWlBfWnhWOUpNZ0doSzZqck1MQ1pvVEZONHFZWGNzTWZSbUs0WjJvQ3dIVHhWUWYySFNRcUh0djNCMTZERnJlNnYySVk?oc=5",
+      "title": "MP Raghuram Reddy seeks priority for Telangana heritage sites",
+      "domain": "The Hans India",
+      "date": "2026-12-25T00:39:58.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOFJCelEwVnVFTUhkSjRPSUFkYzFiRlFna1UxdFIxMWZVSFB5dS12MnpYQVZTM1RBYmkzQnJvQ3FQdUxrd1RZX0czVlg2dFFzdy1NT1p1SEpqd0tUWkxSZ1JPdzFFN2hNZGJucmtDc3Nib0FrYlV6ZnJxc29TZERPRGxpRnZTR3ZmLWFXZTlveUZvUkZGV1pKUGNoN1lLWE5XU3dzckF0QnVJTlJRbmpnUUc4bGFkZVBLOHE3eGNnT1FwRHVEdW1EamhaNWdjMjlhQnNwa0NpNkJxcFXSAeABQVVfeXFMTUR0TGZmdWViQno3bG1sOGxDSjNTYjlGSC1XOHNqMHJEMl9naEwzRnBPSzZMZjlsSUc3d1V0b1lLZWpVVUNaTFY2X3hSNFNJTXRnemFuNjcxRGFESmlmOGlFQWkxcElRWW9hN3hLNWh5eENHWmhjbE1sRmdDSHFYTE9qT0tZMFV6Rmxfbko2OW9QcDZ3Q1FQTU9wOUs5WVB1YnZNalJmX0h1TjlFWFN4QmdGTkZ3WWJ1MHE0YklVX1E4UVFNS2J0TzhPZ2FlSmgtLVBmTzNqRW1yNXlaSjFVclI?oc=5",
+      "title": "19-year wait ends, Hyderabad-Vijayawada highway gets Rs 10,287 crore 6-lane nod",
+      "domain": "The Times of India",
+      "date": "2026-12-25T00:21:00.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOS1UNnlOTnM0ZmUxYmJaWUE2NTNXNFptenBwR2hpYUFFTFNYUUdYUDctM294Zzg3ZUV0cTFqb1RCYWt0dUphNG1TVVZhZ0NhbVMyN2RKNERoVk5ZbHZRQ2M3bmZJZkRaY0xOb3BaNlBhOGt5M0F0cENkNXVaMWlRb1A4cDRPZGd4OTFMR2tBUk1vdGFYajRpU2I2NGwyMjAzYy1JejdZQUFNNlZIRXF6TXluemVfQlQ2bVcwNGZNbXpkNVdybUtXZ1JNVzJGUTRJSllRSWxDa2UteVBzQVdYcjF2clR1allBZHVJM0k2dGxndTNYMmRDcmE2WdIBgAJBVV95cUxNSVFkOXVibzlzakFhcjZPa0w3RkNEWVo0N0FNeGp3Y2lFUjg0aUN6VENpZkk5MmdDX1hiaVFUTTdGRVoybzNaMll0QzBDTG9USkRYN1Vwak5pekVPQUUwQ2tRc2tNU3p2OXlGc2dkQmxMaUt6clNjMFlXNENqOXptZjJxZW5VTkRERmFfR3RLX2FZR25hRXV3N0FKbmJZUGdYamVNQXRucTlWZVQ0eFVYQ1M0cGlnaDBHTjR0S2lYZFpXMWdHT1Mwd0tPd2NzaGU0N1FMZXZrY2lmQmlLbHlfQ2pfOGtLalI0cUw4NGY4NHV6SEYwQnpWam41VTZMUUZT?oc=5",
+      "title": "Over 6 lakh girls in Andhra Pradesh, Telangana await ₹1 lakh benefit under two-child policy",
+      "domain": "The Times of India",
+      "date": "2026-12-25T00:07:00.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEV6azFCNWdHU1doMEJseUpKWlJtSS1BMmx5YUY3WHhJbmRXWjViMlpNeEdQSWdjRUNvY3dXMmVtZTZEcUhRRHFWVTFqZWplR0lzVEFyWlVLTktRRWtrVWppbjZRbnhUMTRrOERFa0VubWlwRk9QM1RWbk02MGpPa1Y4QkF4c0V0WDg0Q3VucnVWWXFaVTZKb0wwS2lvVEhJSFNRatIBqgFBVV95cUxORUd4SVNBdWRxWkRybkdkTF9aWl9pNW10S1VmN0JIQ2lGUXNkY2pKY1ZwaERnOVNCcEdYWENFSHNrV2t2aEplSWg4Y184eFNYd0ZXdXNnMm9iZmFUaHRxdHUyR0N1SUNscFhCTE8tVFdlSGpZN1VnTWdwU2dETDRFa1BVZjlfMTMxbk85aFFoWGhSNzNBRjdLYlF6YzN0WkI0YmFDdUY5NkxIdw?oc=5",
+      "title": "Hyderabad to get 21 MGD more drinking water",
+      "domain": "The Hans India",
+      "date": "2026-12-24T23:15:25.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOanhNdENTaEEwYjZ0TjJNYVhpR0JzdnlXRVZXMm1lX1g0RE1RX1lsOXFmdzExTlJyRW5aMV93SFlPSW1GZENJUWFkbmVRRGQ3RzAydDRIeHJPTWZNVENwc0gyUHNjN2NQTmstUzNxUUl5WkJNZGVxTnJlbWwtc29oakt3?oc=5",
+      "title": "Investment fraud accounts for over one-third of cybercrime cases in Malkajgiri",
+      "domain": "Hyderabad Mail",
+      "date": "2026-12-24T22:36:45.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTXpKeGZTQkdQSnhHOFUzRHB3YTFlMGtHOHFGYXlWMzlxOUVpRkpyWkF1bjNhMWRMNVJKUndlRDAtR2dWX3Zkanc4UnV5VThnVm4zMG5hXzh5SUZvMnBwNzNCUmVXUmlBY0MwTnN1RkhSWVl2Z3J3VnhVYU4ya0tHVW16UjE3aXcySkhDUQ?oc=5",
+      "title": "Reliance plans to set up EDC project at Hazira",
+      "domain": "Projects Today",
+      "date": "2026-12-24T21:19:48.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkdsLW5CWUo5dF9NNVJSdzNxS0ZMMENPUUEwcmVsdUJVY1hEMC1IRllEd1Y2d3hDMVhPbGt1V3FyZjJocXlGc1dfVnU1TTU2T1NOR2lOUnBEMy1GSXk4UHp2MnFNQzg3NkcwZDN2ZDFtRzdaZmRnb0pqdWVXeURhNnhHR3M3TXh5ZHJRV3BiOEs5a1VvRFFVSVlKbXZic0FSbGVjSXNOSHlYb2lmbWlmaTJBOHd1bWsxRnZEbnRrRGo0QdIBxwFBVV95cUxPR3R2anF5Y2V2UnV5eGx6dm9UbG5WdnZqSWZranhnazduWEctNWwyUGNJb0pVYXo0NUxjcTdmc2RFaVBjdDRmaGFvbUxHWDBqcXJjNTZNV29GMWlFMW9uVWJpSGtBNkZfZkJRYVhQVjJXNDBROFZ5Vl96OW5UcFdzNk9PQTYxRzVRMGE5WmhkLU9JTFJlWDlqWmxmVWdpaE1zSXROb25aSTloWTV3VWdDXzZHek90cThNclFWTVdFLVRQTGNuUTc4?oc=5",
+      "title": "Kishan Reddy thanks PM for Hyderabad-Vijayawada highway expansion",
+      "domain": "The Hans India",
+      "date": "2026-12-24T21:18:10.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLTZydG1oU05OYVVubGtkLWdEdDU1cEJPbXJRNlVRMFRJay05eUlMUUZZXzNXbFlmT0w3cS1YMmJsay16MzV1TTh0OXpBMTczR1BReThRdWFGZ2tlTVdkTnRmd3FqZHpiWkY2RHlNaVFFM3B0UEotUkVqajQxZ0FkSUxRaDJVdTR5enFIeFp5Skh0UQ?oc=5",
+      "title": "Greenko Power invites bids for power project in AP",
+      "domain": "Projects Today",
+      "date": "2026-12-24T21:02:43.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2VqSmtpYmdLNzlZdUNHZmtoRDVoSUJpSkpNandLSm1JaWFtc2JvVDdObGU3V1c1LVVRbWtXY2dxYlgzSXVlQ3hQa2ExNUlQejVkYWJXZThndDJLNEVvNE0ycjVoNU82QWVFdE10cTBvOEtFazdIZ3RITWZpY3F2YXJNTFc4WmxrcFFvUnlQTENtUEMyM0U2ekN6b01faVNTZ1BydnJpcUhCNGlyUlFEalFn0gG3AUFVX3lxTE1yU0VzWmZhSGhBWFk0SkFXODhNOGNsekdQbTkwVlN2Uk5SVXc4bHZHODgxcmtOdmtOZFE1MVk1dXNkREc2VjhDMEdORERCVFpmR3JSRlhQNEZBNjBleXZlY2EtSWpZSjNiNjhKVTJlTlpmWU9XWU16LWV1cVQzenlndGpKb1ZTaTE2UGo0a21wMkFnR3VSSXNJamNzaVJFNXk5dFFWeFFCaDlDZ0hWSXpiTWg4VFAwTQ?oc=5",
+      "title": "Telangana Government will take up Metro 2.0 on its own",
+      "domain": "The Hans India",
+      "date": "2026-12-24T20:33:23.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wREpta3FuUW5oMV9xQkQ4cUlTaEIzUEVDX0pfVmNPd1dwdkdkU25aM1paNW84c1ZDb25GZUxKdjFkYjNZUktLVDBRY3R2MUozNUF4X0FxejZXVnBEaDZnQmZuMy1lWnc3UUNPT2Y5Q25fYnBKRFNBWDhCNmtHcmc?oc=5",
+      "title": "IHG Signs Crowne Plaza Hotel in Hyderabad Airport Area",
+      "domain": "https://safariindia.com/",
+      "date": "2026-12-24T20:06:30.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ0ZhNVQybGozRXNSWUlwWHZfVmxEbEVmTXU0aWRvZmxvTnlKdWYwU2lDX1ZfbTVUb3g4REd5amc1SWlaRVBLQ2NLWkpGRUZaSml0MnoyVm5qcWNycUZ5Y3BVUWZiYVlOU0JKN2E3VTNXbU4xY1A4V1lvOFltaFVuem1iVV9PVHUzMzVEaENocUVjc19mdE95UWxRQzQtVHYteUd5TTNMUHFDLWRWTjhjTTFNMDA2dUE4NGppTV9RdG5KV1BoZ3p4U2YzTDQzdS11OXZvWW8zcXU5N3U5R09seTdpUzlsZ1ZIQWNrUl9kWHJWVUtPUzhXZlJIVTRBams3RnFYMHZ6YzlmZw?oc=5",
+      "title": "Telangana allots 16.5 lakh sq m land at NIMZ Sangareddy to Hyundai's R&D arm for INR 61 crore; India R&D centre to open by 2028",
+      "domain": "PropNewsTime",
+      "date": "2026-12-24T18:30:00.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1ozaE96dzdLMHJ0ZlpWNjFKYkZGbTRwU0QtSzFva2pxOXNveEh0SHVseS1ycFRNbUR6VG9odUpRbGZjVjFxcDB2ODk3UmFrN19idkdZVXJXRms1S3lMaFFwWnUwczBYb211Z25HWjhZYWZWQndYV3ozUGl2aVhaQWoyN0FDZnU5SFJScmFYeEw0UjFnODdSQ3d4SUMxUWcxWnJpRkpOWk40WlRuamQ4SnlfT05iNWh4b09uVA?oc=5",
+      "title": "Telangana CM seeks Centre’s approval for multi-modal logistics parks",
+      "domain": "The Hawk",
+      "date": "2026-12-24T17:48:17.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSURQdHlfMDY1RUtxU0tvVUp4ay1XM3RnZWY0NEd5d0lLZWVLYVR6djQzMWRUUTlmNVZCRHVGMk02QmlNUS1tQ1ZJc2ZjY25vdHFNby16QV9PNURvRHljMFlYVG9SeVhmNzhtWXl2QlFrblFMOW82alBuek9iQVhnSkhrVkl3Y0NFTWZpRXhpWF90RHEyUUlTb1V0VTNlRWFad0lHZnBWaXpmT0o0QzRxRVJpeElVbmZpRGt2di1HZ2RuMFNJTWpWZWphVkdqM1FOMlpfNC13Z0NsaGs2RHFIem00a9IB6AFBVV95cUxPTll3Nzhva0ZyNlZCQmgzWFZwOWNEcVNtc2ZmQ21LWlZUVThON0ZjS3RlQmc5X3hmemVUQmVvUGdDTjhpUVoyZmRfSkdqQXUwY1BUdW5pMG9mN2xLT3V4cU04ekx6QUNLaVZOei15WVhrY0x6alUwVmdXZHM2cUVLa3VRaHhvOXF6UFJKMHZlbWZUd0tIbmxubElGSjMxYk5JdmlqVy1ENlZCcFh6bFlBdlloQ0hLNzlDcV9vb1paNHdJbVVYRk83TjlrNHJtVkhoWG1xeTBZckdkMnpTQkZ0UDdSRExWVXVp?oc=5",
+      "title": "Telangana BJP chief hails Union Cabinet nod for six-laning of Hyderabad-Vijayawada highway",
+      "domain": "The Hans India",
+      "date": "2026-12-24T17:27:25.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTlYWklxR2xoSHR6S1l5OFJ1cUxUV2ljSldEQUxDWGotOHI3c2hMeVl4RDFnLVFKLVN3a3JJZWQwR0VibGF0Zm5WQ20zR2RpX184TFRzbktEMk56QkNscUlVZUpGMDdnRmlhUXhOajJjV2JvUXlqaTYxMFJmbkRmRjZSWlFTZDRKak1MN19QN0ctSkFCRnZPSjVBcHgxbWdzOTZEY3dULWQ3cEw4U09Ucm80My1xYUJiYnpoaGpB?oc=5",
+      "title": "Rajasthan and Telangana govt to develop power projects via Joint Venture",
+      "domain": "The Hawk",
+      "date": "2026-12-24T17:23:17.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iUDZCYlM3NWF2cFB2WTNrOFpsQnIwZURGbDF5ek51djlocmZ0UFZZMDBHQUFDNF96dFN6R1R0MlMxMXhncS1CemN4Wk5abjdzN3lYa09QbDVHcERPS2t3SDRWYUZPUE93V2pDUXVwXy15clNLZGVadA?oc=5",
+      "title": "Telangana Seeks Nod for Manoharabad Logistics Park",
+      "domain": "Urban Acres",
+      "date": "2026-12-24T17:01:10.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVGM5c08wLXBEUVNfeU9iVzdPUGdsYnNWcUR5bGJDMGRObHF1VWZ6bDl4X3VHa3d6TzlQRktrYWpWYnJXaDZGdU9QbURtNW9lTHBDU2pPNWpwTE1Sd0REaEdQeEtfYlNha2dXcUkwTXlUU2EtWGJ2a3VmWUNTRDNXQ21ncm1zTVFmWF9Qc0t0dmhpSWFNaV9JZHJ2anh4YzdWcmFLVmlYV2xPcWJ5Q0E4cWN6aFloWFNzU3E3Mmk0NDdXQzk4cjc1ZGpn?oc=5",
+      "title": "Revanth Reddy urges Kishan Reddy to accelerate sanction of Telangana projects",
+      "domain": "The Hawk",
+      "date": "2026-12-24T16:58:18.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "http://www.calcuttanews.net/news/279523018/icici-life-launches-india-leaders-advantage-fund-giving-nri-customers-an-opportunity-to-invest-in-usd-through-gift-city",
+      "title": "ICICI Life launches India Leaders Advantage Fund, giving NRI customers an opportunity to invest in USD through GIFT City",
+      "domain": "calcuttanews.net",
+      "date": "2026-12-24T16:45:00Z",
+      "image": "https://chitra-api.kreatio.com/api/v1/wps/c2f7a68/3d3eeb5c-dc65-43ce-bcd1-e2b6ead0dd5e/0/ANI-20261224122939-600x315.jpg",
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
+      "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+      "domain": "thehindu.com",
+      "date": "2026-12-24T16:45:00Z",
+      "image": "https://th-i.thgim.com/public/incoming/2buwv8/article71854102.ece/alternates/LANDSCAPE_1200/2026-12-21T181344Z_273372000_RC2B8OA48ZDS_RTRMADP_3_NETHERLANDS-CYBERSECURITY-COURT.JPG",
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://www.deccanchronicle.com/business/economics/more-money-in-economy-may-not-push-up-inflation-finds-rbi-study-2017157",
+      "title": "More Money in Economy May Not Push Up Inflation, Finds RBI Study",
+      "domain": "deccanchronicle.com",
+      "date": "2026-12-24T16:45:00Z",
+      "image": "https://www.deccanchronicle.com/h-upload/2026/09/16/2131130-1500x9001888543-rbi.jpg",
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://www.prokerala.com/news/articles/a1853253.html",
+      "title": "India economy still resilient, external sector gaining strength: RBI bulletin",
+      "domain": "prokerala.com",
+      "date": "2026-12-24T16:45:00Z",
+      "image": null,
+      "states": [
+        "maharashtra"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://www.prokerala.com/news/articles/a1853255.html",
+      "title": "Maha CM directs acceleration of development work at airports",
+      "domain": "prokerala.com",
+      "date": "2026-12-24T16:45:00Z",
+      "image": null,
+      "states": [
+        "maharashtra",
+        "karnataka"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "http://www.calcuttanews.net/news/279523061/metsto-promotes-space-efficient-pallet-racking-solutions-for-industrial-warehouses",
+      "title": "METSTO Promotes Space - Efficient Pallet Racking Solutions for Industrial Warehouses",
+      "domain": "calcuttanews.net",
+      "date": "2026-12-24T16:45:00Z",
+      "image": "https://chitra-api.kreatio.com/api/v1/wps/fda861c/174f8c23-1045-4b8e-b97e-2a31dff3da2b/0/ANI-20261224132259-600x315.jpg",
+      "states": [
+        "karnataka"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQ181QU5wV1ZTNUZra0dXQk9jenZ3VGxRdmNDQmQ1WFlFb21IUTctWk5ORnFBWFdrLXNxWUh5a3Itc3hid2h1SDQxUzFEWS1DeUZfUUdiUnh6QUlxeVRKWFhCaWlIUzJfOC1ZZ2ZlV3lWWkg5bTR2RkxsazFoR3o1Mi1OYXJEeDY2T2ZfSWVUU09Ba2IySTRSODZBOE9HNW1wVnphQU53UlBweTg4RUFOcTYyblg0TzMzZnAxNVVobHZWZTltRmFuSkFBS3FuV3V6d1NGWGZVcGg3MHpvajREWE5vTWxQVXBUNmxqb3R2em9fS0Y5WFYyb3NkYmtkYzc3NlM3Ni1yN2txNVnSAZACQVVfeXFMUElLS3lXWW1HSFVkQVBwVmZNTU1JSnBxcXVYMHczQWd0bVVoeVNDSmtNenVJeUp0QjBFZlJyUWpCTVdFX0VHYXluV2UtZEZiRW1Samk0bUVIZW5DVkNFVGxpaDJ2MEFlOU5SVWp2eGxXaUgxNkNmbnJfSUlYd1VKQVRJcldlS3hTa2VoVW13NFNHcDZQWXZZVUl4M25qSUh4amFWWTJFVWNfTkxFODFXU2pEMUJlRTBTMHpxaFgybmxyU2VxcjU1X3UtSlNLZ0wzb1EzRm00TEdrNF81Z1l0LW1fcHBjQnJYenJzekFEMWVJZ05fSXNHelY2TlFDcE5LNVo4RUpOamtkNEI1bmdSVVc?oc=5",
+      "title": "Nearly 1 in 3 Gurugram high-rise societies lack valid fire NOC — How recent blazes are rewriting luxury real estate",
+      "domain": "Livemint",
+      "date": "2026-12-24T16:18:00.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYkROcjhBU3RWWlo2NE42dGNKNkpudGZlc2h2NVhaaHZZNGdTeExKRzFiOWhNM2lRNGFFWlhrcGotWE0yeWJJVlo3Mk9NZlEtbDl5VjlXQWk1ZTN5VlU4ZDZNUXZvTl9ab1RybGpRb1IzNHlFSEtoV2lNOWl5cnlSSDljaDFGWnJ6a2UwTWE3LXRGc1RCbEN0UDE5Zl9JUnV4b1FTQmtkd9IBrAFBVV95cUxPOWtMbGc2M2JDeksyZ0M0dE1NTnhqcF9UbnRvUGFYLTNVR3hWbEpXQ2dZX0ljU3JXWEVWQ0RHV2s3UFd4RE1IRnpGdUQ4WE1pUHhVRllrSG9HMG1CWUJkUDhhY2ozZ05jMTJmUklTOFZuX0p3NE44bEMzM0I4ck05VWFKNDhFdkVXTEFtY3dRc0h6UExJMW9NV05zQkJObDVvVkVjR29SYTgyTzJu?oc=5",
+      "title": "Telangana CM Seeks Approval for Medak Logistics Park",
+      "domain": "Rediff Money",
+      "date": "2026-12-24T16:14:21.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/chief-minister-chandrababu-naidu-to-lay-stone-for-two-space-manufacturing-facilities-in-tirupati-district-on-december-25/article71853742.ece",
+      "title": "Chief Minister Chandrababu Naidu to lay stone for two space manufacturing facilities in Tirupati district on December 25",
+      "domain": "thehindu.com",
+      "date": "2026-12-24T16:00:00Z",
+      "image": "https://www.thehindu.com/theme/images/og-image.png",
+      "states": [
+        "tamil-nadu",
+        "andhra-pradesh",
+        "karnataka"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd2lSclh1SmZzbHJMNERFdkFVUGk5WkpNOUVKWk1sUVVMYVFSQy1zN252WWZKSzlBM1NyQV9nR0psTm4tMEFGS2p0bm9xSUd5M2laclJiNG9ISXFILXZCZHREeTRBTXpHRm8xVms4OVNzbndJeWp5YUhqc1h3T016QmZHekVKaEZ5V2owYTZnUEZhcDlfWUhkd2FydEZNU2I1bDZwbWFTZ0pMN2Q2cEMtUm5BZlNDVFRHN3R3VTY4R3BvQnIzeVc5VnBIWmlYUlVzY2tsYWVOSm9IR1Qz0gHiAUFVX3lxTE9ZQUNaYThLLTJjMk1mWEExMUhuSXNSMmNtci1oRUJLTmxtUEtta3B3TVRSSE95bmJoUXNhWVNUdUpVeENWRzZQR0RYaEYxODJLNGxLbV9NajJSeUY4YU13M1pmZVU1WlpDMXJna1FUZkZFVUFUTGRsYUd2b1ZwdnVtNUFrcVdsUDVoc29LOHJfUEY1RUgwcjFhbHNkQlNJYVhEOElkUkQ5bFJic3BUZWpMQjFrYWFMMnpveG5zNU5FU1A1cnp6UERPX1loVVBGS3ZiRjNCWjQ2a1JTQTZ3bk9HU1E?oc=5",
+      "title": "Telangana bets big on foreign campuses, rolls out policy proposing Rs 150 cr subsidy, 99-year leases",
+      "domain": "ThePrint",
+      "date": "2026-12-24T14:39:49.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTTlzVkdZY0tIMTVZN1JJdXdhWkZDN0RYMEM2YXR4ZVE5Y3E5LTBSNlNHdGpCcHN1aWNmZUJ5NFhGTHZucWNmdk0ybVE3Q2VHSUhjcEU5VGl3Y3lfNnM0Sm1kQkpxczVDYW9MeUpBNzRSd3JQTEJDZ28zZTc0RTJDdWRQTnBrbzFXUzJKckF2TzZRWnhsZmZLSWd1ODhGQlpkY2NITzg4bFlHVWIwZU1SUjJkMWRwQzNDU3FrTU9oRDJGc1dITHBTcVpQbkR5bEHSAdwBQVVfeXFMTTJQZFRLTFZQaUtpMUdsNFpVdHdyc2JNYWluQUFlUnZYN1RxQmRXN1V5WDFaU2cxNzlZNHVEbkI3al90UGoxN0Nlc2RqVjJNaU5pUllXcVZVUjdGclBvcWlteUltNnhlWE94WUxWX2paQ1FzUkU2dm5oeGtBUkhxbUx4U2hyWVJ4eklfeG44Zk5YMGZYN1I1ZFRFcElqS0xWd3VhdkhRU0xSVzdtQkh4QW8zZHBfOUZubl9ERmQ0R09yZW1Yci0xVGl3WlpzSk5hZHBCQWc3OGdEY1lkWQ?oc=5",
+      "title": "Union Cabinet approves widening of Hyderabad-Vijayawada NH-65 to 6 lanes",
+      "domain": "The New Indian Express",
+      "date": "2026-12-24T13:09:24.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92TGRsTzItX0N5N1VEeEsySWdWWlZpaDJlV1ViX1B0NHhyd0J3dExnZmxNTDIzcG1rcGpNS2NKTkdfdUtfWGVjdTlNT0RPV3VqN2tVZ2lGdm85TWx0Sm9NMGo0VnNYTUpPWmFiaWVaeU5hd2RyMHI5ajh3Z2g?oc=5",
+      "title": "Bharat Taxi Hyderabad fare card: 10-km auto ride estimated at Rs 186, Cab XL at Rs 363",
+      "domain": "Hyderabad Mail",
+      "date": "2026-12-24T13:04:05.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMlRSbUd5SjlxWF93SnE5WklLc184aTRYTDFNcTNlRzNpVm1zS1pPbTBkMUJFRTVkaUFWYkg5NVFSVFViVzJoVWFLNTBORGQ1YkRNMkp5OFJyOWk0SzNSSzNScG1hUFlJMVBoVFl0cnMySlpJdjdaR084UGRtR2ZYYU1qbmR5ZHNQTDZ5WXVlSl9ndnN4VzFiX1NJQlJVbGJm0gGmAUFVX3lxTE50WExSTkZHRXlvcVI4VmV4RFdnWXV3cVJXYU9yeHg5d2tCUFRwWmxvbnRQZWJxaHMwWjlvdHk3OUdHdUFraC1TYXozMnB6Z1FHNHBHX3Z4YnIyUF9IcVNHU0NHXzByUFRzMnN6VFRlY0N5UjZycjdYQmNXX1JCaTJzZFFmNFpTVzRlX1RXbTNuckN6bGdtRDlHTGs3WjB5VmNaUXdRVXc?oc=5",
+      "title": "CM urges Centre to sanction multi-modal logistics park in Telangana",
+      "domain": "The Siasat Daily",
+      "date": "2026-12-24T12:22:50.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTd6RTllWXhvYzRqVFNxSUJvMjJhOHBTQmQ1NnBnVVR4Yjl4Y242T1p5TXljMDJDMVE4UXBpWl94Y1JSelZqRmVoZ1R4c0hhNUZ5c0ozY3dXdkhvUEV0M3E4bThjTmhuZzgyeVdqSm1aWnVJdUhFUnpUcmk1WHZVLTV5aEhnQ1FmX1JvM0o2dGthRXlHd1VYSHJtN0U3YW9Pd1JaSGstTEdzT0RZSE9jcHFmd3plaEk?oc=5",
+      "title": "Centre Clears Rs 10,287 Cr Six-Lane Hyderabad-Vijayawada Highway Project",
+      "domain": "BW Businessworld",
+      "date": "2026-12-24T12:05:25.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdEVmWjViSlJSMjVoUjZwUlI4Wll2MUdTeDFxR0hlVFpaVWN4elREVEpMN1FhakNMMzlRYUZUaXZlT2JabWZLQjlSaFQxYXZmYXRIWFV3OUY2T04zZGlsRC1aSG9qbGVVcm9RYnVESC05eFp6OWViUVl2cmlPQ3JtVEtNZUstR3RDZ1BmbHlqU1BoQTZqZ0UyX2dzUUZaa1M3WXNiT1dIV2E2T09ITlE?oc=5",
+      "title": "Mastermind arrested in Rs 1.50 crore cheap gold fraud in Hyderabad; Rs 1.16 crore recovered",
+      "domain": "The 420.in",
+      "date": "2026-12-24T12:02:36.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOalB4bV9hdmxTQWxCN0dEUHR4Snd3Q3ZjbE5sRzlQS0tXQnNJSUpJRnNXMlNLeWRqYWF3YW9ULTFJRjU3S3lNek9jQWE4M3p0WVZndms1dUpRaG9vSkNrMTVwVWtXbXFNTV9zVWY0d2FpcFJXeWxoV3RETUFZazliSFBvWFdYb3JYd2tHbGdsc19pZFM3WEg1cmE4Rk9Nd20zWXF3ODNLRVhwZ3lKenFMQUlCR3NObFJodk9nZjZhek5tU3JRQmI5OS1ZMVpQb0ROQzhiNllZUFJ5RUlVNHJqM0JLQkhqMExt0gHuAUFVX3lxTE9HMjJyMjY3LUx1RnotMlcwbkl6WW9hWkc0eTZtX0o4MEVJYWl5MDQybm8zV2ZOU0lURWdkdURJVnNUTTZRSTlyX1J0ZV84akpMUVJCR0lYMC1kUUJZd0R6UnBNMEd3QnVkeGZ6ZG9CLXVRcW5FX1NCdjAzNlBEU0NLQVJVa1B0WjZrNTRidzdTdjFFUEhmN0x1c2JEWlRMZDFKRDFLZlItcjFVaFVaMGlmSFdib1ZfQ0gwZ2dnUURvbHY5TTFBU1hiSVU1LUUzZVpncXpZdW1zb1ExcC1nSkwxV1ZGUmNBLW9mdFlzbEE?oc=5",
+      "title": "Christmas Long Weekend: Budget-Friendly Three-Day Trips From Hyderabad, Visakhapatnam And Vijayawada",
+      "domain": "The Hans India",
+      "date": "2026-12-24T11:57:56.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VX3otamxxWnpmWnRmaXIteFBFbWtoY0tDZF9oNGtFdjMxZERvTktXSVhoeHpmTnlvcHJaSHZWdlBpTERYNGZHb29lV3g3UmpFVkFjOEhqR2szQk1hZUo4TDJRajROSEwzWldUZUd1LWF5R0cwQXFjODZR?oc=5",
+      "title": "India approves $1.1 billion plan to widen Hyderabad to Vijayawada highway",
+      "domain": "PRESS Insider",
+      "date": "2026-12-24T11:48:16.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPanpZYTFZN3prMDdFNjFiUXd5TWppdV95QVM4TFhHV096ZUpXZnBDbmZEekdOWHMwY0g2SzZWQ1M5bGliSVVoRVJWWlM3NFVSTUpFNlY2THFFYmxuYi13UWEtWEhkZjBSVmFUM2tGQVZqcF9XTWtXbFdFYVlNc0tNbm5NWm9BdDZzM1pxWlFIMmd6cDM4TDMtMHBTendHZzllM2tXUW9vaG1MXy1RTUM3TmlTYVJ5T19QQ3hrNjFTQzBETTZEUEhlbjhzbjlZeDFtVm93YkxsUklVdDhvTUxJbEItRTJEZFo0R1kzUjhOMzFzT25MMjh1RGJR0gH_AUFVX3lxTE1xZ19xbl80dE5VU3E0UXJ3Zi1keUd6bXZsbjhES05meVdkLTRZN0RrOFdPdmdCb0RMdE43ell3eEZ0ZFFuQTczMmZxYTdneDg3bEVfZ0dyTVVaWUd4d3RycU9OTk9KRzlkbWVqZmFial9tZmVISEhlQTI1Wi1zRkpJSE1qWWhsd1pnVlRLU0tjb2RzRkk3MmNTWC11NTN5Uk5HMTZJNWFnNDcxWDdTeG9wZXpacFN4RDJWTjNIUUg1VjJpSXVqd0x2VFhNODd5VFRqSGJNYUEwaEZNX2pUSHllR0REQ2lIRFctTHhmQkJfb3pmRkphWkxteVBnNjdBdw?oc=5",
+      "title": "Rs 3.25L crore Rafale deal of India nears finalisation, Hyderabad to host indigenous manufacturing unit: Report",
+      "domain": "Organiser",
+      "date": "2026-12-24T11:34:48.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU0NKalBBVUZiRW1GYnNGR2RidzJoOFI0Rm9CbFFkMnFvSHJIenlnRnRYVjlicnNPWmRkcW9HWFVGTUU1ZTZxV2tHQ05ZbHZxNXZMN0RaTEtIYVU0T1Jad0U0NHhaSmxqUUtVVXBZQ2JQcFJRWS1ZSldaZUJGUWdtSWVSUVZkdEVnMHlMMGVuSmJCZTdDZGYzaDNPMU1NWEt3R254R0p0Szhib3B5U2hWUWdwX0ljcFdDWDZwM0NZTDcyT0F1T2J4ZzZ5VGFzeEs0dnhF0gHYAUFVX3lxTE1NcUFhSTRyZ05YMGxRMkZ1dHpRTmltVzhxbFRYMjNxeEU1eWpqbGF5MlZZV1pyRHdQdzFxcGNIR2VrX21HbGxyOGJzNXRJNmVLSm9qN0lRR0hSVnNWU2FqR1U2dE5QNFVvSlNkOEJjSHZ5MXVIQ3VicDlQTzVYNFBQVkpiNmlzc1RDem1WYmhxbEdWQ3lJY3hsbGNscFUtVTFVeEh4dVVqUjR2Tkl4NmlmYTV4UlRlLTdNN21jWHRta0tRNkEzY2lCeDQ2SUV3eENVY0J3T1dPMg?oc=5",
+      "title": "Modi Cabinet Clears Two Railway Projects In Odisha, Six-Laning Of Hyderabad-Vijayawada Highway",
+      "domain": "ABP Live English",
+      "date": "2026-12-24T11:20:58.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMmlkYVlGd3I3d1FLc3FxVW1lRndzZU1rYzBJc29ncEp6b1NqRDFsdHBYc3VxVFpUdXNKSzJGZmRKUDlNLXMwdzhrMW4tY0hLbDV5WTNncEVFVmU0Z2tkSGFYbFgyZWVWa09PYlVhQy0tQjUtMkd5NkZFRHNLVWFPeXRUMTZKOGhuMDVIMDIxcWJXWlk2aU9JU0ZDU080UlBtZjFLRGtJQnUzcUdPWFZRRWRWZjRkUVgyT3BlSk9nUXkyeUllM00teXdvbFhmalF1al9OR005VVR0SVdVMmJPUDJjekzSAeoBQVVfeXFMUGRIVW55NkxSajNiMVQwWVp0QlAxZUlTdm00T1QzeTJvaUt1U3FQWFBIRl9Ha3k5bDdRdXFFcEVUcW9iaVNMRDVFVWVqRjQtUGxyWDZBYkdRdlVjVzBIZFMyaWNTekZxTUpsdktTczhEQmxmWGdRQjBueEp5UFhnNENlT29TNmoyMzBtanNWMFE1WEJtMVhjaHFSbEd1NUtvNk5wOUIzR2wtRk1FN29CdkRlM1prM2JDYmtvajFCZ1V2VE1zci1hTkVjQmVXSlFJd2JjajA2R3p4VUw5T1NHOFRjRlBmVFNkRXFn?oc=5",
+      "title": "Centre approves ₹10,287 crore project to widen Hyderabad-Vijayawada stretch of NH-65 to six lanes",
+      "domain": "CNBC TV18",
+      "date": "2026-12-24T11:19:41.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVTdDakFMYVBDblA4Q1ZjMnhYQ29RVmZWODNMZm55YmxtcXhZSkVDS3BZVWVYWFV1anc0RGoyWlhVMV9nTmwwVm9yaGdyRE1DWUVJY1BxcDBWN2xKVlpONDZUQklCb1lmMlNJTGdYY2NTQ3pvY2NzLVpZQjctZnNOT0FrazhaOXlvTmZfTWR6YjNkMFY2YzFXanhhNElNR2pvdGd0ZXFCdk1DQXJuZnAyWHVreEZnZklOTFotNDhaVjZjOWkwbXZGeFhxcmhiTGU5TzgxS21kUEd3cVdWMjMxUnNVcEdBVVpSQ285U08zT1FTZFhPZFHSAfsBQVVfeXFMTWxNS2VFUHBId1hsTE9MRkd3ZXFXTzV5ZmJRQVhZclVESnRpbUtZNWhpVGItYjhTQW5sdnlidG5fbUZDQnQtN3Z0Z0NMZ1hjS1NwTUVEeFJhOFFJZlVEeW85VXpSRjB5azc0S3BiU1hzR1E3MWRsRElzLXFOMFNVdG5mS3NZUDlGbmVEWEtaN2IzeGhKU0t3MnV0eEN4RkRVQUJMNnVTQy1QX1hhY1l5Y1hod2g1cmN3RW9ZRFJZVVFKbWQ1b2JKT1dBN0FPNGRiam5xSkxwUTA4c180M1ZDTFU4YjlpaFA5emhfenVTX3lvcG5adEV4SmpfdzQ?oc=5",
+      "title": "Cabinet 6-laning of Hyderabad-Vijayawada highway, Rs 11,220 crore rail projects",
+      "domain": "The Times of India",
+      "date": "2026-12-24T11:19:00.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY0JsNGZNaGVLdE4xRG9RYVJ1eDNpZWY0bWZKamROYTY2VWhTcVNnNFJwOUF1X3p5aWRXSkJmNi1sNl82cWNyV0xKOWgtbDFVTlZjV3VDcGlWYXduVFNLc3d4d19iV19RNzRyNUlZLVM4YjRQRlZQZ05uM3R6eWdZVjNwajd4MGlDdTZQMkFFQXRzVWpSZC1jRTl0c3ViblB2TkHSAacBQVVfeXFMTXVfYlBwOXAwenR4NXllTk0xaWtidXMwM1VhbjJIcmd0LV9WZnhKTUZUajdSakNEYThEVGVPdHRUMFZUcXhoRTZwUW9sSFozUVBNM1FENGx5YmhxVHgxek5rMFU3NWpJZFhUcEhPTHZYYzlLUTEtZ3ZKV2ZISDZtemJGd2RGdE9oblBkWUhUd2dFVmtWNlVZSUxDMGRfMHhSMXJsVXZMS00?oc=5",
+      "title": "Centre nods for widening of Hyderabad-Vijayawada NH65",
+      "domain": "The Hans India",
+      "date": "2026-12-24T11:02:10.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOFBnQ0IzYTRDVnhNOGtCZWVBTmRiREQ5bFZHTG5zbnF4M2xwamJUSmVIeGVSZWQ5MzFkVG03Nmd4eEdYSDlIRjRKbWR0R3VOdk9OajBjb1h4OW5tWkdZLU94YzM1bFpOaGdaZHVmdkVHd1VrV3lTUFlYaXlTWGp4aDJyYks3UUh2UEp3bVRnMV9tTmdvQVEwRWhDem1DMXJYY0Z4cldXb2dsZzhuNVJSZ2N2ZXAwU1lDTFZ0akk4T2htUWh0NWF3cHlQSTdMYURfYUZ3TkRIby1sSENLbmZvNVR3MElaLUpUSHRobDRLczZKZ9IB_wFBVV95cUxNNWVIS0IzTEtFWjRZZ3JLeHhqUFM3ZkJycmpmRXVLelExMWxaQXN4S0NPcG5qZ0VSYUtqSGEwSG1wT21ZbmkzMlZwNFY4MjRZZXhRdEQ1WVAwNEhjenIwcUVUWVB4OE9WSjlSdEtPS1VGa1ZoRmUxanBESk1YRFUwbWdFMmtsZ29ZRmxOYk5vUVJENkMwSjBfUWt1ZU9nQm80bl85THFXVC1zUGk1OVhxdnA2RXRxQkRKQldIdFRjbFhyRlozR21vYThjZ0pBMWN6bFNXTU5oZTY0cjB0Nm5TdUZ5RF9nZmY1QUFjVU9xNkk5eU1Fc0lMa24tZl9na3c?oc=5",
+      "title": "Congress takes on Gujarat’s Vibrant Summit claims, seeks White Paper on two decades of investment MoUs",
+      "domain": "The New Indian Express",
+      "date": "2026-12-24T10:58:28.000Z",
+      "image": null,
+      "states": [
+        "gujarat"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRHVZaUF2TEZuRXlTUXF4VU9KaEl3NUpqYndpNk5iU2N1MEpMOFJtMXQ2TFVadk9sMHZ5QkZhTUpXQ0U0VVlwUWZjaVA1enZ1VTM4QnVtZHRsQV9JMk0yUUpQeTNraFZVYUlxOGRVaFVGZXFmN3c2RERRYnlJT1RFb191Ym4zXzdBNXBZWndzQXQxdWIwVEJzZ3N1T2tQZmFQMHpYclFZa1FaZG9vYzBHclNDaHU3RWI2bjlJMDV0eGN2REFFV2k1NC1lUQ?oc=5",
+      "title": "Cabinet approves Rs 11,220 crore railway projects in Odisha, 6-laning of Hyderabad-Vijayawada NH-65",
+      "domain": "Open Magazine",
+      "date": "2026-12-24T10:55:13.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUpBenNSQWFRRXhGamp3anRzU3RJUnJGakJwcXJkalVZZGctc0Vlam8zTE91TWEwWnJ6MkZaMjh5am1KcG5XQ003OXhqQ3Q4d1NSWlVkUHAxb1BrcVE4Z1dZc1dGMkpCTzloUFBIbXZpMll1RTRDcEFhalFsN0hXOVczS2tpM1I4TFB0UmQ2VzVUUDhTRkF6Y0dGY2VBSXZkdFpqZnpMVQ?oc=5",
+      "title": "Telangana weighs extending full road-tax relief for electric vehicles",
+      "domain": "NYOOOZ",
+      "date": "2026-12-24T10:50:54.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUpaRkZNMGJTWHBwZmJBOVBSYlpCVWU5S2l4U2U5eGNJUHdXUldtdFpadHRJd2JiV2ZrXzZpcDFGR05rc2pOWGZPNVRJZHlFajZERDNZbjl2UFFvc253ZUhGOUxISlZKTHNyamVPaWZWRmgxbE5RX09iZU9VMUFqbHhQdTRSM3lBUVYzZGdCVW1ndzdMelRKT3p6RG1TNTVwS0RERDUwZjJsZ3c3N2hv0gG0AUFVX3lxTE16RDJLZVlzb0x5emJGT2RTc1dkMjQtOGlvTnhZbTRFM0E5eWx1eHVvV2ZqazZDOTdwdDcxMk5IT1QzNHBQTmVraTd5RUZ1RmpZQ19ZU3pORkl2eWwzdUxDT2QtVWp2a3NnNkhCeTZYRFpzTkN4ZlZQTDVLcXJpSDQyWXFWMTlDM05SWHNpd0lrUDRVVmpaZ3VLSDZDQnF6N1FQaXpLNTZtcXMzTFBKcTlycXJjbw?oc=5",
+      "title": "Arttech to Invest ₹450 Cr in Gurugram Senior Living Project",
+      "domain": "Rediff Money",
+      "date": "2026-12-24T10:49:17.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTkJsc1NTa3R0VGdmZklGaUlPSl9mN3dhZllXUGxXT2pvem1IdnNHVy1VWHNDcERuMFpkTjU3c3dFNWxreU8zVGxsODMyQnNIeUZfakN4d0N1VC1Ndjd6dGcxcEpXbklodzlSOWhxcFZDZnZpcGJJd3pXU0hoaHlnT2ZVQVlUWnlJckcyNXhSNXpoLTY0a250LXo0MUlVOFhHdE1LbmYwOUxuaFNZbUNNeDJUNGJYZTI3TkJ5Rm9mdEVBaXF0SVpoamRXWTlvdnZnallGTE1FbVlfd1p3Q1ZReFAxd0JwaEhYYUpjV1ZmdmJwSkNB0gH6AUFVX3lxTE1QaGhUZXQtUmg2cC03ZmVsbE0zcjBlODZHd0RuZWhhRzFZN0hod2tlcXhRRzdDQmljVlZaTmkxblpyUzJKOGpLVjhkaWdvbV9nTGV1NUxKbWpGQl9qcERmNTdQRmFzZk8wbXJ4c25yc2lKd29vT2RsWS01R3dtWE9FTzF6ZEVkWTMtVXM4YVVuWHpRem95MFRwVUZGU05wb2pJaTlqaFlRQkkycEZzdGJNV2hkTWlVMm0zT3IwNHRwSkVCeUFkSk9zUzNSd2FtbGV1SWc0UUliRFdJa1BJRjRSNkNKdnUtTzEyU0VmNXVpOEpTYl92TFF2RHc?oc=5",
+      "title": "Cabinet approves major railway projects worth Rs 11,220 cr in Odisha, 6-laning of Hyderabad-Vijayawada NH-65",
+      "domain": "Devdiscourse",
+      "date": "2026-12-24T10:48:55.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQk9RY08xSWZ4Q05HZ2hOWkY2bUp0dHpNNW5EalJib2p4S1dlR2VnRkNHQVNjaGJOT0dJcVBtcDZ1RkxIVkdiWW5DWHc3OF9ua2RIWEJBSmJtc1c5aVIyeE9NTGJ0VF85OEZHbmhuSmdsd1ZOQkNjYnpxY3MyM0dLalM0S2Z2bGo1bFEtdUEyejZkS19JemtWZmI1V3hQRnZtRHBkUmRUQ0gxX0l1MUFVWlhiYlNFNExLV0FtcU9qRHZGdnV2dk5TTXI4azhaNm56bVo2a3FQQdIB3AFBVV95cUxPdVdBSThMWlRJYUpNMGpPcmtKbVFJQXJGbjNfUWxQaDNGUExfbUZ4S1loU3ZNOEZOTUU1OVRKd28xU3gzS2VJR1AxeWpkTHMzU0xFaDEybWE3eC1rRVRnZUtMMTNSbHBtTkI1U3p1WW9yMlk4dkxacWFqUkFPVUxzcGt1LUk4czdscHFIOUtUdEdpbXhVajFneHMxNElhaFpKM3hBVWhVV0pSVU4tSXUxdE1fQ21fdktzNS0tdXVRc2Jfal9oZnRxb004anZ2UnExa25zZFdsRS0teUZR?oc=5",
+      "title": "Cabinet okays 6-laning of Hyderabad-Vijayawada section of NH-65 at total outlay of Rs 10,287 cr",
+      "domain": "The Hans India",
+      "date": "2026-12-24T10:47:21.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qdlVXaGRiNkZJTWh1NGs3ZGNVVWs5Vi1feGxHNGgzNno3cFotUlJsRktlVEYzMlNFVTFDR1drcG9wcGJqZnhBdFVOUkFMUkNfMFBlYy1pbGczX1d5cFVYMEQyMG1rYmg1YnpKd3BFTVJZbVNZNC1kcEZqOHpiQQ?oc=5",
+      "title": "Hyderabad-Vijayawada Highway Gets Six-Lane Approval",
+      "domain": "INDToday",
+      "date": "2026-12-24T10:43:08.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRWc5MnpfQUxNeHVhbzFkcWkzZjZBT09jdmhSLTZ1WFNDQ09WSFhjbmlZdllmTmx2bjlvb0pPZDc0SDZ1dmVYbE5CLWRhMjU4RUoyaHdoVjlnS19aeXFNelNiRmpVU05ZZVJjcUZRVWdnV2sxQ1dRYUtOSk1BOC1UU3VLdnB2WFB1aWh6U0t6MjlYMmNWVnN3TkRDQ0czSWNuQUhySmJzRU5FNm1aaWt2ZXNsZVNKblNJcDVLR0pMM1hFOVdvTUo2Z0xn0gHGAUFVX3lxTE9kNzJHSjVzVnZYNi1VZDQyYzktak9SMXQ1M2pRUFdzb0JHaHFpTDh4V0xFODNNWjNlLUw4OVhYaFVmaHFDNE1kNVhydV9yNUtUdEE5UzQ0NmdKaXp3dGZ4MlJjLXF1eDY5NnpwYzFJdm1xR0xDSG00OEpNazRwdHhXVVU3UmlzWklRWDFXRzlnbGFfZDE3YlRHemVhTl9lMGFraTE3M2xtc3dUV2hXRk1hSmNaMl9semFiTi1CZFFJNVU1REtyUQ?oc=5",
+      "title": "Covid-19 cases and fatalities doubled in Sept in Haryana",
+      "domain": "ET HealthWorld",
+      "date": "2026-12-24T10:30:12.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeV9ZSkYtMjZ6TEFoX3hGMFY0c2dEZVNOMDJ6SVFWRS0xcXQyQTlLUkJYbFRGcFNvUUFnc3Z0dEstemJjXzUtRHVKSjZjQjQ2VVZHMGFvaVlTZjFSMGNIV29iem5nMHRRak5iaURkLUN6MlR4RjJ1TGlTZGNPbnN1QTFFQ3gxYkRFeGtqOXdkY1dDUDg?oc=5",
+      "title": "Telangana eyes Olympics after Khelo India success",
+      "domain": "Inside The Games",
+      "date": "2026-12-24T10:29:17.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTnpDX3QwZ2NQVTYzeVBOV2x3bTNwM2xxUlVVUktDbFdVN3lyRVRybjI1MXpkdWJfUFZCajBWV0JpZzl1RFFkV3BCUVpBc09qeWlCdWRxdm00VndwdEg3aWU4ekxTVVNKdGhKZmxtU0xCdjA0RmdUNXc1eWlTdkVXWmxsRnczZHJsVlh1UUYtWGFVUUw3VUhnUWl0YUcxQW9xWlMwWXJkZkJvSWk3U0NDWFdFMA?oc=5",
+      "title": "PM Modi inaugurates Kaynes semiconductor plant in Gujarat, flags push for chip ecosystem",
+      "domain": "DD News",
+      "date": "2026-12-24T10:24:09.000Z",
+      "image": null,
+      "states": [
+        "gujarat"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS2xzaDVfUm1QSDV1ZEVQMDZjRl80Q0VPZGx0X0FBYWlzalo4NHRMbDhEWmJUSndhaFV2LXJaNzY1TG9Ca1BGUGt2YTBhb2kxQ0Q5ZHBfRjBmYXpmNWFpQ196X3R6UDZSTUtGRkRmaXRxN08weFNQVWtZNlo4WnhOVTlzUFJmbk1XLTdOeXc1YjRNVjY5c2prVWhMRXM0QQ?oc=5",
+      "title": "STAAH Hosts Networking Dinner for Hyderabad’s Hotel Community",
+      "domain": "EventFAQs",
+      "date": "2026-12-24T10:22:55.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZGQzY1pkeGlPRVU2eXFmblhlRmJIYnhjbmRNdGpPY2c1TEEta0d5SUVsX0taSDdIdTM1TXVSMnpTa3g3Y1R3djc1WlFvQ3hwQWNYWjJGMjBYTTJXNnZsdUJMVEJFbnpOd1Y5WF9ESmJMUS0tVGltUzctQUJvRVBHLW9zYWdjcldJeVZON2JTaHNNdw?oc=5",
+      "title": "Telangana emerging as hub for AI-driven innovation: IT Minister",
+      "domain": "DD News",
+      "date": "2026-12-24T10:22:01.000Z",
+      "image": null,
+      "states": [
+        "telangana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV29CTzVMbW9yOWhkVUhCTjkyLU82OXQwTHNkTjhGQnFJbWRqeWxHX2F5OUl1TkFqUzZGMkQtUWU1NHUyajRMVHJTalNTa2RhOFJXTjQzLXZHNHB1dmc4R1pVd3pkMGtUMXF1eG5nRzlfNnZheGkwSXFrcnhhdkwyYUlNUzZNdTcxMzJUUnp4QnRjTnljcTZWbmhrdExjQmVyUEo0N1ZVM0ZpOU04eE43b2hoTHd3bHRXMFhBNmlQcTBWQQ?oc=5",
+      "title": "Hindalco Industries Signs Agreement With Gujarat Government For Copper Smelter And Recycling Plant",
+      "domain": "Sahi",
+      "date": "2026-12-24T10:20:30.000Z",
+      "image": null,
+      "states": [
+        "gujarat"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSVNwVTRqeEk0MnFUWEFFa195Q3FhUkhaUUpwUWdQdHFyeC1xaHh0QXNEaldHLXh5QmRkbG02LXlvNTZXd0tTZWJZMVE3WEx2bGpaNEVZOUR4aXdMeG1nVWpsMjFZOTBHTXVWZ0NmeHJ1QVNYUDhBaVVGUS1jX2QtaA?oc=5",
+      "title": "Dexter Energy Signs 20-Year PPA with Toyota Boshoku Device India Ltd. for 500 kW Solar Project in Haryana",
+      "domain": "SugerMint",
+      "date": "2026-12-24T09:56:41.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUpXSFE1T3loRkxjc3pfR2RKcnJZZzFtbHJDX3FDTDE3bEVETGdnaDEtLVdsTFVkZzlHQUJLcndMVXBoc1dUZkZGa0dVdi1wTHFpQmxveUUxVzRkX3JXTk56SXNUNFpHTTFKd0hDN0M3OXlkMWo5bkw0NW84U0o2d1VJdzZoYVBORm1KTFh0dFJQNUtzSnZLcERNMmJFNkJW?oc=5",
+      "title": "Haryana Board of School Education D.El.Ed Result 2026 Out - Check Result Online @ bseh.org.in",
+      "domain": "FreeJobAlert.Com",
+      "date": "2026-12-24T07:48:38.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPemktZkhlWnpRUGgyOFFjZWc4eFFUTWExSHFiSjhYRWZqM2NSM2xaOGloVGxTcWxIVlBXY1g0NDg2Vkk2UTlKZlZEblRGemgwTFFYR0hpdnhjYmhuR2F1WUxJNnZkc21BMGpMbm9MQmxRbkY4RGxsVm9NWGU3QmlOOHFrLUVmbWlNWjNSejNDSHpSVk5lS0JhS3B4T2IxcjVFaEk4N01ReE1qNU03MXRwajV6VDNxSFdKaldNY3hpX1VENkVDdGdORkdUM2p1Y0c10gHQAUFVX3lxTE96aS1mSGVaelFQaDI4UWNlZzh4UVRNYTFIcWJKOFhFZmozY1IzbFo4aWhUbFNxbEhWUFdjWDQ0ODZWSTZROUpmVkRuVEZ6aDBMUVhHSGl2eGNiaG5HYXVZTEk2dmRzbUEwakxub0xCbFFuRjhEbGxWb01YZTdCaU44cWstRWZtaU1aM1J6M0NIelJWTmVLQmFLcHhPYjFyNUVoSTg3TVF4TWo1TTcxdHBqNXpUM3FIV0pqV01jeGlfVUQ2RUN0Z05GR1QzanVjRzU?oc=5",
+      "title": "Haryana charts Rs 4,845 crore police infrastructure revamp; 10,000 new houses planned by 2030-31",
+      "domain": "5 Dariya News",
+      "date": "2026-12-24T07:44:33.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZW95QWQ0WjE4bG1PeGhXX2JKOTN3dWU3T2NCd1BSREtaWnJTVHJjTm9MN2U0aWU0WkRkVVBlSWhRbExuZUhaX2p4Q0Zxd0UwYmZXUDhLWXdfWXNKVTIyRndWOE4yYzAyX0ZVdEtaUXFibWI4a2d6T0lEX1NKRE9xLXRsRkp2anNzRll3ZGZtRHROX2VpZUNZYmc3ZzBNcWlWem9EYjVuX3NROWVadWhfMFFya3lUQjludlZReEJSWHFzbHNaUHRzallQb0JWS1hzME02aHA0WV9HLUFSdlVV0gHkAUFVX3lxTE5WSGpmOU5UYU5DX2RxUzRkZUFNUkMxVnhFcmNPeHhPdXk1MnROcHIwa01KSzhScTFmNW5CRkhJSW9xSjNJLTRvY3Jla1M2T0RyM1czdUpKbE1oZmFEeEpHYkVleUk3andZLWota2h5cHA2UDFpN3BzWDM1eW9HZTlaS2ZneXpldXBkVzRibjVuRlB3MnRqYm5FaVNNYlBGYTY0Z2tWVDdqdGk5bXR6UUJOSWg5VkgwQnJFeGVZZ2tDNFdxSWhEaHMyUDlsdnZZSy1nTGlpSWFKS2FNUWEwRmMzbjNwTQ?oc=5",
+      "title": "Fujiyama Power Systems commissions 0.5 GWh tubular battery plant in Uttar Pradesh",
+      "domain": "ET EnergyWorld",
+      "date": "2026-12-24T07:24:53.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQejN6azhUakpPTGJEUUNIWFB4VEtIdzdlTlhCcTVKbFRic05wQUVldkxMdDZkZE1kb2FsUXBaZ19tRFlLS1h1M3JBNkw4Wm9rZ3lQb2xRY0RRMHhGZ1ZmRUpOY0hPMUVJZW9NTjdVMVJVWWdPbk8wcl9ZbXIyYlJ0Q1Y0QXppM3dnWXFSWFFNa1g5a1ZsVHh1T0JCdUpZN2pONVpFaHhmbGF2QkgtNWhfLWNMQlE1QWR1WHY4YWdFTllBX2RTYlHSAfwBQVVfeXFMT1p4UUl3dmRjVThDWUlENlVmaXI5b2Z5RF9kSXJKemprdUlyWTU0eDdOdlVhcjljV2pibWtWWXRQWlFjZXVKSUhOREppSldJYVJnLTBLX21UVWlnU09mLWNNTzhUcG1SWTYyX0VUc04za0NSbEJXbEtXZ045R2FCdFA4eTU5ZjUyXzlPNFVtMkg1STdVNEVWN3I5eVh2V3p1a2k0OXdlb1FuclNkUHgxd0xjNEhXb25vVUNoZ1RFVTREejh6elR1ZnJFdzEtMkc1TFNXUm1UNVZVRzlCMTNlSWlVQk1nTy0ySkx3d0dMcGgxVXlwRDk4c0ZMckxv?oc=5",
+      "title": "Haryana’s Education Budget to Reflect Aspirations of Students, Experience of Teachers and Expectations of Parents: Nayab Singh Saini",
+      "domain": "5 Dariya News",
+      "date": "2026-12-24T07:21:20.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdTZib2l5LUpsUnJuQXJTTTJhRU5YVFlpaU5vVnViNEZpOFp1THoyMWdKNGpYdjhNRTZaQVFMRXE1SDJ4VWNvMWkxQTZGa1V2Q1hBckhLa3RPd3dRdU5FU29HeFlfaUNTTXhaQkhSbnZmcHhDU0NMWFgteXd6NjVENkZvYmlmQ0NhZUJnZnhDY3QzbjlnQVl1VGVFVmh0TmEzWUNuUzVVM2JXRHNKZTVOOFBCWlpaOGtNQzFPaVpuQ2FKM25fcjRKd29ZN3NyMTVGcUNlTNIB2gFBVV95cUxNVF8wMTNha1dvWllqZ0ZGS1JabGRra1g0SEpYS194U1k1R2JGNmhYUV9SSlZWX3RKWGFFVkNFa2Z4OEdCSUFHX3RPODNuLTFveXpWbWdKUGhaLTd1cTJObWpMOTZEM1RmY2tlLUE0OWh6UGtVR0pCTk5YWUxXT0tpVTBocWk5ZlVzQU1uX0tyZTNVQTg2bkVGWXR6WmNrSGQ4dkozNzJSRW0za0gzaWRyanBYUDJRVHZZcXJWaGJaTk5XMk50Wl9rNXZuNDhaamhfUVhaSklJQ2JyQQ?oc=5",
+      "title": "From Uttar Pradesh to Haryana: How North India helps the world celebrate Christmas",
+      "domain": "Moneycontrol.com",
+      "date": "2026-12-24T07:13:41.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMXVEbFh6dHM3UEh2NkViaUIwRTRkcFhTc0czTnVGNlRMRldWbDR1dXBTaVlvQmdEd3dJb0FjNUhfMUlTZ1dXS0dFZ3pMYXhva0RURXhQYnNCWEVLdUVBNjh2dUxkdDd3QWVHUGJrcUJKOUZneFdyRTZXTWtRQlFXVm9vYlZIbGRRWkpialF0RUlMVEQzNWZCUlFZbFpZeW95S3B6blZDZnBLNWk1QjU0aWQtOHJqWnpmbDRFeVdnT1JJOGlOa01HUS1zOElLTFBfczY0ck96dm13VVdJazVkVlpQNENIWUowaTlDb1UybmdMa3g2VTJJTTV3?oc=5",
+      "title": "KCC Buildcon receives LoAs for Packages C-6A, C-5A under Haryana (Palwal-Sonipat) Orbital Rail Corridor Project in Haryana",
+      "domain": "Indian Infrastructure Magazine",
+      "date": "2026-12-24T06:33:34.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX1B4bVR1bFpLSVlydlN2Z01QZWw1OWcyRlVpc3VocUdtZjhHNC0tNTN6OHNZdHU5LS1jY08xUlU4Y1htU1ZFdGNNZGxjV2hQMjRKSm1aQndUY2lEMzczSmhncXVUdzRSczdqbU1QV2Q5YWhFbW5jdlNkX2ItVW4tZ013?oc=5",
+      "title": "Haryana Invites Student Inputs for Budget",
+      "domain": "www.thereportingtimes.com",
+      "date": "2026-12-24T05:36:04.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONDdwbVMwcHo3TGdCemhVckV1TUlYa0NhcU0wdjMtYjlBZWZFSE1zU0NYQkZyb19fNXhGM1dhdVJPNlRTaXZlczQtLXZoRHgtNERTUm5BTExpXzdfYm1wYkV4YnVKTm5PLU5LR3NEZjJXanFuQzQtWDZrN0RUOGRwN0FJTHNHSmJkdnVmZDJnT3dwT3R0SmlYY1pBdjlzMlFnT1VHNklETmY4TkExOUpvb3F4cWJQbnA0R0piZVZVSlJZaUM3RFdId002RTFwblJMU3A1RHAybHd1NkpJcGZpWWxkYzJsRzJ5a3lN0gHwAUFVX3lxTFBobzBkQk5KVm1aZ0Vzd0dWQVVLZ2dISmVsWjNJa2FUT0EzcHYyZ0c3N3lEdndXaVl2Y3lpZEprRlRVdVRvUnRtWnJBVndIaG1Lb0NsZDlCRWpuZ0E0ZlZQMV9xSFFjSjVxbjYtTnlic0Z5VjBxWVJJZWJZR2h5VnA1TFU0LTZfM1FveWhRZGlNMFNvX3VSS0FIRnZXS2NMdTFGTUdyWkh0alJ2UUIyemh5MUtxd2pWVDZWNmxxcGsxX3VEbEFBZk1tanFsN19NN0UxU2FncUVYaWNvNktKRnVQQmphSS1NaW95NHM1bmNSUw?oc=5",
+      "title": "ElectricPe launches five electric scooters in India, targets budget buyers with ₹40,000 starting price",
+      "domain": "Livemint",
+      "date": "2026-12-24T05:32:19.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOd19FR2ZfVWw0cFcxbjQ1LWZSUlkwbjJlMW1ZOU92T1FndlJhWHJIMkl5OFI4cE5uRjhuc3RjLXdDSzhLS1pxUXRPb0VBU19ubmRKbUtRT19scnowYkJFTkJZaUFRNGkyNGhndEdtY1p0UHFINkJKZlZ1ek5jQjBoNUFmRVNOREkyc3VWbFpybTA3QW5nY1cwZ0xuWHh4WlJKTWRaQWhGelYzYnQtSVZZNmF1Xzc1MEwzMi1uMDV2MTFqMzdtRzROcVJQenUtSlhQX2MwdHFSdUppdFZZTGJYcVVnQ0NfenVuTkplamlDLVhHZ0QzbHpvM1A0Q01iRHRhOFhEZldOazlMQ0Y3US1UcWNEem14Ql9WbVhTZ3QyMm4wRGxaMVVySHdlYXN2by1IY1FBWHpVXzhSLVlqbnRyc2hZd1hKaTJuMDY0RmhwS0ZzRWZtZ0hySkUzeTEtUjBHWTM3ZmlxSVV4M1J3Rm1ocUhCQVpfMTlDNEhTWkhXcjk2YzA3Rmstb1J6MnFXa1JCZXBqMVoxcE5Od9IBmgNBVV95cUxOd19FR2ZfVWw0cFcxbjQ1LWZSUlkwbjJlMW1ZOU92T1FndlJhWHJIMkl5OFI4cE5uRjhuc3RjLXdDSzhLS1pxUXRPb0VBU19ubmRKbUtRT19scnowYkJFTkJZaUFRNGkyNGhndEdtY1p0UHFINkJKZlZ1ek5jQjBoNUFmRVNOREkyc3VWbFpybTA3QW5nY1cwZ0xuWHh4WlJKTWRaQWhGelYzYnQtSVZZNmF1Xzc1MEwzMi1uMDV2MTFqMzdtRzROcVJQenUtSlhQX2MwdHFSdUppdFZZTGJYcVVnQ0NfenVuTkplamlDLVhHZ0QzbHpvM1A0Q01iRHRhOFhEZldOazlMQ0Y3US1UcWNEem14Ql9WbVhTZ3QyMm4wRGxaMVVySHdlYXN2by1IY1FBWHpVXzhSLVlqbnRyc2hZd1hKaTJuMDY0RmhwS0ZzRWZtZ0hySkUzeTEtUjBHWTM3ZmlxSVV4M1J3Rm1ocUhCQVpfMTlDNEhTWkhXcjk2YzA3Rmstb1J6MnFXa1JCZXBqMVoxcE5Odw?oc=5",
+      "title": "In 2018, Haryana man's 2018-model Swaraj 855 FE tractor was stolen near Murthal dhaba; insurer rejected h",
+      "domain": "The Times of India",
+      "date": "2026-12-24T05:06:00.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTmxkMXJ6U0h3YTc2SzN1a1MyaUNmSl9YeEVJYldrSHloNDJVOW9xa1lfRG1CcWUzQ2FxbTdfWGE3bDZOallfNGlZUkg4UUhqVkcyYldDcEpfRG1GX0U2RUFfTXhxSWVWaVA1dTM2WldXdElodmVjZ0RqZzRyY3A3WWlFVm8zenpmWFJ6N2hhTU01NlNTdTA0OXh4aDBwb1BwZnozNg?oc=5",
+      "title": "Saini invites education stakeholders to shape Haryana’s 2027-28 budget",
+      "domain": "NYOOOZ",
+      "date": "2026-12-24T02:32:56.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWkFqTEpEanNOU1BZSk1uZldhZTRRbzQzX3EtV1BPNlhRMkdrZXBnXzNyZ3FuekRJalg2b081QkF0RVp3ZEpWM1A5ajlyUXBrWUpSTGFtV3pZd0lkeEk0WHNFUWhiam9DaVhOZlc5NTNDODkxZkdzaFE1aUZpNmRsRWVyVmppTVlXRzE3ZnVCYWd4Z2RpX1hvN0l6QW5XVjVkVHpJYlhZejBQT01EQUdVTXRDUTk0SDBuZVE?oc=5",
       "title": "Bengaluru Road Works: Rs 6,070 Crore, 2,970 Km, Says GBA",
@@ -36,13 +1185,13 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMGY3NWhKMmtYeFBCMXlTTHhqUmFUTjlLNmFkSkNSLXZGU09Bbm9aMGdxdjFueXAya0xmWEE1bzdTNHR6QW9adnU2a0NxQi1VN2NOb0pHUjVkM3pwN3ZDNDNWMDkxcjlHN0tWWHk2NU1tZ0ZUU2R3aWFqVjdlTFhMX1FCWVU3X3NCVzNmaDI1ZjZ0R3JZcjZhXy1kZmdQSGthSWlPZEV2UVBkM2JjeHRsV1lzQTB5SFQ3bHBVS9IBwgFBVV95cUxOa0hCNGJBVlN2U1lqR1pZdEp2WmRweG9DUkRLQUpoNEZwMWlBZFRUOU9WNUZnbkFhbXRMbFI3TWR0QVJCbWd6eVVTTEFmUXBwbkFCdWozbGNKODMxXzFsZmdLRTlYVEcxYl9FVDRiN09YY0xqRzU5SFhyUlpyVUwwMFBXR19MbGhRYzhKNXBoUUNoWi1ibUU1Q2xwV0RxMFJUMkhXejE3YkZGVHBBOC1ReHdNUXRHRnZicHhVTFFlamxDUQ?oc=5",
-      "title": "IIT Hyderabad hosts international structural engineering convention",
-      "domain": "The Hans India",
-      "date": "2026-12-24T00:43:50.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOODFHckxzNFhtc19nSTcyVWgxNms5ZmF2RUI4bVNLRzY0QmhJU0lhY091RUFTWmpzVHZRbWp3WEZXcmF4WW9YeExBd193VVlfRlJnd1dMcUpNRU9YamkyOVJIVXVjeXdNR2ZPenowNUFoU2tzUGRRekdHX3NHY1kxSC1jQ1VubEdhYXBaV1oySlBCOXJiVFp6bDFvczVLdlRyaWp6ZW9tbjU?oc=5",
+      "title": "Haryana sets February planning and March start for roadworks — Chandigarh",
+      "domain": "NYOOOZ",
+      "date": "2026-12-24T02:05:20.000Z",
       "image": null,
       "states": [
-        "telangana"
+        "haryana"
       ],
       "inTitle": true
     },
@@ -54,6 +1203,17 @@
       "image": null,
       "states": [
         "karnataka"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOVBfTUQ5elhac2JobDg1MVc5cjJvMTRpSk9PNlRzRDVhSDFRT1Fta3ZVU3lOX252UU9KdWpxQTc2LUpqeDBHdnNjRWZQTWRJRHRjcmpKRktlNnNyNk1KSVpHUFJZX0dOczFxLWhPRncwTjNnQVBzQk16WnYtc1FnUFFYRjZxMDVpVUVGZFEtSW01dVI3VmhmQ2YxZXV6TjNCZ3ZnbXdzUG5reXBvcU95N0VoTG9xanljMk9jRjhzbVIzRlo0NUxKV2dobzBGeFNRcDdxem8wcG9MZXNRTjBtUW1tblg1Qjk3SkVpRHhRQdIB9AFBVV95cUxPSGdXOHVNMlFNN3RWTElEQng2MFdoQm9OZFczVlNQTnEtbUhxbGJZM1VjamNfNVowaVdOd0JBd0xwU0JfMGlmQ2owc3VtdDdIRmEyeEx1amFJYXhiTXRheG5XMzNfTFktV3NvWW9ZUGIxQVVFd2kyNExyZFdMSlZVMklEX2JPal9mZ1VlZjZXYU14TTJtOXpZMXkwSVdwdWQwMUZhRm8zbWhydEVFVTZkQjgyR0VTX25rZ3NCbloxWkVWb3A3T2x1NEZKOFJVZ09pUUNoWVJPSGhEQ0JaM0JBTFZhaXJHNC1TUTlUbmlqMzFCQzhU?oc=5",
+      "title": "Haryana govt revives plan for new fire stations, firefighting vehicles for highrises",
+      "domain": "The Times of India",
+      "date": "2026-12-24T00:21:00.000Z",
+      "image": null,
+      "states": [
+        "haryana"
       ],
       "inTitle": true
     },
@@ -124,17 +1284,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10b1V2bTVNYjlzaG1UWFBoRTRJdXhhb21SU2hCclFpRks5ekpBbWhXd3Q5ZjNKc29IcGFFalcya0lvTWtPbDRSRjIzLW11UGREV3d5dDc1bGhXVzdvX0dDNC1aLVZnanRHYkJCVHl2c3Fya3ZMOVNuNUNB?oc=5",
-      "title": "Hyderabad Charity Golf Event Raises Rs 2.25 Crore for Healthcare Projects",
-      "domain": "Urban Acres",
-      "date": "2026-12-23T21:50:48.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOODVuUUlIeTRRWVhNRks3UDFCbXh3akZPU21nTDhNcFIyTFozbTVpVGZEUkNtQVdkMjJWQnM4QTFYaFJGaXNpRy01UVd3Y2J3VjFXVklXS1BFb1NDeHV3YkpOUTVNeEFWTXJlWkd5ZmFVRm1HeXdtQ3dhb0hhU2pPRnJxWm9kaWd4MUpxLWREZXRDQWR4MnVDcU95eHlNcWhob0FuTUNhSW5ub2xnODBJaXBRTHlDUQ?oc=5",
       "title": "Yogi Govt Highlights Over 10 Lakh Jobs, Women’s Welfare and Infrastructure Expansion in Uttar Pradesh",
       "domain": "Indian Masterminds",
@@ -142,17 +1291,6 @@
       "image": null,
       "states": [
         "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdnhzR1dUV3JpT0dSNDlTRjZoaUNJb3FTNjFhb3lZRVBrd1N1TExuWDU0Mm9ZYzd5NWZ3NkdRVjVTLTQzQVUyMkJwZUhyVzdCbzZsZS01Z0pQT01DN01PU2VBT0ZraWNaT1ZPUFh4MktPMVpGZURMY1lDZmJpaUNsekphOFU?oc=5",
-      "title": "Telangana tourism infrastructure gets ₹545.56 crore plan",
-      "domain": "urbanacres.in",
-      "date": "2026-12-23T20:12:01.000Z",
-      "image": null,
-      "states": [
-        "telangana"
       ],
       "inTitle": true
     },
@@ -201,17 +1339,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWRkZfT3RsLTZFQVZ1NUlJcHllbTAzR1lNQnFzanRXRmV1NzM1Zl8zdHZwWDRHSmx1UERFNlhuSURzSFFYWGlWLUxSX3ZzWUZBbk5ZeHZ4VXNBQTZfWUVWMDdlbW9MUElObGNReEtfX2o2c0VpMFFaRw?oc=5",
-      "title": "Silver Rate Today in Hyderabad (23 Dec 2026)",
-      "domain": "Kotak Neo",
-      "date": "2026-12-23T19:17:13.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUVURVJWR1JadHAxelJLZ05URzZwNFRwT01TVHpwNDZoSzZ6UFVwbGdRZTdsVGhPNDRVU1E5dHNURjN6d1NkT1poX3UxX2l3WGNPbk1WTmx2SjhIRmM5eWpYalRiWC0wajR1endfYVhZdVVacHp6WnRuME5UTlUyeFJHT1dFT3BKU1ZBTDBOUXdNcXlZRURKQ01PUjhhNkdMNG5r0gGoAUFVX3lxTFBtdmxOSlFIWk1zWU9KOXBCaGlrSXFzUHV4RVpJNHpPaUNraWhtRGdMTmR6SUVGYTFMSUZZb0EtUkNJMC1BN0NFQTN1TWhWQzJHcHp2XzhlY1dPSS1LaGxiRURlekFCX3FvTENhLTVuOFNDaTIwdWZiV3dqN3VDTldmbEF2NFFreUxiYjlRQlhDSnF6U25Fb0M1dVEyWE16Q2FBdUFPZUhoRQ?oc=5",
       "title": "Haryana seeks student, teacher inputs for education budget",
       "domain": "MillenniumPost",
@@ -219,6 +1346,17 @@
       "image": null,
       "states": [
         "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYVY1UW9kRVlmU3hsRU9vZ0EtNFZuMTBjRVNWb2FyMl9qNTJibG5XOS1laDE3UXk1MmtFRnQ5SHFJUzFSWmZmcTZpOVBfdGRPR1J0cDF3RUg4SUFrV1VsWFlHSUh5VzZwazZ6Q3pCR05DX2lReWpZN044dWRBOFFacFNab2txNUtCcGZaaGVsYVpGaDdDUUxvRXJjNzVXb3ZtUUJiM3NzTjZwS1gtb3FqZVprdkxLZFQ3bkE0ZVFjSFk3c2tIMF84aXhPaFljNlBwWkcxZ0Z0b2djYnBfdUFZbnF2TjBFTVdxb3R1UnNUMUY1enZqN2hUMExTdURfNl9yN3hr?oc=5",
+      "title": "Gujarat launches GCC Policy 2.0 and Fintech Policy 2026, targets INR 20,000 crore investment, 250 GCC units and 50,000 jobs",
+      "domain": "PropNewsTime",
+      "date": "2026-12-23T18:30:00.000Z",
+      "image": null,
+      "states": [
+        "gujarat"
       ],
       "inTitle": true
     },
@@ -243,83 +1381,6 @@
         "andhra-pradesh"
       ],
       "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOanB2UVowVTRVRExNX1hpeXRPTG43QUx2cjA4WEZQUVFtMEI1alFXSTdsWG9uZkY5Z0J1aEhpYVB6eEtHemV6YU1yblVKNndCNTdWbll1dkV4UU9VSHIxTUZZbjdXNEpxZ2FPWWd5UXlzRndGVl9MNGVyNW03ejRhc0hNNA?oc=5",
-      "title": "Retired RBI Employee Loses Rs 10 Lakh in Hyderabad Digital Arrest Scam",
-      "domain": "The 420.in",
-      "date": "2026-12-23T18:19:31.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFQjhPTFR2aExzVG5uMDN1eGtiMHJCV0tLUE55MDFNaTJWRDBzTXpRaFBsU3F6UDZlbm1VOU9yNjhfNktUNWowcjY4NVN6ZENCTDBrM0FfT2ZsWXFGVzBzU09VNlAxb1ZxeldGMlgyMExNYzVPR0pFTg?oc=5",
-      "title": "Telangana reports Anganwadi infrastructure gains, 3,000 centres approved",
-      "domain": "urbanacres.in",
-      "date": "2026-12-23T18:10:50.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JUEtFbHlxTW9ZUHVZUzVyc18wTEV0cGVWa3pHMDFYVk4xZ1FOMkpaSkZnYUdXS1VPNFVudGgwNDZHNDd2bFhUR1E2dkt2NTVqUDJjSkkwN3FWRThoanJpWEhoWFMyQi1jOXVrWFpzZjdBdXZQNFloUW5R?oc=5",
-      "title": "Nallamala Tourism Circuit Plan Announced by Telangana",
-      "domain": "Urban Acres",
-      "date": "2026-12-23T17:54:18.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YVHlzdmN0WTBuc21NQjBSekdxbFZONVN0TVlZNW5Ub2VuZTFteU85TlRLX0pTQkYxYjlnU3lLS25SczQ4NjkyOWpiOTE0VmlwaE9nTVBEeXJmeUtmb1UwVFF1SlBBYUpNQTYyNV9sNk0wVFhsVDJHMw?oc=5",
-      "title": "Editorial: Defence exports — a long way to go",
-      "domain": "Telangana Today",
-      "date": "2026-12-23T17:49:57.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTnQtaW9kTEg3ejJwLS1IY2Zsc0tkZWxsWEpTR2MwZkxLUmRvSVdHcC16al9RMFBqZ2NSRU8tTjNlaFBXckVod3FMcW1qRFFfTlFaV2J3NVdqbUt2eHJabmZlTHU2ak5lRDJEOF9FSXhTUXFEVjVOV19Ud1FHUDh3UE9TVUhBNUg2dXlpSVJSZmtKQ1JkbXp6QllRWklZTzFDUDBINGxRLXN0Ni1kcTZqV2JpLUJCUnlIek5XM0NCY2FpM1k?oc=5",
-      "title": "Telangana CM urges Centre to grant approval for Hyderabad Metro Phase-II",
-      "domain": "The Hawk",
-      "date": "2026-12-23T17:41:29.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQk8wWEdyX0hxd1hySDlzNnVpV1BqTVFWTEh1SWVpRE5CSU05U2dMY2ZYTlp6UV9FUVhNUldzYVFhVGdtcEF2WlNZNlpxSlZ3Zk5xaWRfVVJZQ3RBdUowY2lRMU5TN0doQzJoNjZKc3l1RS1GeTJNMU04WEF1dWZaN2xMVHI1NnoxdHNORXRrRFo2Z0lVbE9Z0gGcAUFVX3lxTE9wXzR6MGpfbk1FVEI3YVZxVm5GYUV4b3dEU28xOFZWcTVVcThaRWJpeGRHcV9NQVduYW9DTjF2cDBfNFZGSVpzc0N3dlBZaDctUy1jZTlhbUdRQUQyS2FaODJ0ZUFpRVk4YVdRUFB4SE8wbGJPQW5qQUpZRFF1THBNT3dON2tFS1ZfVDZueEphVzdrcks4RjV0bzlpRw?oc=5",
-      "title": "Telangana plans to turn Nallamala into major eco-tourism hub",
-      "domain": "The Siasat Daily",
-      "date": "2026-12-23T17:31:27.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYXVjV056bFEtVmNYZWxJU1BPZjlGYTNxTDFiT2hSODlCQTRwOEVnRkJyTWg2Mjl6Q0kzWUhuNVFBRUJYYTl1UU1LSER0eVB2UGUwVmxLeXJub3VSN01pN3V6Mm5uRkg2MEN3S2hyWlZGODk3Y2N2bTQwMUtHcGZJME1NOC1nclFhZGZ2ek4yV2lLY216OTVxUDN2cVNpaFFJRERlWlFuN0YwbEdkaS1UYW9FLVBraVVJZS1SRWZQUmkxZkxoVFk4dkZQdWphbFhKRnhxekJHTktEbXNvVkFJUGhJS0o1NlQ3N1YxaTg4Q0xHMHhONUVQRlFhYVU1UdIBgwJBVV95cUxOdmlyU1UxZXZTSzdqQ2VtX3lueS0wclVfYlBncHkzZl9MZDFEZU4zZWh0VlFKd1p6TGlvR1VxbEwtWkJyVXVfb2VUZ2hqUkJNNGc5aVNmbW4wM0RZcUpCTkJoaGRkRGJYTUQ4T1h2cFhTYVBfM1BLaVkyRUd0QXJJVzctc0J1eHVkTXJ1WlU5N3hLOWdUZUNMY0h6a3BqR25MU0lWNnlORlN4RGV1UWE1OElZMnQ1ZVRvT0g3ME81SzgzUjFhYTJQZ3BYQ3dvNkVTOHBrdEJJNFlvN0t2RmpyNjRvY2lONmNZVUpiSnBmU21LT1RuT1FMbklDUFF3bmViWi00?oc=5",
-      "title": "Hyundai Motor India's engineering arm gets 408 acres in Telangana, weeks after ₹8,250 crore R&D centre launch",
-      "domain": "Livemint",
-      "date": "2026-12-23T17:30:05.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdExSRDNQc3BCc0xCSTY2RnA5dGp0eGc0emFRbVVSV0N2NUtkcXpJSGtBZ0paSUlYWmFJTkV3aTlxZG94WG5GZ1RCaFFLdEFuaWltWURUWDlHZlpJV2NwVERzUG1HYWNxU1ZCNDI0cVFlOTZRM3dncGxRTlg5eHk0cEZjWHQ1ZHdFalcxOGZ6akdjai0yTzU2dXBqSFJYbWQ3aUw4clFnN053ZlRlRzF0STE4TEdJWmRwUmlGU2VKMjVmRzhWYTV5NFNvaDdLdmFEMjJBMTM5S2U0SkhZ?oc=5",
@@ -348,6 +1409,17 @@
       "title": "Students, teachers join Haryana education pre-budget consultations: CM Saini",
       "domain": "ThePrint",
       "date": "2026-12-23T16:49:58.000Z",
+      "image": null,
+      "states": [
+        "haryana"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU0RzVUk5S2FZVnhEdDd5ZTRzX3RPQjdkZ1Q2NTRLUUFOTWxQNDBfbGxKN0JqTUtFX0xwVURqaVQ0c0xGS0pBR2NGbHdReGFhM0hfQU52RlNRNFBsOG1LOVpoc1VCOHZhMk15WGM1MDZaSk5sdDdTN0RlV2xBLU9RdUhIU1YxTDJmMXNudmxZY1BoQzExMUJqT19oSVFsc21TMUNMS0VfbDJJa3JHNXBoMmJuUDVCOURsS1htc3d6ekJCc1VXb25wbkpBR2RRSnBSZ1h3OG9NSkFDTTDSAeABQVVfeXFMTW10MWdHMlc4Z2ZZQnc1SmQwc0hhSWV5VlVEVTY4bjB0UkRNU0RNZV9YM3o3Q2NLRUlyVVMtaDQ4aFhVQ2o5Q0xqUmphLUJ1M09DcGluTTRyYzYtZkQxcnJZaWNOSi13bVpWQlNiZHRXTERJRnRGMkhERVhZTlFnNGQ4U2lMc0FUSGF0ZElsZlFvSVk5bmZfMGxLWEFQeWlqUC14M2xZRTEyZmZqYktnODJMR2lIa1hZRVdtMEJGcHRYSHBrUThWbk41OEdTZTU5aDVKSWszTEhZUmRxR3ZGZTI?oc=5",
+      "title": "Dexter Energy signs 20-year solar power deal with Toyota Boshoku in Haryana",
+      "domain": "The Times of India",
+      "date": "2026-12-23T16:44:00.000Z",
       "image": null,
       "states": [
         "haryana"
@@ -388,28 +1460,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMjFNZHlsY3duLXZMZ1ltS0lnSmw1UFJMM19rbFJwS1YwM01laTMxano5YTdRWU1IY29WbHNVQXd4YlEzMlVka0F1bUt6UkUtR0l5WGdEaFVZN1pXUUhzTi1UbVlwaEw2MjVFR3BEc0I2TTVKRnc0YjUtRWw3WlpqQm92dXlqSGlRTGt3bGJyc3I0OVRPS0FkNnRlVXZycTdNX2NSZmlYVDRzbDNNY0Q5UmQxQ1ZYTXh0alJZa2hqTVZ1V0JRVzcyWG93YVJJdk5tWkVDcTV3aURtY2tNY1ZHN0htQ0Y5WGZVOWpVYTFBakRrUQ?oc=5",
-      "title": "India's 114 Rafale Deal Nears Finalisation with Likely Hyderabad Tata-Dassault Assembly Line and Indigenous Weapons Integration",
-      "domain": "Defence.in",
-      "date": "2026-12-23T16:35:37.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOeXp6V2JVZ29nQXVkeU5fOG1Zb3JOWDFHMUFSeGJDZTNoQzhoeURMNk9MNjNNZ2JuNERxOEljaEt2YnVKN0tOZktUUHVWT296OXBpZzBMNFp6cVpyaFBtM05yQU1kSnVjZDlsTk82LTVMWUpPM2txT2FCd2JRdGpkUkc1MFNaMVlVWkRsMjE3MDA2enpOZ0dEWmZPUzZMNDEzVkxXbmg3N3lwUmZkdGtqbGZaQkY0Xy1SQ1hVdXhaamVfSXNDRzRkQ1hGMFlQTmtNTDNPR09Oem1yMFNTaTVsak5GYTJ4Q2RrdkMzVFdsZUxqYWV6VnVONXhqbnphYWRqQjdmMnJ1WFdYVy15UmfSAZMCQVVfeXFMTWE3MnZBUDZBUXJDMzh6SnAzdzB2WWVha3JEcnpaV0UzRWluYkoxckdxbERXZnpsaTA5QW5WNDNsal9GYjYyRE9tWTJnUDhfNVBvSXhzZTdXcDhrRGhPTjZnSUJ6WGR3QUhZalJ1MUU4OU4zaVhVWURwUzUzSG5HTEwwc2RzR2Jjb3U1c1lRRmg1VVdTbUotNWFBU3haLTVBUGF3RzZ5eVl4eWdnTDNtRkNQa1lpUURFS0s0ZlB4NW1lLTMtVl82ejM5MTV0QjBBeWg1dnhoSlFMQWZIamlvVmF0aF8zY1d0MFVPRklrdzR4c0JoS0F4QndaT0hnZ185UjBmNjc1QzdSM1c0U2hrcERvdEE?oc=5",
-      "title": "Revanth Reddy Urges Centre to Clear Hyderabad Metro Phase-II Without Further Delay, Cites ₹2,000 Crore...",
-      "domain": "The Hans India",
-      "date": "2026-12-23T16:32:00.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQWdpd0FmMUFiUlJZbEYxWEpVVG5tRXF0N3NmWjIzeGhmWVhZeXdJNms0c0lLVjlJRmVYRWdoSXB6aVBvTjEydFBySXhJN2ZpX01xT3R2eGw5MGtOWWhzZU5PdU5aams4X0hWNks0TnViTm1rdE9TX2F0Ulg4aWlMSGxqYXVJZkxkaG5HSkZtbERNcGI4RGNISUtTZk8tS3ZyYktzVUFtN1BQTVJnV2l1dUFxYnAxVzUxN2dIcVFPb3FHdFhWcU9pbnJSYXB0bDFWS3lfaWpNZWRGTHNNMnY0bE1n0gHnAUFVX3lxTE5HeVE0N2RNUE84R0htWlphTVBNVzJmYlBiWkt3eXFLR1dJaWVTNDZubE43ME9xNnFHVFZoWVllMThmUXR6bllDREVsLW13dEFobURNaWRsbVlBQVowZGp6UjJVNlZPY01QX3JEbjBDRnlwdjlENjhONXZISFh0NmxBNnFza1pReGlSc292REh5Mm42anVvLWxPYy1mdHFEQmc4OWRYdlhMcEJ3VTdoOFVyVGFWRFJWa3VnNUtXN2lMcDU4VU50UGtZMy1pdjhjSU0zRTdCbDU3NG1mUDNwTU1CM1JBNHVFUQ?oc=5",
       "title": "UP to emerge as new hub for Global Capability Centres; government to introduce GCC Policy",
       "domain": "The Statesman",
@@ -432,17 +1482,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQakFpeVNKOUZtdUNiV2xQVnpfVGd4QVZlcVRpOTBVamhtOG9PWlp5RWtDZkRQOXJtN0U3ZFdXZm51c1BCZmRXVy05UkpyN3piTUFuMmdBclZUMDlER1NFMENPbnRSdEU4Z1hCdTRYQ2tUTHhuQ0NLV0pXakVPU0Jsb0thS1ZWMlh4d0ZRbzNEMnp0Vks4WUthSVFLWUROR3hKS0RXYlRSNjhNRVU?oc=5",
-      "title": "Sessions Judge, Hyderabad Prosecuting Officer Recruitment 2026 – Apply Offline",
-      "domain": "FreeJobAlert.Com",
-      "date": "2026-12-23T16:11:01.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV3ZOVlFmbWsxcThpMFFwVEpLOVF4UUc0aE1xY1FtR0FOdUVUd2xOV2tibmFJb3BzNGN1ZWdnam1hdHdPd1BoN013Wkh6NmdUd1pUM0s0NVB0OHk4c25zSndQNFBHRzE5empLVmk4NjQxa09MV0hDdF9lcUZkb2REZnJqV29kd1FVRnozVEdLNWltdXhqUURRSFpBSUVMWnFXdEdabkE4YUtNSXZCand3dHNMNFVBc3pwTXdsU3Bsd0dSV21mNlZQbTBpcXc2QdIB0wFBVV95cUxPNTZBYnVCalhlU0Y1NlZLZGV4OGc5cnh6cGpEOVVra2RkX185VmpaeGUxUDBpay0xOEkyX2VLdUZ1cXlKcEVINnl0a2pobGUxaWctM2dpWktMS21PVjFXclM4bTF6VURGemR6dEdUR2FFOXFsQXBHOWduNlllME45ZzI5VXJvNGN6XzBxQUZ4S0U1bjc0bDlmWUdxR085eUp6VFZRQm9tenR0RTdYeHlHaE9aNUhqMkFmR0VGZjRMQXladFh1VTh0dFprTUw2ckNLTXRF?oc=5",
       "title": "Hospitality Industry Seeks Power Tariff Relief, Easier licences",
       "domain": "Deccan Chronicle",
@@ -452,17 +1491,6 @@
         "andhra-pradesh"
       ],
       "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTVF4Qkw1Rl9fOFZkWU12Z2hqSk03ME9CazBHTmRmQlB2dWpPUDFNUi1taEhENmNQQ0ZHSFl0SmtDQ1NUdERQeVZvR0ZGZ0xUX1hTZFNzbXRMMXdUc3JrQlNsS1F2WE92NENWRFA2czlqSnpPRE9GaDNrQUVGRFVHNWNmZWhfaUlUSW5IMlVLRDdFY01sRGtMem9EVVFjWHRINGdoRFhXeGlVYXpBWjlTMVAxUVdtTjBmWkhYTjNhcXYtMkVpQVRLNWREM19QUmF5bWJPVGpYS0x1VDlRc01XbE9uNjJlZUxtYWfSAe8BQVVfeXFMTzRGSDlGYkJWUHlnVGFITi0zMzljYzA3clhYTlFxQjI2VndNOGY1c2dLdURLNUlFcWNoQldMVHBVVS1peTVNSXNLdU1FLUtacjQ1MUJxUnVBU0xlM1RmUk42SEpwbWV1QkRaS2dZME54YU0yQmhYUEpuR0FSMHpTcFNCS1hUWkR3ZkszckhwWnZTRFlPeEU4Ty1zb25IajdJYlFVNjlaWE8zNWl1dTlNSmdEaTlRd3F3ZHF4RGRyNTJpSzQzaGs2YnRnNVI0MWlhczVMQUtDRUxrOFdkcnZYN01wYkhWTy1mdVFmUG15WnM?oc=5",
-      "title": "₹6 crore for Olympic gold: Telangana CM Revanth Reddy announces big incentive for state athletes",
-      "domain": "Livemint",
-      "date": "2026-12-23T16:05:26.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMUdRMmRjUXdmT3dZQll0T09SeHZNMVVxWmF0ZFpKM3RNWmJnWlFBM1B6TGdYZ2JYcm1GYlBMRVBsVjdXeVlLX2Zqc0d2Mzg5LTZ5R3gwUDJKUkZoTFpUcFdBeHFidEpVcnVpNk5YaTRGYlZtamZOcTFKQ2tDbHY5Y2U3eld4Y0M4Z0l5QU84YlVaWHhfRUpqVnRYZ2UwVFlKWlE?oc=5",
@@ -494,17 +1522,6 @@
       "image": null,
       "states": [
         "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nSlhickpRaGtZN2t5TEUtOEdJcEUxNkd4NVpKQmZKYU0zTlJEME1jNEtnU2t6RlVzcjI5ZnZIQzBULWRLeVJlWi1ZNTBNSERfSXNYMklxWnF1TDlfUzN4WEdIT09RbEZUX09KZVpoLVRtdU1BVjI5VER3?oc=5",
-      "title": "Telangana semiconductor policy offers up to 35% project support",
-      "domain": "Urban Acres",
-      "date": "2026-12-23T15:31:47.000Z",
-      "image": null,
-      "states": [
-        "telangana"
       ],
       "inTitle": true
     },
@@ -549,17 +1566,6 @@
       "image": null,
       "states": [
         "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZzE0d0VPRFItQmE5SDlXX2NoNXhDdzFuNUtreWV4dHM1N0ViUWIxaFlhOUNHZF9qa0hweENUN0xBUzl3TkNUOF9WdEFrT3ItN3N1WDBjVGJSRnFoYjdka1QtdEIzM29jMEtyeXMtaGV4ZzJJZ0VHMU1KZWg1d0Z6ZTktb1RZb3pzcF81UHFTTkRWYndQcUZ1S0dlNnVJUEdodlRjYmxhbzNYeFN1S1E?oc=5",
-      "title": "Telangana unveils up to 25% subsidy for semiconductor projects",
-      "domain": "NewsBytes",
-      "date": "2026-12-23T15:05:11.000Z",
-      "image": null,
-      "states": [
-        "telangana"
       ],
       "inTitle": true
     },
@@ -630,17 +1636,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTC1QSXhfZ0FJc3lJR3RxS2JJN21GR3FYQU01VG9xc1phX2NCUldtb3FHWFRaTHRuUkJ5cGNLTEM0UmNmTXNUbHNOWjNQbnBPOVBUVFhjNVRHV0NUeXQ2QnJNWXNCbDhRRW5EbUdKNXNsakxNQ0lmM3RGVmFMbEtsX203eGdRaE5aSDJDYlFBRkJhMi1CTFBXZFQxVjR2NEU4RU44?oc=5",
-      "title": "Indiramma Atmeeya Bharosa: BRS Flags Unpaid Dues and Zero Budget Allocation",
-      "domain": "Telangana Today",
-      "date": "2026-12-23T14:30:41.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": false
-    },
-    {
       "url": "https://www.newsx.com/bl-news/shriram-food-industry-limited-ipo-opens-on-monday-december-28-2026-300855/",
       "title": "Shriram Food Industry Limited IPO Opens on Monday, December 28, 2026",
       "domain": "newsx.com",
@@ -659,17 +1654,6 @@
       "image": null,
       "states": [
         "karnataka"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNTgzYnJocTlMSFh1bi1yc2ZxaHJpZE1xbDdHVWZTa1lDWHFVMTVGU2lHcnV6MjBGRmk4YVpuWU9ncmhHbXBFRExWcHVLeXJ2NG15dFZLd2VxdWN1bkZQdUd1MFZad0hUb3pzUWxGLXdYb1hkbWtNLUdwTTR0ZThETzhfTFk0X3NZXzRJeVR3d3B4T2U2Yy1EbGk0NVF0UWhlWUdRZzluUWJkbDNqU2ltQkE1UVowOFIxNXIwOEJQZ3ZHMWhwdzdraWdYOHpaRGs0bVQ2VWR3?oc=5",
-      "title": "Telangana Appoints Army Tunnel Expert Lt Col Satyadev Singh as Irrigation Department Special Secretary",
-      "domain": "Shop SSBCrack",
-      "date": "2026-12-23T14:07:39.000Z",
-      "image": null,
-      "states": [
-        "telangana"
       ],
       "inTitle": true
     },
@@ -729,17 +1713,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPal9xZ3FaWWt5RWlEYTBQTGFBVC1NTzdjNnp1VUVyZnhFM3h4eUFoTkVvOEd0YVlCR19OamhQd1JqODhkZVFDeU1wT1BscHdmaENGQS1yM3B3LWkzRjdnWm42cW92X2xETDZRTlc1bkhKRHB0RHA5eW5mTEc0U1ZyOEl0blpISDB5R203WEc0LU05YkdtaE5sVE9MMXJJS2cyczliR21rZG9HeUdOaEV6a1BIdF9NczJsMlczVER5cUhKZTRoeG9jOXo1T2poMzBLaGc?oc=5",
-      "title": "Lt Col Satyadev Singh Appointed as Special Secretary in Telangana to Oversee Major Tunnel Projects",
-      "domain": "SSBCrack",
-      "date": "2026-12-23T13:46:17.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOamZFdmdYLURkYkRzVkhjZVZ0enNhdXpyZXF5SDExNG1OalE0RnFfMnRpa2dTMTQwZDRNSFgxdExndl9WMEVhMjBaeFRtNHhIVFZjV0wzdDBQQ3pKZXkzVEVlM3hqRkpQU0ZxTU44SkNvVlVWZWJkMkducnRBN2FzTEt2eUtPRUtOc1JFSGxwUDdjV2hBZUtiNjV5VXUyeHhzRkJGbHdhYUtDTFR4bkFra0VCYUdsc0hTWmF4eEhBZUE1b3M?oc=5",
       "title": "POWERGRID Inaugurates 14 MW Sovereign Data Centre in Manesar, Haryana",
       "domain": "Convergence Now",
@@ -747,17 +1720,6 @@
       "image": null,
       "states": [
         "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdnJmeGZqYXJOYURNVlNvazk2bldLUVhJUmVfdklxaFJYRHd4ZGVhdEZXSVpEVUNWVDZtU0J1VTI3VkxnUnpfY0huM0VWN1BWN3VvWFZtY0dJVjFHQjMxMXg2aGtkSnVlT1hoQWRsVndZM3dTTUx0NUdSUFR6WU1NN3ZmSU85ZDdiNmhWbHlOMFdrNFFtcUlVZmp0VkFOczJxckd0dFFaclJLTGF3NDJrVkVOOU1LX0NzNlRVc1owaGNuakMzX083U29jdmYyMUM2SFQ2OTlPT3c0Mm5EQy1Mc2lR?oc=5",
-      "title": "Hyundai Begins Construction of Telangana R&D Centre",
-      "domain": "Spherical Insights",
-      "date": "2026-12-23T13:42:28.000Z",
-      "image": null,
-      "states": [
-        "telangana"
       ],
       "inTitle": true
     },
@@ -784,28 +1746,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbDNpcktCRDJTM2tsWHFTVnZlYTNSNGhNNWRlYzlCRGluTmQ0dDlJOEtLOVNjS3BvTDNCblNQU3Vta19YWjU0YlhuRE9SMmtoYmVBQURQTVhrckFLTHYzakR0NkE2UW5mbS12amM1alFxN2J0SHY0QlIzZmVyc0pJUkVPbG9qMnZOdWpnSl9IX2hEcUpoQmFJTXFDbnlKalBsLUkxVlFuSlVWYV9KZ0N2eHNac3E5aklBTkY0bzRDbS1zQ0djeWl3Q2VBb2xnb1JKT0JF0gHYAUFVX3lxTE9zUnBWS1RRY2FYNGVPZ0Y4V3dHN1lDRnZEb01YMjdmcnE2MlhvTmxMTFFHUmZKYlBobzRMbTVRaUpHdU8xSVRYejdFbWwwOWJKS2d2ZE93MHdYWGlqby1Sc2xLSTdNaWM5S0NmQTFVNWt1YUh0bjM2dWR3N29oQnVsQlpLekNGVDJOaXVFQkRCbi1NdEpsTGU5QklOUFBuOG1WMTEyTml6cjBnTnI4UUN2LUtpLU4zTi0tbUdGX2pscEdvTUZGOTZmMUUtMElGRTlKaUw1UXRnRQ?oc=5",
-      "title": "Telangana links Khelo India success to 2036 Olympic bid push",
-      "domain": "sports.economictimes.indiatimes.com",
-      "date": "2026-12-23T13:40:22.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdE04MWtzSk8wVzJhWTBGM2JNN1d2VDl0WThydlhKV05EZDF4OUhpMHFUUV9mX000eTI3OEVHMDRaanI5NlVIY3VoeTBEcDBZVzUxa01FQ1FBamY3NG5mWVhMMjRBR0Q4WTFqYm03R3hOZkdRMmJRWUN6T0ZaSGV5RkZSSTloRjI4?oc=5",
-      "title": "India weighs Hyderabad assembly line in $35 billion Rafale deal: report",
-      "domain": "PRESS Insider",
-      "date": "2026-12-23T13:35:00.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNY1ZTcUhDRXZXV1k1ZldwcndRbWNTeHVCNUstbU1xMTl1Vjc0Z0oxTnlGWUw3Y0FvZDY3Q1V3OW11SzFSd01ITk5lbUZWc3d3WTkzZWtEeEc5b0lseTFOLUx4RWhQZ1BHOHc3TkMtWUdLOUluYlkzUFFHVm1oLXA0d3h4MHRlMWJTaHU2S3FtREM5QkVfUzZjSldmWFFwaXAzeDliYV9YMU9scmtVeXBYUFpQa2ZySTQxVGFVM1Qzamt2RmZxdmZNcFhQM0pCRDhPeE9TampUNGxaNnNuTWdsMWoxSVE4aDlwaEFxWFliMzNrckdB0gH6AUFVX3lxTE5tNUhKeDFHb05FNEh1a3owN2xja2djVVprVGlGUVR2elZKVHBZd2hBSFpaSTdDNzNtZy02R0xkN3U3VTd4b1FMcTM2SmtKUzU3MWQyVVQ2UHBMWm5VdGo2WjUzQ3ZoZ212OEtIeUNKOUZWUzhfRk1CaXYzX3E2YUIxemxpcnMzMFhOaFJYdm9QZ3RGZS1ybU5RYXFsS3Z1RXBkSldGUi1vV2ppaXROQWNmMFk0X29fbDI4dTRtWndEOVZLTkhnai1DTEtWWEFVSlBYSVViSFRmSVA1NVJkWnF4UkVNSWotdllPYVdhS09Ua1RRNmVabGt6R0E?oc=5",
       "title": "Haryana CM Saini seeks stakeholder inputs for 2027-28 budget, focuses on education reforms | Hindustan Times",
       "domain": "Hindustan Times",
@@ -828,17 +1768,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yYXNwM0pzcVM5Q3dTR0JMbFBKWEFaTXlKWG9sR0dMWXdhM19JdTNpMzVUYmRkNU5ldmpPRC1nUi0yN0hmX2xVWWhFSzFlR25ZY3BrSHJzV1Y0SDlFdHEwaUlCa3EtTnc1ZGdsMDlCMmo?oc=5",
-      "title": "Hyderabad Senior Citizen Loses ₹64.5 Lakh in Digital Arrest Scam",
-      "domain": "The 420.in",
-      "date": "2026-12-23T13:14:15.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdjY1SWtyNnFYZ1VONkFhM3ZvcUFGYUxGMVNidWZJMjVwTGxQR05pdHBMMDBCbGFtbU5HT2Fka1AtWExDd0pNX05BX0MwMm9meGpoUjJPczRDZk1jV3kyZGs5dXBWRzFRSHJpWGtfUG80N2s4ZDlBUnJoN0RhUHJhanJVVzM0R2xSazhGSFIzQnFYLV9QLXBCZDdPZGJjQVI0N3hzdmVoYVloTXhQWWFidnBSb1ZPdXR1UDY3RmNUczRrYWpSdU9vOFNWcw?oc=5",
       "title": "Leopard on the loose inside Hosur factory; forest team launches search",
       "domain": "The Federal",
@@ -846,17 +1775,6 @@
       "image": null,
       "states": [
         "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTy1jcjZjQk4yb0ZpMTUweEtfaXJyZzhMeEhCNGxyV1F0UVNEWTlHdmxxMXltOUNhYTlYbEZ2VFdGcURFNDJQSEMwRXdqd1AyZjZ1ZDBudS1EUVMyVmZxMHJFVTQ5MmVNSngzdUlCbVZySzhlb0Q1OWV6cFU3UW15bDhtZTY2c01mQUdOcVp4Z3I2MjjSAZgBQVVfeXFMTUVUODdjeTJOUnd6aDBaNTFWRVNnb240dHZydFFJUlBET3htOHdWbEd2QjJGNDZLVjNoTUVyZENkWXRZek5RcmJDbl9FbFl3bzNLLXE0QndCQWlVNDZwbWtfNFF3Y1gtN0dDQlhTbzVzVG8zUkxPQVRsM1RlUk5Zc3RKVUNGSlNScDdlWkpNVjVBMUdsRG5PT1M?oc=5",
-      "title": "Hyderabad: Inside world’s first single-screen Dolby Cinemas",
-      "domain": "The Siasat Daily",
-      "date": "2026-12-23T13:08:22.000Z",
-      "image": null,
-      "states": [
-        "telangana"
       ],
       "inTitle": true
     },
@@ -927,17 +1845,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZDZPVW9ZWDRINmY5RlN4cXUxSnhjdXJzQW9wUE5ZUC1VcGYtcVhBS1EzZ2FwQ182VXFPaGZFQXFmdmlobXA2SThjdzlPbzJvZXc0Q2JzVmVWSTUxVVQ3M1hwSjJQOWI2RmRIWDVmMlpwaTZ1SjNCVDNGSG1CQmNlMWRrRnBRRmdJdDhKZmcxU3pxZFBwM2VURHViYWJvZ0pkUlNsQnpvMm5hUENULXhoNkRkUGJVRS1haU4yMmtKRlZCams4T255ZWtCSGJKdEpjemg4Y05ocm5rVU020gHjAUFVX3lxTE43QWV6NTBneHZYNjE3NVJaWURoNzV5S3Q1S0gtVS13ak5RQ1FhWFlBM3laRTdNZG9YOTl2R2NWWUhsdURNU0J2dlZqTTAzNWwyZTdkQnJwbG45UDhaMWl3M2Y3Y3lzdUJaV21KeF9BZk9jbUlhUTBvZllSMUc3ZlVDOW1SWHcyV1cxZ2ZPUjQyLVJPaTFVUG9BODdRTFdLdDJGR0VjWUJJWEk0bV8wSGZPVkg2c3l6ZHRqUnpETjBWSkh3MnJQQ2c5Zk42N0w5eEpvUmpZQVVwOWJVS21ZWFhhb3Jz?oc=5",
-      "title": "Karnataka tax reset, Telangana dues: 8 key triggers set to move Alcobev sector in 2027",
-      "domain": "The Financial Express",
-      "date": "2026-12-23T11:28:51.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUks3Z2R5MnJfTXlwQzlLM2dPQWNuNkNfRXVENy1CaVNMUTVvT19XTVNXWE9Bb0FURjlYLXZBQjF2Rm1rTDVQTGU0aGxjU01pQ0FYazZoZWlsQTVIN2lBcXB5LVU5dlpUYWhNbnFWQlVPd1ZtelF4UTBTOE5yeVhIOGdKQlpSTTk5c01vb2JzOTJuZzNFWmQ4MVdMU3VkTzZILVZrWEtqY1otTVdIRUxJbTBUT0dZOXRTUVFzeDdMNU5CSjZWQ1JQSkU4dVBORUticXc1V204MTJxTzAxTWlJS0RYaTbSAeQBQVVfeXFMTlJLN2dkeTJyX015cEM5SzNnT0FjbjZDX0V1RDctQmlTTFE1b09fV01TV1hPQW9BVEY5WC12QUIxdkZta0w1UExlNGhsY1NNaUNBWGs2aGVpbEE1SDdpQXFweS1VOXZaVGFoTW5xVkJVT3dWbXpReFEwUzhOcnlYSDhnSkJaUk05OXNNb29iczkybmczRVpkODFXTFN1ZE82SC1Wa1hLamNaLU1XSEVMSW0wVE9HWTl0U1FRc3g3TDVOQko2VkNSUEpFOHVQTkVLYnF3NVdtODEycU8wMU1pSUtEWGk2?oc=5",
       "title": "Anurag Dhanda Questions Nayab Singh Saini Government Over Gurugram Firefighting Infrastructure After Fatal Fire",
       "domain": "DNP India",
@@ -967,17 +1874,6 @@
       "image": null,
       "states": [
         "karnataka"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40Wi1CT0E3Q1RGYUNmTjFNdFRPS2dfOEtTZ254TTNxY1lKZGV6XzN4eDZIMVlfMEhXeVljeXZuWGJmaWtlVHl6N1ZCbHhCUU5pZVJhTFYxWU14d0NDa0FNZjZkaWhGZnFxT3dYVkV5M0thU29kbDBoaA?oc=5",
-      "title": "Telangana EV Road Tax Exemption May Be Extended",
-      "domain": "INDToday",
-      "date": "2026-12-23T10:47:04.000Z",
-      "image": null,
-      "states": [
-        "telangana"
       ],
       "inTitle": true
     },
@@ -1015,17 +1911,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWTZ5UmVVdHpVSVlCQUN5blYxaE95RGh5YW9PUjVjNUZ5NS1wUGMyc0RwMmFzdUk5bThVa0R2M2Ffd1ZpQ2wtZVlHX3VzVW9Oc0lYVE4wenUwSVdvbTByMl8zSFFabW5nYzNsS05zcnh2WDcwbzBtemk2dDhwS3JUVHVtTVNJaVN0YkpBVzB3eTNReDVjNHc?oc=5",
-      "title": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December",
-      "domain": "Adda247",
-      "date": "2026-12-23T10:43:56.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPanRQR3VRWW1XTlZILVJGdDNTajNMcjM1VjFTa1NGNXZfS3c1eTNETmZOdEFPSFF3clVQdUtJUnZyc1BWUmdGLXRmZGQxQzhCaHFJQVEybkNxN3VSQWxMaEt2eDJsTG9haUdiS1ZpQjZudUhhRldkNEVXQ0lfYjRsY2o0aC1ibGFuUk43dkdERk9sVnlOanlpSGN1Nk94dzd3MnRaNg?oc=5",
       "title": "Resonia Brings 1,000 MW Karnataka-Keralam Transmission Project Online",
       "domain": "Energetica India Magazine",
@@ -1044,28 +1929,6 @@
       "image": null,
       "states": [
         "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOWdrcHEzQ2lJb29Ray1RTGl4RVJfanUxdHc1UlkwUHZOMVZTY1A0Rk5ZOHRqWnMzN3ZNSDNCbkg4WHJpbHBCcFI5X3AyZ2VFcVJWQnlZT01BbVFEeThhSkVfU1BqNEdBS2dnNU9DMnV4SDVsNlFOQklKRzY4aEdsZnMwcFVXZUszeVdVS1ZJT3hTU0gwQmotUDJKaURDdXRaUkpXYnR2WjRtSDg?oc=5",
-      "title": "How Telangana can advance its aerospace and defence hub",
-      "domain": "EY",
-      "date": "2026-12-23T10:16:47.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82YXFjTTZOalZocWJnTHlGblY1Ml9UVHF5NFZJNWpSa2ZnXzF6X0plTm50MXhkcTg0N2h5enR6M1NheHhDUGpLM2I4ckZ4RThSREhvam5NXy1tTjNKNXpQT2tQSmJMcVlSM2o5V2hUQkk3a2RIMHkzdzQ0cXVUUQ?oc=5",
-      "title": "Protesting Artists Detained Near Telangana Assembly",
-      "domain": "INDToday",
-      "date": "2026-12-23T10:15:35.000Z",
-      "image": null,
-      "states": [
-        "telangana"
       ],
       "inTitle": true
     },
@@ -1136,17 +1999,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOHNLMVByN2Fjc3c1bEhmSmZPZHdBaHZjTmQxUjlEc0hBekpfeW91TkswcWVfek94aXFja1hRdXJ0dkpJOGFZZF9INmoyUHhfVHh5Nkt2S0ZSS0I3VkdwbjdFeERZNnpTdUNTV2Z2cW5RcjdNVzluTjBjTDNwbk5FTw?oc=5",
-      "title": "Telangana’s Evolving Transport Priorities",
-      "domain": "Elets Technomedia",
-      "date": "2026-12-23T10:01:32.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTZrbTZDb2w5WTBBX1FoWExabjV6SjI0aGx3QXU0Mm1tZllxNHBQaFV6NnBwWjZXaXg3N0NVVDQ5a2d5Y1hod2hrSUctbHdnMkZvQWNCbmFPU3NHTnA2YmVRc09UWXVjX0lwTENzRjdhRnpDT0N0Rkg0cDdkVU80a3h2OVNTa3BUWXZORVpGNW9yS0xVT1dfTThmN29jUml2X29z?oc=5",
       "title": "Continental Expands Retail Network with New Store in Andhra Pradesh",
       "domain": "Machine Maker",
@@ -1191,17 +2043,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0FXbHgxTHZTWkVHVFpRdkVNejFkeHNNbEdBNGJYREYzSGtKWnNzSlUyU2hXUTF2NTk0eGloaDR3T2ZyLU1tbFRlX1Z2SU5IUnpxWVR1Wm1DWlRmbks0M2w3V2JiTGRBMnBuZUdjdlRTY29DSTZSY0xiQWt0TThkbTdpdw?oc=5",
-      "title": "Telangana rail network gets major capacity push with projects worth Rs 18,000 crore",
-      "domain": "Hyderabad Mail",
-      "date": "2026-12-23T09:01:49.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0RBNXp1R3daaXc2RzFodkcxNHdmTWg0U3B0Y3MwZFRzajBDRU00NkN0clI3SENwOVh6SlJiUVJNeWVzQ3A0LTY1b0xwSW8yT2FzclljTkUtNmpxUnpuc1A5ZUY5SXo4MmMxeVlTU0d4VTZJb25jdmllUkpvcWd0UUExYm14N3NQaEJDRThEMEFqTFF0M0NQSUhVOENkRF9QbnU5bA?oc=5",
       "title": "LG to begin AC compressor mass production at Sri City, eyes 9% export revenue",
       "domain": "FlipItMoney",
@@ -1209,28 +2050,6 @@
       "image": null,
       "states": [
         "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbGI0ay1vNUxpSkppeGtjc0RPbksxZTR6ellTYXNUa3A5cTU3Z1lxcDNreldkNms1ampZTkZJMlVTNkxlRm1jR2hpZnh3YTFXS0FGVUZnU1Nwbklac092a0JOS2NPS0Z2RXBiZTU1NHRFSGhrOVhYM0ZPVHVHYkltYW9B?oc=5",
-      "title": "Hyderabad-Bengaluru bullet train route, stations yet to be finalised: Centre",
-      "domain": "Hyderabad Mail",
-      "date": "2026-12-23T08:46:46.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUZBM2k5WDRDYS1xbk5DcGdjaTZvcTF3U1ViSmNhM3FXWkJZNjI3a2NqV2RYMnJ0M09salprMUx4dWg0UzZFSDE4T0FYSGFFVTJPQjZhV0tOZUMwTFBOaFFsWEpfWm5Vd2VXMG9kUDFuTlNCMHFYTEpyd3h5Ykd1d0tiOFd4aVE?oc=5",
-      "title": "Telangana may extend 100% EV tax exemption, says Ponnam Prabhakar",
-      "domain": "Hyderabad Mail",
-      "date": "2026-12-23T08:46:46.000Z",
-      "image": null,
-      "states": [
-        "telangana"
       ],
       "inTitle": true
     },
@@ -1257,28 +2076,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKWkxDdlU1STYwanJEbEp6bl9SM3ZxcWlVenhtWFowY1J3bDQyVUlJZWRMeVVqZVBMbFlzMEYweDNiNHVjMENMVXQtSVVfSWxRaHdnLWY0UHA0THJHTmpBTHIwdF9PVDM4bjRqTTF5WHJqZWNIb21XWW4ycDBPdw?oc=5",
-      "title": "Chowduvada’s Saragadam Ganesh secures nine government jobs",
-      "domain": "Hyderabad Mail",
-      "date": "2026-12-23T08:31:43.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR19MaW1EMVB5S2xvQVYxSWNmZWFCZ0p3NWUtYUVtcEFSYm9vMGtCQjhweXV1QVo5VmNJdG9iNk9vVUhxOWxyazR6RnZwZTY0OVloUDNyVFBXeTVSc0R4cVBRM0JWUUNmcUZ4UG9yd0V3eFhWUnoyN2N4UUN4RzlNdU5BNThpTmFlMVE?oc=5",
-      "title": "Buying an EV in Telangana? Here’s What Happens to Tax Exemption in 2027",
-      "domain": "Hyderabad Mail",
-      "date": "2026-12-23T08:10:46.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSDkyeVhhcy1oZWliZ1RJZGZWS1gzR21ZRlhEZktwbk1UaFdqUUVaaTF2SlRNdF9TbnJKeDRDeGtldGFPejA1SUY1UFBwVWduVFBjZEJHbklucmFHMUREdThZejdzcHdMSTBmUEp3djk1NEpKRE9IZThjTFNFcUxBLU80R05pZGotS0QybTByYW91bjZ4VWVMWHlpT1NmTXUtZ1A3NGFhcGlPNWFuN1pOeXU2Zkp4azZ5Y2FrSklJT1c?oc=5",
       "title": "Gujarat Unveils Semiconductor Policy 2.0 to Strengthen India's Chip Manufacturing Ambitions.",
       "domain": "CXO Digitalpulse",
@@ -1297,17 +2094,6 @@
       "image": null,
       "states": [
         "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTW5faGdGVzJ4Qy0tamw0Q2hoNlltNGY3RGxROUU5NjltUnRhZnlKN050SzJoaEpGZ2J4dTl6YUFXRk9ET0RpekdiNDVEOExkeC1xUjdjbXFDVElvcV9nUk9MZk9vNlVWSl9aLU5aU2oxYUw2Zjh1eWhlMEdSU2R1Vm95NW82YlBaeElfdHdieG1HZnlKSVR2aE1iTnJneS1YRUlLcNIBpAFBVV95cUxPTW5faGdGVzJ4Qy0tamw0Q2hoNlltNGY3RGxROUU5NjltUnRhZnlKN050SzJoaEpGZ2J4dTl6YUFXRk9ET0RpekdiNDVEOExkeC1xUjdjbXFDVElvcV9nUk9MZk9vNlVWSl9aLU5aU2oxYUw2Zjh1eWhlMEdSU2R1Vm95NW82YlBaeElfdHdieG1HZnlKSVR2aE1iTnJneS1YRUlLcA?oc=5",
-      "title": "Narasimha Rao gave new direction to Indian economy: Telangana CM",
-      "domain": "Social News XYZ",
-      "date": "2026-12-23T07:49:08.000Z",
-      "image": null,
-      "states": [
-        "telangana"
       ],
       "inTitle": true
     },
@@ -1354,28 +2140,6 @@
         "andhra-pradesh"
       ],
       "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZVpTSHVSNXV1cHRQdnZaQ2dYSVlYZm5UbVV3ZnhGZHMxQmNPaG1sSjVRWFpXRVJaTjlFMjA3T1dJdms5blZWdWlFWXdxUUVMdUQtRjFqamVtNXVGMDhrZWx4UVY3UV9LWDhEY0JvVlhyVWxUQkY5WDRQN2hKa0x5WXNNaWdYNVpBZ2E4RVJLYVByekQwX3BwdXQ2N3RKa1lwMVRxMVJUN1RDcW1rMVlHVXpFVzdkSEpRbmcwZ01PVQ?oc=5",
-      "title": "Good news for EV owners: Telangana plans to extend road tax exemption beyond Dec 31",
-      "domain": "NewsMeter",
-      "date": "2026-12-23T06:49:18.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT291NHFPY0hSanUyaTR5ZmZQZldzU0V0T1Fvc09obFRBWHNsMHF1T09DVTRZbDNDU0lfMjZWZi0yWUF5bm9ZN1U4eUxsem1DME5FeFRlS2MyRnA2RnFBNlFsY2EtbXQ2TlE1NnNIT1haM2ZZTk5qX2kxci1pUVFURDlGQmRLQlJxcmJN?oc=5",
-      "title": "Hyderabad firms gain as global drugmakers outsource production",
-      "domain": "Hyderabad Mail",
-      "date": "2026-12-23T06:41:08.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjgyWXh6dll5Qk44REg2cjYydWZnTkdpY1BiUml2dHNxTEY3ZzAyd1U3c2I2WEJVY1poVUlfRXZMYWZLdXlyUlNlZjVTS0NrM0VfelUxeFI2cHNKZUFuUkg4NjcxcGdEck53UGFtSXpfbGlpcHdWLXNFVWpybTNOUDJaU3U2OHhVYnIxeTMxRzRZdEs4cHRMbmE5RFJEZ2ZQUld1NTZBeVBKMmvSAbMBQVVfeXFMT2hXWUExbEtPclp0V3ptdEkyOUVlY0JxLVVaZnpMR19FTDYtRzNRR2tmUlRCOXdDYTNoRHYwZE9hMDNtT0Y3c2xnaUtRQWxlRzdGemVzNjlmUnFXTkVrQ2RKWFZ5TklvdG4xUm5kdDBLT1ZlSTBVc0pSRlNGTVJEeEpiZlhFRkJ5VWphaGk3QnFYWFpiTHNQY0QtQWM2cFhiTW5IMGRORXVtWDdUNDZPU2hSVVk?oc=5",
@@ -1532,17 +2296,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd2ljZmhjX0JSdmZSb2prbGo4UGc4STdPV2ZFRDZyaDdWdld1eU5wb3FkckgzRjc4S29YMFdBVFRPQU9IWjBMc2hZVGozVHpzT3pGa3pDVkhEUTZ6RVV4RnJfTUlJTVpEeVJIVTQ4QXFlUXpfdVRaUkRZNTdzMXJ1WDl3S1duTDV2ZHZsZXJnQXNodEs2ZmNyU1FVRWxqUE1Ob1ZaMHB2MjNuc1BxekUwQTlQY251SzBkeElwc9IBygFBVV95cUxQX2VidEQ5SDBNb0pvUXVhOTVNNDNzWWFjRUNwUWtCQ19TTnRaYUdmdFJSVzAyRmF1YTBUSjlMR0dKMWxteHpFWWNLem9ONGdxTExPN1MtdFZzSnM1S0hRbVhiajRQaDFUWTFTaFRnbThHOEN5OUt0cGs0a2NmNGtqX3VWQi1Bd2x0VTFsOUhFYjgzdWM4N2w1YmtJOFFlc2lSd0RlTnlQcmhvcDRKWjZTWkJmU0pzNmJLR1o5S2pSWkhILXY1ZXdTeHhn?oc=5",
-      "title": "Telangana CM announces Rs 6 crore for Olympic gold winners",
-      "domain": "The New Indian Express",
-      "date": "2026-12-23T04:43:22.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVVNHVjFRWElOZk1RMXNOTDQwbVpFSFlPbjJ3dHNQci1YakhUUUEtZzN2QzloTC1uYnQ5Z3YwNWs3d3BtYVZZNFdSVGQyalZuVmtLTUZoTzNpMWZxczRrRHZTUXlCYkpfa0Utalpwem5KNDltVkNPYmVzTDc1T1VUYlh1OXFVZm1jdnBnSXlWQWl3cFBNMEpWQXJFZlVGZ24zekZKRmZTRjdjSjlCQm5wZnNnWUVXLXpLTDV1bGJUcGIyc3V6bF9KRzdWM1d0bDhybjNLNTlDMjh0bGtkY2FVQ1JxcUFSanRXZmNrTVpIaDI3NFFhdkpR0gH3AUFVX3lxTE9VU0dWMVFYSU5mTVExc05MNDBtWkVIWU9uMnd0c1ByLVhqSFRRQS1nM3ZDOWhMLW5idDlndjA1azd3cG1hVlk0V1JUZDJqVm5Wa0tNRmhPM2kxZnFzNGtEdlNReUJiSl9rRS1qWnB6bko0OW1WQ09iZXNMNzVPVVRiWHU5cVVmbWN2cGdJeVZBaXdwUE0wSlZBckVmVUZnbjN6RkpGZlNGN2NKOUJCbnBmc2dZRVctektMNXVsYlRwYjJzdXpsX0pHN1YzV3RsOHJuM0s1OUMyOHRsa2RjYVVDUnFxQVJqdFdmY2tNWkhoMjc0UWF2SlE?oc=5",
       "title": "Rs 11,440-crore Haryana Orbital Rail Corridor project enters revenue generation phase, two major construction contracts awarded",
       "domain": "5 Dariya News",
@@ -1550,17 +2303,6 @@
       "image": null,
       "states": [
         "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3QkZtV1prQVMtdzNxM3BaTmVNVmRJN1BRLVlEX2RaZkgwTk9FUUNTRnpYN3BZek4tczV6V3poT0tNSVU3bGlxenBQT1N4b2xtT0R4TURGVlVJWmJmUldQT2hXOE8tQ0ZGYXVPMHNycUtOZm5G?oc=5",
-      "title": "Gold Rates Today In Hyderabad On Dec. 23, 2026",
-      "domain": "INDToday",
-      "date": "2026-12-23T04:40:01.000Z",
-      "image": null,
-      "states": [
-        "telangana"
       ],
       "inTitle": true
     },
@@ -1609,17 +2351,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbkNYTUpXNW90Q3I2T2gwamhINjR3VW5BVlQzRGgxdUxxcFJBdnR0dkZxLVkwNHdlOUNIRUIwa2NQV1ZFSnBXbVFpU2xvUk1VTndhUHZoZGRhX1RpaThENVpSV1dPSjVHWmFwVTdiSUREcUdqbHFMS1pJaEtxOVNYVFQ3QUd1b3BkbDgwNWh5dTA4Zk5HQTlWV2hzVlkzYU1mY2FrU3Zndi0?oc=5",
-      "title": "Daikin Targets $4 Billion Revenue by 2030 With ₹1,000 Crore Investment in Haryana",
-      "domain": "Sahi",
-      "date": "2026-12-23T04:20:20.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM0NLdi1GZC0zQnJqUVY4dUQ0RFB1R09QcDVkN2ZjV3VNNzR5Wl80WHZqMkRTM2NjZHV0dUd6QTZOYUdwN1ZqOHlJS0hRMWdUTDdOUTdWbllJckJaaElBTlF6UnQ0S2hMaFZxdVpZNnFabEdmbnNVZFRSV0M2VDFnUjlPOUlqbDl6UXdkLdIBkgFBVV95cUxOMTlCU1RvNnV5Wng4RWhQMDlPWmNTM1hNM18xTGFiOUozUXNOUjFiVm1IZHd3eHU1bnJtOUYydHNoYjlXLTBBODFjZVFlLWtPenVfMTVvNmVQQkJ6WWNOT3JwXzZSa0lxTjl4U2xMTWZNZjA0ZkpOeS0xbHNsc1pVR1dhYUdiV0xJOEVqcjNiSXdEZw?oc=5",
       "title": "Local Reservations For IT Jobs: Will It Really Happen?",
       "domain": "Tupaki English",
@@ -1653,17 +2384,6 @@
       "inTitle": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUW1qZFpNOG10ZFZWMWdzY3FLcENwY1F2QnJxUGJ1TUxWM1licFVVZFk3ZWNXNFBDa1VXdVlFYzQ3TjNNeC1GOVg5VnVzUU1MRW5jQk1teFlIWDBkc1llTFhGVkYyRmZCTEprODkxUXF1ckI0TXJzTlYzYUJsOHMzanRTUjgxbThTMGVKVkpTV2R2SC1zS2hOX2E0dldRTXRWUERVc1RuX3TSAawBQVVfeXFMTnRxNlN1TXRNRG9BSElXTmZnVzR5S3BFWmdEUE9CbmlOZjJJUmdETjItc3hBWXlBeG44enZJdlpVNzVpbGZkaS1rU2lVems1M3BPeGVhUXY0bGNva3BiUU9vdXVveXhETG1oYXVsYXhfNVFZNTBwSzlmRXRidk10R1liMnFpU0k2NkZld3E4MWg4b3JzS1Jmc3NUdDRqYzF3QXZDVlQxR2xDZ0dSQg?oc=5",
-      "title": "Haryana: Employees threaten nationwide stir over Budget demands",
-      "domain": "The Tribune",
-      "date": "2026-12-23T03:04:25.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkoxb2ZzQWozNDFJWHNzQ0JFWlNhNGw0WWlIS0R1SVhISDhjVmh3Njl6WDlUUEhQTHhmQU1JNE5rNjdvcklJb2J6d1M4VmkzczNIOWNtLWNjV3VUcVUySEZ1ZkxVaEMxVHEwZGhFVWZJU2NtbFhKbW9pc09Ea0VMNnBTbzhsOVdncjlJLWtTUzlFaFJuc0oxNnNnUnVSUQ?oc=5",
       "title": "BWSSB Water Adalat on 24 December: 11 Bengaluru venues and contacts",
       "domain": "NammaWard",
@@ -1671,17 +2391,6 @@
       "image": null,
       "states": [
         "karnataka"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRzV2N0tjaTNST3NjXzQyLWN1M2U3aHpSdk1fRXIxVWFMUW92amMxS3NWa2pXS0pOckpIa3A4Wm04S0I3NzB4MEZfNVcyYlhLcFdtNFAtd1ZuMkVuMFQ4bXNLV1ZocVh0VkhSSE9DNE9PclA1aE44NDJJbGVNUnNkMWRhNVo2bExJVVFtYm53eXY0Ujg5ODNaelEtOF9SWjE2M1dUd3MyU1ZsdEprTVhWV1ZzS25TZzkyNE5WNTNXMXZyRmJzZ3RKTlkzeWnSAdIBQVVfeXFMTUMweThZNzRURzZpYzB1UGZCZG9PeXNlMmdIaktTMlU3OXpuQnBCOXVlYzNteHVtZ2xyRWp6bFBuWnl2aHpvemQ3OTdCelBEaTJSMGJpTzJVRDZkb1hOZFZjSVl3WXdlRHoydXFDNzhmdWVDdW1jQ3hfQ04tdDhrNGZCSDF2aVU2QzJwX3VyYWV6Q1BYaUFLSzFMazh5dU40aUVoZzR3aTVXdE5scHpSYmZiWHhMRVd2ZW03ekcxV3Njc282NF91VndMNkpkZ3BFdjVR?oc=5",
-      "title": "Haryana CM Saini denies Gurugram lacks infrastructure, says fire doused ‘timely, effectively’ | Hindustan Times",
-      "domain": "Hindustan Times",
-      "date": "2026-12-23T02:07:10.000Z",
-      "image": null,
-      "states": [
-        "haryana"
       ],
       "inTitle": true
     },
@@ -1708,28 +2417,6 @@
       "inTitle": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQODBxb3Fid0h0Vi1nYXFaTWdGZGE3ZmZfb0ZSSXNrNE8wZHBWR3NaSlQ2aXIxeU9ESThwZlppdTJzT2hFY1RJWW5rOWFnWUpFLWtSQXY1Y29ZSVctRzUzTFVLVEhBOTZyVUM0S3hpd3hvYjNNek9Dc2NCc2ZqVWkzcEJVcHVQYlFnSEZuR3kyZFNkeXk3NFBOTUZXaDdWc3dld2piUDZHTkEwekJ2eW8zeDltUjNPQmFoSlh6OWNn?oc=5",
-      "title": "Power Grid stock expands into data centers with Manesar launch",
-      "domain": "AD HOC NEWS",
-      "date": "2026-12-23T00:46:23.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQODZ6SHdxbmtmVFNndnRPYU0wcjZFTmhzWVMwcmxwMFlueFBkQk10M1FlNll3ZHRUeWllTi10MFhobmxpRkhad3RQSV9uWUdXdXA5Y1JSV3NxWl80Y2hHdEJGMlh5WXVPTjUzZ1JNdXItNU5zYzI3eGx1NUZKbEUtOENkejVTZVN1c1I3cFp3M0xneEh0U1B5U2dIR081ckRNS1BpcEFQT3h6LWwzcmlWdFQxTFA2YTFFUC1GMkxUbkpOQlZ0WVQw?oc=5",
-      "title": "Hyundai secures 408 acres in Telangana as ₹8,250 crore automotive R&D project takes shape",
-      "domain": "Maritime Gateway",
-      "date": "2026-12-23T00:43:00.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTG1vX1JzYnEwY250SXpUeHJIanFZMDY3SW1IbE11N2ZOQUIzT0cxMVhIXzBlQnBHeUNDNW9VYm1HWXQ1SnZ6U2FuMmZMVUQ5dUZoekxsMU9ZVnFPVkJQSWptVWlTWnU1aWRaR2ExRjBhVVh5bEJBMkdLVjl5TXo4N0V2UHFlWU5VUHpSWWlIQjRvWkMzaVhnRXZ1SFJ0RmllUUVXTjFzR0c2eVhYcTdCbmN3NWNVeUF6WVNGetIBwgFBVV95cUxNejd3amptVFNoc0lvazRlNkdvMmVFeV9fRXlCQnRCbUJOc2JJdkh2blNwUFcyNndmRXhLelNfVmdiaTBMSmNqWGlETGRfN19lQWRMaWppMGNVNjdKalNEaGZMX3dHc0lUc3J5a0VqZWFpUFAtcTFsM0dyN3dPRUlVNjBMTjlHV0FVNGxVeEtYVDN6bXV5SThmc2dGckFGaWk5VjVJVTVLZW9IQUk2ZFFBUmJaR2p4aVFfZFhvUlNZZlk3Zw?oc=5",
       "title": "GBA plugs tax leak, boosts civic coffers",
       "domain": "Bangalore Mirror",
@@ -1741,17 +2428,6 @@
       "inTitle": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdmlVZUtMSmRhSzN0SDBnVG5XUDg0UE0xTExodWZQRkdnUE9pMlBYVGdMbzU1MDdaMGNJMEI5N0JhTFRkSFVBSjBuNG9XbGN0eEU4V0pOVnU2WXVITXhLRnJWakxGY0NZRk9WNFlweWRUWDg2WXhhV2VLc0hIRzBSWFVOTzlwQVJOQnNaNEhSWjBTMnpmQWdkZU1nWlRBa284dnpTUS0xN1F5dDh0bzBYR0lhVE1XV2wzV1VmM0hNdS1KdWdCaXpUVEpEcFZSZkw1c1ptamJ4WDlrdTk1czlQSdIB5gFBVV95cUxQaXFiTm0tX25EekI0WEx3UU1FYlR1dWtRSG5RWjdVSEpxSzNyYkF4b1A0b25mdlJMLWZqQ0FfVElJcW95SldhMHJyb1R0NzQ1cFJadi1VTi15eFF6cDMxd3pVS2E4MXlmQ0xHbG1Pckg2ZURpY19EY2ZBcGVkUGR3RE9vcXNWSGdSMFZMN29zSXlNRkl5dWRYLV8xQ1hWNUhudHBiZGJtTDZ3NlZwcHc1RGFTMUhzWjBFSERXMXRQbHlsZGNRNTdqLVd1MGxTUk1uaUVMM2RrSW92ZEZKY19qSGZvNWpvdw?oc=5",
-      "title": "Haryana to draw up roadmap to turn youth innovations into startups: CM",
-      "domain": "The Times of India",
-      "date": "2026-12-23T00:27:00.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOVHJ3Zkdab1FGYS1LcFNzelJ4WnIwVU9mUXZTWkNrYmwwdlJVdV9mTFd3MkxHajNjbnN0bENjX2hFV1JwMmlpNTh3X2JQbGFMQWFEM3FvVGhZV1RlbXlXRG0wbV9uOUpYWDgtSWJCNVAxWkZBdzJhWUo0dXl1U0ZQTExPTElZVlRWam5FOWNEOExKeW5FUmxfaU1RSlZMU21Cc19WUjNzM0hCOTY1WVQ5ZmlTMEkzcWNla1ByVkxJSERJWHQ2SUIzTjZoS3N4NjdOUVFXeFhDYVdHLUFnem9GamVwWjhRNkFQYkpVdk1nSU5QQl9Bam9vV1pKZEJtOENwMkJkOXB6eTZJdGQ0emhXRVk5NUFIMUhWSUR6ODFGUlB3ZWV50gHaAUFVX3lxTE13RlQ0QWk4UDRJWF9BVnZCZWxJVkhzY3g1ZDFwdTBlbXRBallWNUhiUHEwSEM3Ulk0V01RTml6X0pzc3AteUx2WmYxV3k5NGJfQXZiU0Q5cmZLbmJlVUJhcFo2aFl6YkNhQnJfbHZrRmVoUHJiaFZfR1BxU3pxZXRkVnNwU2xnSGN3Skc1ODVQTlVPQklFZEFKeGdSUWtKUTA4N3RTSzh5dkhWQ0hRTVEzQlZKa25lbEdQSWlwOWZOSDFhd2Ztdk9aYmJZUlN3d0ZOVVFNb3RRN1Z3?oc=5",
       "title": "Navi Mumbai man cheated of Rs 15.40 lakh in share investment fraud",
       "domain": "The Times of India",
@@ -1759,17 +2435,6 @@
       "image": null,
       "states": [
         "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM2VrWUVWNkZsNmlYM21fMlBjWnVFTnhsRzJ6Sm1OanIxWFE1VkFOLWtlMnN3U1dTOGhDam9mVnlHdklyZjV0d2ZGWGZuUUlWT1d5OUZxZXNSS0RZVG11WEp5NUtjVDJfWWVsQ2dYWnFUaUtNZTNjdnJKX0dOVENBb3Q5RDJWMjlVdWNfb3p4UDdhR3NQMllxb2NmbkRCSmdkWVljT203Q3B0dDQ3MUNZTHFxMkRES3BUbDZRVEMybnpKdkxLZUlROF83QUoydw?oc=5",
-      "title": "Daikin Invests $107.8 Million in Haryana R&D Centre, Targets $4 Billion India Revenue by 2030",
-      "domain": "https://news.brgbuildingsolutions.com/",
-      "date": "2026-12-23T00:13:18.000Z",
-      "image": null,
-      "states": [
-        "haryana"
       ],
       "inTitle": true
     },
@@ -1830,17 +2495,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObUJTZkdBVjAxUG9OZXdNSXIzTnI1VGtTOWk4M2JTakc3SXBlT3VRSDlDWElZd0dNX3hDMHBVTFk0Uml6VFJ1bVlQZ3pTUDRxeUd1RDU0WWhCd0gwbTZ1Q3RnbEUtdlhWbTZNYm9SM0ZMbVJTTnpmblJWdHZ5NlFDTjNyUEVJZy1qNnRJSmFKQnpaLUp2NzlLZml5Y0JfbUtGZEUxNFk3VkFMRjg4VXdlY0NDbDJsU3FONUg4cFhYaENWRDJKWVRtYmdTa1lTOTRKOVF1aNIB2wFBVV95cUxQZjFLdHNnX01tVkkyajRBdUlpR3BXWDU5TEtpTWU0LTRmTGpIZkFnTkRheElNSUx0eWk1OUVETUhURWNEcEM5LUljY3g3aUdfT1dnQWhPTHVLbUljXzNSaE5vLVdsSmE5MTlWWk5UMm9KR2NkRVBLaGVvcnhDZnltZmd1T3JTYjdLTDVLTDcwenlFVzM2bFlaOXJvZzFSVUNVNlUyRUZOanhaZmF2VVdBSW40Q2U3SEZrcDRpZmpHNXdNTVhteG8wZ0hyV2pPMG93d0FFLUVhb2hmakE?oc=5",
-      "title": "Dr Reddy's receives USFDA post-application action letter for Hyderabad plant",
-      "domain": "BusinessLine",
-      "date": "2026-12-22T23:13:30.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGdYMk5HMjFHZUhwbW1aX2k1WFdhb1o0emNfT2hzU1JOVElmYTR5bGxmT0w0SFRORWVuLUt4UmVDdnNYcHdjX3lqaXNMaW1MaURaeVBOdUMxcllFc2NxSXFaZy1wdzdZUzZ4SVlMWnI3QUxVX1drWVNQczZ0cERYZGhoSQ?oc=5",
       "title": "Karnataka ratifies PSM for IPP projects",
       "domain": "Projects Today",
@@ -1885,17 +2539,6 @@
       "inTitle": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM2x4bEJqdzN5clZaTHotRlhfdmE0Z2dMM2x6ejNMbzBiWEEyUnJzeGM4bkYtV1Njdm1keVBoLXllT08wZVhMNVFpSGl2NzdacmNxT2MzY1hlSTNTd2NUR0VacnE4N2g0cGVGUDN1N0NZSXZza0x1QUhrM2xJNDFsZzlfQUNNZnI1X3M0cVJhS3FFOEZRQU1oM3ljZFJJd1ViU29aSi1VZHJ4UF81SFgwZzZlc3k1YV9tVy1nT182b0NTai1PYzBGZ0o1VHjSAdABQVVfeXFMTmRtNVVORDcweFFoZHpTdW9iX2wyUTlFcW9oU0F0SmwzeDZxeE1nODV3UE1HVGt5SHJackFINHI2RmZxR2JEU2FxSU83T3gtRlJiVV9jbFp6RFppMDY2dHNjQkVxUTRxRWxxaVhienVnNWZXNTZHclotRTlEZzFvUUxKcmo5YVRRMEw4LVQxLVJqU1U0Q084dl9RdFJQNnVGMWdoY0xUSFM4S1pMYk5OZl9FaDV3U3hoQWNsQVgwcGRpcGJ1UGthX3hzaVJVRFFkUA?oc=5",
-      "title": "Haryana CM Nayab Singh Saini honours young achievers at Ideathon, Skills India-2026 awards",
-      "domain": "The Tribune",
-      "date": "2026-12-22T20:29:18.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ1BONFJIc21uYy10c3p1aGlPWHoza3Z4QmhmNUYzZ3NZcG1WYzZETjdaTm1fSWtVd1R1V1psNVpBLTNQd3RqV2VLWWNkOFBKZlN2Q0ZXb3BwZlFDdlMwbXZLdEtsbDRlLTZRQ0FRdlZRTmkwbXV2LVlGNVNwODg3TmJ2WTVyWlJGSmZyak1ndjNnaVR5WXIyRE9zRzBXbnRGYUFKNnlNeFJUcTloZ2tN?oc=5",
       "title": "Maharashtra Targets Global Data Centre Hub Status, Plans Green Energy Push and 40% Local Manufacturing",
       "domain": "Indian Masterminds",
@@ -1903,17 +2546,6 @@
       "image": null,
       "states": [
         "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOaXJDUEctSXhYSjdyTXlkRUNkTmtjNXB2UE1GSEtxcjVXWFN1LWY5eklxaXN2NmNBb1dVVUJhc3VGdk5YVXlRcl9GTVVIZHZzcG9KS2pVNlcwS1EtbnRGN0l0SVNKNnNJdmo1THdrUnZHZmQtVVFHZnVETmtpZ0h0VHpOQ0NSTDh5cEV6OF80SHAxZ2ZWaF9JN3lpVmdwLTJORXlvOHZiNk9TODY3cDlhS3hwQ0M4NFNVZ1pSRVcteVc3VG8zdWt3N3V0OUdnblJsTV9KeVFrZENnOWFDbDhuRFZENHhaX2VaaVZtSWNjN1Z3V3ZBMzlDS2I4LThJZXZDa2FEckNrcjBHLXhX?oc=5",
-      "title": "Maruti Suzuki sees production impact in FY27 following fire incident at Haryana plant; check details",
-      "domain": "Dailyhunt",
-      "date": "2026-12-22T20:11:54.000Z",
-      "image": null,
-      "states": [
-        "haryana"
       ],
       "inTitle": true
     },
@@ -1929,28 +2561,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLTFNeV9EUm9WdktCeFhJd18ySkdfbGV5MVBFVlFJZEcyRUVUdmZ4N3dSNkU0ZTV6eVplbEFpR1k3NEpIN1YzWHZrWHhkT3FMZms0aS1GMU1JRTRtdnNOVFkxNVhPVElvQXBPTTdpdHQ4R1hHYWFZckl1Qnl1c2dLY3dPb285WFY2STNTR1ZmbGtqRDRfcE9EazV4aV9QdDdEcDRpS2sxQ2VWSkk3aUFOX3BEcHZIeThZM2fSAb8BQVVfeXFMTkdPNjYxQjJCcW9NM2Z4ZVFyY004NzdyaHlseVVTUG82cW5PeGIwajlGNXRXczlHV0hvWWRucEx1Y0RrMzBISEZ6VENpanhNbnFIb3Z1ZHBZSk1ybGR3ODVGNk5menc3VXd6bGhha3BDUjhGTHMzQklQN0N2Vld3dlZTc2ZSZnFWODc5dEZnSmxKNlIxbzlhQlhhRnBZbnpheXFGLTZXRDRjN1JhQ3MzRmxHT3BJTnFGM0tYUE8wZ1k?oc=5",
-      "title": "Armoor MLA slams lack of sports infrastructure in Telangana",
-      "domain": "The Hans India",
-      "date": "2026-12-22T20:04:04.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSjJGR1BHaHlHTzZBZTdZRmM0MzVWeHlRZmlIWjRpM1p5Zm9iMDlBbi1BNWFvb21ERUJRXzgzR2ZMNkNfV3l0dHg4cmtyRVU3NFhRcWZmTnltRUpoUC1qYmV0ME1rQzVuelpMb21iVHpZeVNzMnlWblROanhXcWxhbFlvTEt4a1R0UmxBWVNFMWxpQV9WTW15ZTV3?oc=5",
-      "title": "Telangana Is Bankrolling Game Prototypes Now, and the Numbers Are Wild",
-      "domain": "TalkEsport",
-      "date": "2026-12-22T19:29:00.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT0tzc2d2TlYzSl9RWFF4ZmNSM2g2SFBTa2pSSzVkVkc3bkFvTUhOTUZyanBhVjBSdkZ4MUNvRXk4U3F5SzhwUkV5MFl0RHdwVDQwT2xIdFlrM1g1STVEU1plWFpVZEFEU0JuMW5XOFFTZTFwR3pHU29VZmFxdHh3VmZsVjN6TTZoMVA0YVJxTGJxS3dhMTZCaks5d0ZmVUx5YUtQalYwWjl2dHpId2V0WDdkaVhfV2NyR0dFZmNVWUtfeFU?oc=5",
       "title": "Scaler To Set Up AI-Focused Institution In Bengaluru, Plans Rs 3,000 Cr Investment",
       "domain": "BW Businessworld",
@@ -1960,28 +2570,6 @@
         "karnataka"
       ],
       "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fTlhuNWZJX1p1TTcydXMxZEhxLVBoYnAxdVI1cmwxWUY2dGRQZF9Sd3Y0ckd0SHdwWUVUdG93LU9ZUWRYa2haNnFvU0lkUGFmM09zV2lPVHN1Xzg1Q0JTMkNiNmNuZTA?oc=5",
-      "title": "Four workers die in toxic gas leak at Durgapur steel plant",
-      "domain": "Telangana Today",
-      "date": "2026-12-22T19:13:48.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWTM2eVNoSGs2cjlRaks4cDBmM3JacHR5LVU0SktUbnRyQTEtSE1aWTIyNzh1dFhfak5qN1kwaVczN0JsckV4YmtvZ1BkRjFQNllicXpZN0RXU0EtQ2p1ell0X2l4b05jRXZrTkxiRGRMdkw5QW5LWHdzX3BTbW1uS0Y4M0tmd0xCRjFHcWtmVE84R3l6MW9pbDdUbmJnald0UnBlR2NudDhWSEhlLWstaHVkSFN4NTVpcnhBSjF4TkNiazN5cGxLa2xyb1N4Y0N5MlluZTVtZVc5UdIB4AFBVV95cUxPSV9WMS1hTnFrUnhzeko2amdKOEJRSHB3eG1TemtzWG9KeVk4bjlxeGhITUNrTzZyVE9mUktxQXBsY3lmUmI0UzJhaFFMQjRDamN4MDR6RTBPaEl2V2NOczZQUDJvU3FHQW55dThWNXdXdWZ0M2VXMW5PaUJyV0NpUFlzNVpkT29nLThnMVhsLXljRlpOOXR5SkhPSGtPQ2lOS05QTVYxM3BsTkJhWnNNTmxUMFo2WWp6UUFvcjBubjM4Mk5VaUFtMlR2VW04emd2Y0NrU1J5TDVYS29aUDA3Vg?oc=5",
-      "title": "Investment in sports is an effort towards nation-building: President Murmu",
-      "domain": "The Hindu",
-      "date": "2026-12-22T18:58:01.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": false
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWUdNd1R6dDVZbk05OUN3Qm5lRWJaRUdrMjhsREdBY252SDhMeG5LNWhtdTJRLURhdm1NTmNwNmNzZDZLSm1oTFlUTGlDOE9ESG9UZDFyaEc1YmtQSXpNTXp6NzktcmxBNTA0YTg2UVIxeVdrSHZtWVNVUXhkSmNmMWhFZFUtVXBTd1dqN3lsVU12NnVocEc0bHlXZ3JGTlY5dVZnd29zUmloMElrR21tVWN2NXc3SUpsOHQtV2VmbnViSldxbjRndDhn?oc=5",
@@ -1995,28 +2583,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZEc3NXdNeHN0NkFIOEREUEFxcTh0UnNhaWE1V2hyOFpzZjgwRGUwOUFueGs0R1dwQWZ1S3licloycjJpN3JMT0pTWWtLOElYczRScFVQWmt6NHpZXy1HdTlpM2F1VTFyZ1Mzdk1GQTZiVkxyS3JLdU00Umx0YVU5XzVlVUdlMlI0cTJDbF92Slk2M0RJMG1ZSERNRVpGR3lvUEVkQ3RHRUQtcXJaSzZmallSbnZtRk5KY0EzYlRMT25TbDRBVFkzTjFsSVdVM3RLRGdnYWMyZEVCbVRlUG5ReFFNUWVmTWFsenJneWtGT091TGlHNEHSAfsBQVVfeXFMTThkVnQ0RU5aUDdyQVBzWnN6ZTdVcUt3TGhLbWNSc25iREFaRFZVUTdrX1NsX3VTNEd0b2taV3hLejN4N0ZuM29kX2t0bHI5dGJxN1gyOUV2cjg3S091eWNPNUdUZ1B0amwwMGQ0SC03aUwyUnU4d2F0YTFsN0IyeEJuaFd0RnBscG11NVpxRk1oR0llenZMVWNadmlRWDA3WEpUZ0t4bVNiTkhCR3RaODBYMWppMDdjcmdsNkRXYXRadlA2Vi00ZU1WYVVHOTVuX083WHJqVFRrQmNldXhreGQ2SGljWGswVzBWNVdnTWpQa0p4S21oOW1lcjQ?oc=5",
-      "title": "Gopal Goyal Kanda Highlights Opportunities Through Entrepreneurship for Inclusive Growth Across Haryana",
-      "domain": "Republic World",
-      "date": "2026-12-22T18:24:56.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RNHg2dlc1b2lWdGllX3ZEYW1sLURqYndvNkhGT2l1cTltRVVuWE83ZEN0Y3NfWW1XckozOWR2RWxCTUo4d0lMd0ZRVUxpSFFQbjgwU1g1WlczbDhDZy04dTVNZ3B4M3dvVEQ1SUtMYjQtbnJ3RXNLQkNR?oc=5",
-      "title": "Telangana Sports Infrastructure Gets Rs 120 Crore Push",
-      "domain": "Urban Acres",
-      "date": "2026-12-22T18:22:56.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM2RmV2haejhIY2ItRWhhbGJsYVFVSnNEX012UFJCc3RSNVJGR2xfbmRPZGdYem9fSFVGdlV4QmhNOHREYjcwWkJtcEFWSm5Ld2FIUDJnRVRKWkFzMVAtcXlfX0FRa3ZZNEVhbW16QzdTeGxITlZHc2s3bGhOSnZELW5zbGV5dzE1bUZrdDN0bmF0R3hMdGs0dnlFYm1UZVgxckRtVkEzS19XcVhGRzBQVjJqd1gzd01pNEFfeHA3Y3VfOVMyMDFXSVRCTnc5OXduWmhBZ0Vuc9IB3AFBVV95cUxPUEtCWGItS205M3Nad0VYRFAxT2luNnVZTTdQbHF1R3BMdGlKN283eWRZYU1kWVBEdGJVZGY2dDRZX0xXblNWNnd3TjNwQTk1Q2cyMXBxU2c0bWhyQXJxWlluWmNSREY4ZzN2eWEwWC1nbjFQa0tXOUV3VEQxTlRuRVJMczZmaVo4TEhRWXNHNnB5dmpGNmo1R0JxQnVuU0Q2TlBFeFRudU5lMDBaTFlMZDlSMEtvNlMxRXFicXIxelNXZ0U4eVJQYWtSSTZZYzMwRGo5ZE1zVFI4ZHNM?oc=5",
       "title": "Hassan police injured in textile factory protest over unpaid wages",
       "domain": "The Times of India",
@@ -2026,39 +2592,6 @@
         "karnataka"
       ],
       "inTitle": false
-    },
-    {
-      "url": "https://www.thehindu.com/news/national/defence-ministry-signs-contract-with-bel-for-two-shakti-electronic-warfare-systems-for-navy/article71845923.ece",
-      "title": "Defence Ministry signs contract with BEL for two Shakti electronic warfare systems for Navy",
-      "domain": "thehindu.com",
-      "date": "2026-12-22T18:15:00Z",
-      "image": "https://th-i.thgim.com/public/incoming/hbjdtk/article71846560.ece/alternates/LANDSCAPE_1200/20261222825L.jpg",
-      "states": [
-        "telangana"
-      ],
-      "inTitle": false
-    },
-    {
-      "url": "http://www.indiagazette.com/news/279519229/telangana-cm-revanth-reddy-announces-rs-6-crore-incentive-for-state-athletes-winning-olympic-gold",
-      "title": "Telangana CM Revanth Reddy announces Rs 6 crore incentive for state athletes winning Olympic gold",
-      "domain": "indiagazette.com",
-      "date": "2026-12-22T18:15:00Z",
-      "image": "https://chitra-api.kreatio.com/api/v1/wps/26711d8/0d1306a7-331b-42da-a4f7-418c86345ca3/0/ANI-20261222163307-600x315.jpg",
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "http://www.indiagazette.com/news/279519230/telangana-proud-to-host-first-khelo-india-youth-games-cm-revanth-reddy",
-      "title": "Telangana proud to host first Khelo India Youth Games: CM Revanth Reddy",
-      "domain": "indiagazette.com",
-      "date": "2026-12-22T18:15:00Z",
-      "image": "https://chitra-api.kreatio.com/api/v1/wps/d03b788/6473adf2-8e5d-47ee-8b79-b27610e36f16/0/ANI-20261222164000-600x315.jpg",
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUFRHc2EwWFUzSGc0UjVybFVHRXhkSHdmYzFjREtRUWctazVPX21ETXUtUjd2eXFmTkhVV1NHbDFGemtGVXZRWlBSQ1p0STdKbHhVbnRoSTlLdFNNdm53NW1JSzhKT2lub2ZqLUU1d09YV1hCLUo1cGpvMTZiSXcyWFliLUlRaGJRTURmclJPcUN6bkc5WTlnSlU3NmFuQzROck5Ha2pXX09tNlAycGNWblRKMHBYNXVYbGZGZUNtMWozNG9LTkh6dmdTMmpvbTc2ZnJLdFBCYm_SAd4BQVVfeXFMT1c5TWdGZWxtU1hkVjFFWHJwMlE4eVEwMU9wNWJFWW1wcmtFdWxrQ3huMUdOREVZV1JVSEVrUm1QalJielNHdkN5Q0piR092S0tJZndUOHJpLWtaRldNZ1pCOHBKMnJITmE0NHQ0dHhYUzNqT0YyYkN6enU3MHUybzRWbTlXenpQQ0N0c2pabVUySmxJakZlNDFSSmxBQUVVRXZPT2tsMFBrWTdxSVFONmZQamszNERTRDJSaEZWb1I4dm9jV1N3SkNMbkJFckRmd1lxNDU2Ynk1cGhUb3pB?oc=5",
@@ -2083,39 +2616,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KMExQN1NHVUk0cjJBVkU5SUNCWFBNTnd4d1F0NnZHMWdJTUMxV2h4enRmYXl2cmc4OHdZTHpNemtXWEhCdVlyMDR2UzFrSUtRTlEyWmVDVVh3SG5PYUkyZVhnSXJKbTk3TXE4YVRB?oc=5",
-      "title": "BRS demands mini stadiums in every mandal during Telangana Assembly debate",
-      "domain": "Telangana Today",
-      "date": "2026-12-22T17:49:34.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUxOX2F2ZnAtRVRSOVREdzQtT2VUU2U1Yy1IRHktZHE1c1VPb3ZtWTRELUVJNHNmaFBHeVFMSGFvQzB0ZUxjV3pISDVrQ0swNnhsZW9RUmRHR1g4Zm42UXA5NTVhejYxa2x3VzRKc2lyT0dMcXVJMDFfLUMwZ3RIM1VuMXoxMWNIOHJiLW0zWnlZdGQtWFZvbGZyTkV4d1d4VGZtUUNoc3VUWVk?oc=5",
-      "title": "Dr. Reddy's receives US FDA letter after Hyderabad inspection",
-      "domain": "NewsBytes",
-      "date": "2026-12-22T17:49:26.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DSm8yRjhNUkFtRXZ1cGw5RjZJbVNwZlotU09sODBfbXhhUDZYdk9IRXF1RTJPY24xdTJHV3p2SVJqRkZZanFXQWliSUZrUWRBY3U0c2Y0UXRnZHpzVEk5N253T0FCWW5LNHhWZXpRQXE1X1QyOUZaOGZn?oc=5",
-      "title": "Gachibowli stadium gets Rs 1,000 crore Telangana plan",
-      "domain": "Urban Acres",
-      "date": "2026-12-22T17:44:31.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbnlsSC1kaXRHRWYxa2FPY3dicU8xajR1U05CNDFjRE9WUVR5QkhOcm1ESmJHMUxPbGN0S0RRMDEwZ29FOUl1R2I5VGZEMWFGOTdVRVVmekFpNm1neGl3c2pTUENMLS0wYWk2blQyWFVzbzFnVjVxU2tyQ05IcUFQWl9xUVpaV0RESnY1TDhMa0VESFA0aVlRVEowb0VUbnlCenV5YVZRUWwyX0tpTkdwOVRpc2REU3Q4YWgteUVaUVZpTldLZDlTTmJNUEttYkNf0gHWAUFVX3lxTE1sNXFKc1RXU0FyY0x5aHhlWlAxOUtha2ZBUUdYY3haejZCTnF3bzFjN0k5cW93X0lYckZMUElTZjV0S0lERk91dGlZUTFoOEs5Q09YTFNEc2ZGZlBFaGo3UTc3YnlKdW51dkMzcWZrd3QtazJLSXdXY19tUW5RVnZnSmxSbTRGTUpETFlCVTlFTVQwZ1g2UDNMaE9NTmdEYmM5eGMzSTVMSEwzSjZMemxVOTJrcGtVb19LLWhUQkVYcGVENlNDa3NpUzJkZDlMZlNFcmhBSGc?oc=5",
       "title": "'Infra expansion, robust law & order prerequisites for development'",
       "domain": "Business Standard",
@@ -2125,17 +2625,6 @@
         "uttar-pradesh"
       ],
       "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeU9QVXdla2NDUnhqQ3JBYjJhZFNqS2dBcmpOV0d1Q3ItNlltUlJNVlVRa1cxcEJRTFJpZjc5U29ybEI2UTkwdGRwWjBjUFFtSFFUV0dXU2l6T3BITGJLTVpKV2NacUEyQ0MzUGRWaHloMEk3X1RyNExPVXR2bzhBcXBjRFo0SVljbURNVS1XRTMxeTFmbEhjbmJVNUtNMXVSVGxRanFFdmtuRy1uTnpKT19MRE52US14Tk1qVEFrZ0ZjZTRmRENvQy11UFpoNkpCX0tYbjJ6N08zMVhKR2MtN3MtcEtxekHSAewBQVVfeXFMTkhiR1lJdVBDbzA3RnZoZlc1Wllna0xnVUZVWUtiYkpRc25LZThEQUdIaW02SmpUR1dWQUw4SVhGLXdqWG42Y0lXeTlqaXFMdjRLd0RQenlQRjBqcXVXSEJxMGI4SUd3V09NQnU4cHNBcjc0TEVfVkZWRzVoYWw1N2thbEs2bjc5SWRWbVJwdWN4bTFpMzVSWGNNdkkzaEFBd284WDMzZ3U5Rm5yQ1FyWkl5TUt4UmtHYnNMaGJMaTF5c282RURBd1BtRTl5WXh6ZmN6b2NRNE5vYjhyX196Mkl6NTVzTWV1MWNNQzc?oc=5",
-      "title": "Dr Reddy's receives USFDA post-application action letter for Hyderabad biologics facility",
-      "domain": "CNBC TV18",
-      "date": "2026-12-22T17:27:35.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOUxuOVJUeUNWUGQ0cWpISExaY3RkSHU0bmU4Z3pwN2dBeU1DV0p6V1UzbU1JWHZ5Y0J0OVMyT1lnLVY0cFJYYlltcTRiY3ZGeG9hdHF1YmluTnBJX3JndlF4MVRtVGlQQXRqZnlxUUFhMjRJbUZ5eU1BU2NOVTdkNjN0SF9IZFJDUmZZMTl5dV9IRDFSaVpkUzFkYTJhMlMwb1hKaHBkU0dYYzJuV09uWmQwSUNkdEFRWUlnVmRuUUgtUWV0T0psVWs5ZHg4YU5GMWVrTks4b0QtUEZiTl9pYVJBWHBXazcw?oc=5",
@@ -2193,17 +2682,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM05wOVUxdUNzdEdrQnBsRDAzTHdRV2xPcmZlQkhVa2d0ZHhoeTJocUdFR3F1UEpKYjZtN1dKZVhqQ093eFZaa1ZOTVJSNElkVTI1RzdpUWxJNkluakpWSGN6clJ2LV85MS1NQVJ5UHZtSUpybnhtbHhLS0d5Tm9XMUFrNVhBckhOdzhLbm1VVHdXWEdmY0V5OWg4a9IBoAFBVV95cUxQbTVwc0Q0TGpfQ1RuQ3YzVFFKNGlyckdqaWIxTTlndWJtbm9uLXhucG5PdTFQZ29odGNtdjhTaWhGWnBxVl9YNVdQb1hLQ2g5UlJocW43T2FXbnZDeHFyenFFTEJNbXg0Vmpua19lOW9RemVTYWU0b0hzU2VUQk9EbHlzeVBFNXJGUlVHS1oxai0xLTFFWkZzSmpCdk1RbktR?oc=5",
-      "title": "Dr Reddy’s gets USFDA post-application letter for Hyderabad unit",
-      "domain": "The Siasat Daily",
-      "date": "2026-12-22T16:51:33.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVGdxSU5HdjBNdzQwbHRuVXFKcWFvbXpvb1J1MHdmQnFTeXVfZnA3ZFF4SHFjYUpkUUFJcl80c1hLcTF0Sm9RdUdRMFRZMkVUWWRPalR4SWs0THVyQXRPZEFwMzlkSVRtSEJacEpsTzJOekFVeHFITkNkNXNIWVI1cENYaDlHZjVhN3JkZGpDc0Rucmx5MGFvTzdGd0NoNzJodS1aSTJtSmt5N1BEVmlTS2VCN0VNNVBEWVlmcTNRbw?oc=5",
       "title": "Top Management Colleges in Bengaluru Offering the Best Specialisations",
       "domain": "ANI News",
@@ -2237,17 +2715,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUFVPVlktRnFUWFNjaU9XQ2hHbDFfSzl5eVhuSFh4TExtbmNjeWZ1U2xINDlvT2dGNlhCblZjOG1DbXpHZWFtTVZ5QmtXa3YwRlJFdUZfQmNwZ3M0MjA2Q29zWlpvQzNwc1Nyc2dvaDA3WFRidHpKdDg0WHhNX2Q4WHRTUnhOcENBTHJrR3cxb05Jek9qaFdXQW1VZlF5MnA0OGQ0VDE1a1l5dy0tWEJpMnh4NVg1UWxRTFk5MENkRE0yTkFnTGozZ2dUcHpma20tUVpYMzQyUVJhaHZPSnFv0gHkAUFVX3lxTE1yUlZ4NGlNT2pRQkdtcnV3MXhGUDhIc2ppYUdPdUgtc3hmZGs4RXZhRnpvaHl5aUlrVjE0Mk5lTzNhS0xwWG9oZzQwN1hWSjJFeXdyeXZxQWtnSG9pVkhXd2lETGVpVnJ1eDkxRzlGU1ZkNlRCTFBZSkVlWTV6T2RkLV9ZcEttUjgtYno1N1RyX2w1VUQwTXdWX3l0T2NlVnVLR1VULVljYVpaUDZ3Zjl0cFFlbVFEUk5iRlFJaVI3T3NpT2tZNWVVVG5STnlzZkJlVlhTaURCenh4U0JROFdBYnZwXw?oc=5",
-      "title": "Maruti Suzuki car output to dip by 35,000 units in FY27 due to fire at supplier's factory",
-      "domain": "The Hans India",
-      "date": "2026-12-22T16:02:44.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": false
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPLU85SF84NEFxZl9UcVlBNjBFZWZ5N0t6TFhxdXpnUmNaQ3dWUEVSaVBBREZrd0t2VmZxLVowTmRhek5sbzlQbmpvNm1VamhMVFFPeDh3SkQ1MnBTVVg4dG41emVUTzRRTFRyWjRDRFowWlB5b2ZXd05zWDQwalVnaE41Rkx2ZG9jZzNvcTgxUDUya0drMUx0MlllcThXcHFwRTNQNmp2X0p4QldCekdQbEtyV2xlOENMUHRVNTYtUW9kTk5qWjM0emM0em1pN3dzT3p0WkZuSTNNWVhPZ1J0SkFUMmpnRmlJeTJMQVZGa1FBWmVrZGJJN0NpdHA5aHo0V2RtcFIyYzFVTXRs?oc=5",
       "title": "Service Tax: Refund of tax paid under protest on training services to foreign universities allowed as export of service - CESTAT Mumbai",
       "domain": "CAclubindia",
@@ -2270,17 +2737,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMlJMSURDQm9jR3JLSi02MTZJTkhTLWt6NUJ2S2pKQnBMRzZPOU9MVUhVOVVxTlpjLVg1WVpWcmU5NVZXTzBtejFwLXNHUUNZeG9COVdaamdCcWU5ZFlFenpLRVh1MUdhRVFzS1ZKUkUzZ25IbWRBak5ISGNuckExdmxVT3RVQkZpVnFHdUZaSzYyaktzYmhaRlpUdjVremJBclE?oc=5",
-      "title": "AI will soon change jobs, CM Nayab Singh Saini tells Haryana youth",
-      "domain": "The Financial World",
-      "date": "2026-12-22T15:51:59.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWUh1WF93dEVibGV5bDJ3Zzh1cXdWZ2tSSGFXY18tTV9ydjZReEpwM1A1dndNd0hUOUJTdUlRWk91QVQzeUZnazBUWnVLQ1RNWThCQU80LVVHWTFVNzZSLUNUbWVCNFZIMWxCOFJlOHNjcjFkRFJ4VGNVYVV2MEpTSHNjd0I2dkhNdldZQVhxYW1MZnhzTmZGcW9BOW52WWJTR0YwM21kZXpYeEQwS0JLWFRBc3p2NkpPZXo2OUUxUnBGM0o1TDEwMW03Y0taXzB4QWRsdFFOMWVPTVBmbzRTX0hBd3RQUdIB6wFBVV95cUxNeFdRSlVuQnFWOFI3RjJ4OEM4YVdJLVRzV25xRklRYmRmbVhFOWh6Z1ltRktSdTF0aDdLQVMzMmRWVDhpZHF4VXlodWwxbjladVQ5N2NYcXVGZU5HT0ZudlkyRnRyRVJJa2pSRWdHT0Z1ZldHX1NyV3VpaXJSUjhaY09CM3AxTXVSY0puVzdFVDhRWGUyeC1NVjZtS1VjYTlJdWZpa28xb1hwMlJWclMzYlNQVzU0dlJTWUYzSWVNNW4tQmo5M3VBOXpBam5aVWFvRFZmVHdhd3lNMGNjLVJ3dDd4RW80WEpVYkln?oc=5",
       "title": "Bengaluru to host India’s first women’s midlife health conference in January",
       "domain": "The Times of India",
@@ -2288,39 +2744,6 @@
       "image": null,
       "states": [
         "karnataka"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3NyeFJGQVlxcU5iM1V0NC1BRGtLOXVrajZmaTNyT0tRQzRDY3pVZGxsVzh4NWxEUGhneG9hSGVFU2RYQ05rY0FwS2J5Y3N1NDFxdkktY2loTzJfYkxxOEwtMmVkbDAxS1AzUWhET2FIR2RPb2NyMnZrOFZXNVNRY2RHd0NqQ0lXRHBjQg?oc=5",
-      "title": "Three years old Telangana sees positive growth",
-      "domain": "Projects Today",
-      "date": "2026-12-22T15:48:10.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40b2JUd2NFMWxfbXpzd0s4MlFORU5rTEpGZW5wSHNZNEg5SzhNWXd6QkdqU2JNbkJVeG4wLVJLNjIyWC1rcFpYalE1NnNHQms5b2c?oc=5",
-      "title": "Midwest opens rare-earth magnet plant in India. Now comes the price test",
-      "domain": "Digg",
-      "date": "2026-12-22T15:37:41.000Z",
-      "image": null,
-      "states": [
-        "telangana"
-      ],
-      "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONWF0U2lrczZBczlVdTFQd3lMa2t4UC1GMmpWOUpldVhoTzVGWTJSdFhTTm5QUTFHcmR1NGRBUkpLdmJIdUo0VjBvbWJ0R2VNWUh1MlpOX3BheHNNamFUQ0Q5WVJ0N0JfNms4ellSZXJpLXVrcl9nZWctWTgyTDBxYkZB?oc=5",
-      "title": "Telangana CM Promises Better Sports Infra to Match Global Standards",
-      "domain": "Sportscape Magazine",
-      "date": "2026-12-22T15:36:00.000Z",
-      "image": null,
-      "states": [
-        "telangana"
       ],
       "inTitle": true
     },
@@ -2354,17 +2777,6 @@
       "image": null,
       "states": [
         "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaDJkblBOM3VQR2VxbjJnc0YzREEzcG0zY0UxUkdIUFBlSVl3MkZBeS1tWl96N3dCTk1aOEN4Z194RGtMNE5jbTEyM3dtNDVsVWlhdUQ0NW5iYzBJZExCRjd0bGE0alhHV2lQUG1ERUZzYUx3dHhoSmxURE1KLXBYa19henpYanVzb2p2R0FmU0Q5UkI2MURZbVdsY3BfMmw3YVROODBRSTF0Z3hVTjByZ3VfbU16Y0dVWTRCLW1zb21CaVJMVVNNZ0JuNlZkeFhNclBYZW9tQ2lCMGRTU1hHVEI0Nm4tS2FYX0pENmJHM3FFcjhBbjBJRUxBNGhiR1U?oc=5",
-      "title": "Maruti Suzuki sees production impact in FY27 following fire incident at Haryana plant; shares down nearly 2%",
-      "domain": "Upstox",
-      "date": "2026-12-22T14:22:16.000Z",
-      "image": null,
-      "states": [
-        "haryana"
       ],
       "inTitle": true
     },
@@ -2442,17 +2854,6 @@
       "image": null,
       "states": [
         "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB5dDFETjJ4ejM1bWJYVzFvS3ZZSlpVR0ZmLVluNElSYTJObWpJdGFTUVhyTTVIUEdCNFFv?oc=5",
-      "title": "Cubical Financial Services Ltd opens new branch at Gurugram | EquityBulls",
-      "domain": "Howl.link",
-      "date": "2026-12-22T13:31:29.000Z",
-      "image": null,
-      "states": [
-        "haryana"
       ],
       "inTitle": true
     },
@@ -2545,39 +2946,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjZXVExWMFlMTUY3djBzdXpIWnBGaThXUjIzcWc1aHlEdGVrN0haSlNzbzBIT2FZYk14QzBXVHhMWnhnb2dKUHJmNEktRW1jRjV2Q3JWMlBZbkpEQ2p0Q29aV05PVzV4Y1FQcjdqb3BOY3hGdXN1OVA3d0FMZmxRdGxYdHlSV2dZNjVtOXk0dlZldVozZGNpaW8zak5GYWFXYWdPaXJ0QkRDMVVhdjVvd0NzeGNGX3hFU0o4Y3U0MGh0NThkOThGT0FqNnRNVmdadldj0gHYAUFVX3lxTE9kdHdSa0FId2QwcUo4X1NWZGhXRW9CN3NQUnZ4X2hjeEw1RThsTjZLbFo2YW84UEVadVJmazdvWmFUb0JjbTkzNkIzd1ZONHRpYXdiUFpQSFNLSEctY2FsT2VkTFdtOGxJYnJZRXdBRGNXNjBsRWlWREFmZ2M5dlpNY0FfTTNaX280c0tRUVFBTVhfc0VkeGZDYnVlWlp5b1l2NjBtNlhpUVZpQTNTWXBFQWxMWjNacjVfd2V3UjJxYXV5XzlDMjlkMmR2NWtOcGVGbTZCMnBqWQ?oc=5",
-      "title": "Gurugram ED attaches flats and commercial spaces worth Rs 16.20 crore in housing fraud case",
-      "domain": "Lokmat Times",
-      "date": "2026-12-22T12:14:23.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02WjFLbmRVa1lvRnlrTFZ0bl9oT0RkWDN4YTIxUnNYZG1zOTVUR243NTgzYTBYRjA5UXNmYW15T08wQTJGajd1SHRBWS1leHdNRnhmVQ?oc=5",
-      "title": "CM Nayab Singh Saini to Hold Pre-Budget Consultations in Gurugram, Discussions to Range from Education to AI and Startups",
-      "domain": "thepublicworld.com",
-      "date": "2026-12-22T12:11:48.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdlpQYjNyZEtaYVBYZnF5Zkt0Z0k2RTBibXFubzJjRHFkSmhwUUFFTzRJSncxQVMyejlwTW5lUU9mYkZEU3JNb3htWDdscG9QTzFjX3F2dVJIODlaMl9JM0JqQUdEUno4Z0FoR2o3aDRpU2tKUUJIWkpnYjI5YjNqZTBxZ2pmLTBTbUcxdVJYR1dYRUZldW1PVC15TkJTQ2R2Szc0M3pNQkVlWEw0dzNGY2hfaXRjSW5oWnlTM0dHNlBBUTdY?oc=5",
-      "title": "Gurugram ED attaches flats, commercial spaces of builder worth Rs 16.20 crore",
-      "domain": "The Hawk",
-      "date": "2026-12-22T12:09:17.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFRxNGRKcHAwcDV1dXNDNEJjRk1oYnJPRHB4VGdJZzE4VmJINWIybDhXSi13MlhuMV93Y0E0eEdvV1JVXzROYzQ5cU81TmhOc180QlM5YU1FT25HSzl0X3BSempiallqcjRkVWdkR1djNGQ1S2EtdjRRdXNSU1R2NTQ3bHRNNi13UUQ3ekhIYV9Qa3RjUksxMQ?oc=5",
       "title": "WeWork India Plans ₹48 Crore Investment For 2,874 Desks In Bengaluru",
       "domain": "Sahi",
@@ -2618,28 +2986,6 @@
       "image": null,
       "states": [
         "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdzlwTVBGQkpHakMyT1llNFF3WHhZRG5GVnY0elk1bERSU3F6NDFEMFpyN2E2VW13dWpUNlpYTlllT3NtQXJNSHNJYl9tNVozeG9vWktSZ09adVlCek40Nlk4X2NPNE1PZ0p0ZE1VcEJib1QzajZJM3NXejVWdGlnenI5VVlLT1g5djlrVnBaLUVKSndIMWhtRy1OdW5ESGhJYlU5bnR0cTh1d250T1FaREF5cnNHYlhVQ1ZLZlFBeElpS3RPSkIta0syUG40QllDc1dQQ1B5eTlsNHV6Z0lB0gHkAUFVX3lxTE53UzdjNmVtRG9jN3VTSkM0cC1vcWI3ZF9YTlVwOVZoV1h6eFNnakpydXd2VGFMY2FyajlmMDBPRFZGRDg3RHd4c1pXNXJGS2ZLT2o0SWxLRHhGVWFETG1paWhCWTJTUlNyRHZsSWllUmE2S3dZOXFkT1o2TzR2eF9mUHQzTk1BX3A5ZHQzeUlXT3ptUHZrVUpCMnhfeGtrLTB6UEF1RUk3RDBONWZ2Vnh2bHYtVFp1Q2JIeXVQMmJ3LWlqSlVIejNjYVRJZThla1prMzJBU3RtamRKVnRtUjJJcGhleA?oc=5",
-      "title": "Haryana’s affordable housing paradox: No price cap, no EWS quota, plots priced at nearly Rs 1 crore",
-      "domain": "The Statesman",
-      "date": "2026-12-22T11:39:00.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNckY5RXowOEZBa29Bb2RTV0F3dmJzY2hrQnFDUWR5MFhmdUtPZDU4WjF6RG5ST1RyMHYxMlBPZmtRWGo1bDZrU2dWdjIySjVYdUhNODlON25uZDkybWd4M0xwWVctSUNxUFR1aXJLV2Z3SzZHU1lwOVJuMGVUbWxZY0pGY01hTlhzdU4xcFozV1M2TGt2MVJBeWMtd09HQVdxQV83d0hLQ2pyQQ?oc=5",
-      "title": "Gurugram University BPT & MPT (Yearly) Re-appear Time Table 2026 Out - Check Date Sheet Online @ gurugramuniversity.ac.in",
-      "domain": "FreeJobAlert.Com",
-      "date": "2026-12-22T11:38:38.000Z",
-      "image": null,
-      "states": [
-        "haryana"
       ],
       "inTitle": true
     },
@@ -2688,61 +3034,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uXzFwYVI4N0U2SHg1MWpJVXpIQm5ETjl4RW1RcW1TSWd6eno3TlRfazNGQW5uZlV6cVdCbUhjYlFHSXZqRXFDTGVpdmQxZ1gxbWpxck1tVFM3WGVVQVYyTXFWVUxveVc2ZXpTSGhEbGpFUQ?oc=5",
-      "title": "ALIVAA Boutique Opens in DLF Cyber City, Gurugram",
-      "domain": "https://safariindia.com/",
-      "date": "2026-12-22T10:50:01.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbHNBYWVFQnp3M1lYRHJjSDFHb0tfVGhZaV9ESEk0c0RnaVdzcEhMOHZ0TzZPVU1YbndFdGs2emFXNnNhTTlkVGJVRzczeTJkSG5EQ09rRTR0Sm02bWhkV0RuUzdWaHQxNVh0OGczdUJCTVNOTWlBSzhlRnB1d0Q0b0hCTXR2X01Hamh1QW5OZ29NSlRvM3FPeDdVT3QzcS02YWFKWkxDdEFMUEp1cVlCWDBYTUg2d9IBuwFBVV95cUxQa2JiWjJmWFJvVGp4Z3NVN2RIY1U1YnFyZkQtdEZwR0tiRmFKUHQxc3U5YUxSdEJ4Y1ZENVJaQkNTYW1wdEtFcXhEa1VBTk5aWGVxMFFlNmhKUUtwOHVvYkFTNjZic1ZlWWRkd0FDWVQ2SXFicGhpU2M4MW0teUk2VmM2aHp0T1VjZ01NS0NfSFV2M0pHdmsxRUNUN2ZOVW15UlVKTU1nbU1rUG5FaTNCWHg3N0xpUTg4WFBz?oc=5",
-      "title": "Karnataka plans elephant sanctuaries at three locations, wildlife corridor policy",
-      "domain": "ThePrint",
-      "date": "2026-12-22T10:49:12.000Z",
-      "image": null,
-      "states": [
-        "karnataka"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYlhPdkVFTzdiSnhJTmNNOFhlNS1FMzNWVGU4Qk5qVldvd2Q3bUZKTTlGSEp2cWhqNW9KbDQyUzZILWZqTENVbXdlX245M3NtNjc5TkRCTF91Tk1saDRSdV9zalcxUmRzaEw0RE9DZm1EM1gxeEhTN2FBdG1mZUU4bUpwV1VicTY1?oc=5",
-      "title": "Haryana PWD AE Recruitment 2026 Notification Out, Apply Online For 130 Posts Through GATE Score",
-      "domain": "Adda247",
-      "date": "2026-12-22T10:46:36.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeHY3SWxwVENRU0JMcnpvQS1NQy1CMFpQWUpncWxwazVHVlBFRDhuSnlLTTdhUnNwS3kzTk9XWHkwc01TX0NrdU9SdTBheDdyQ3ZGUm1nUmhWbWZqVW5JdnNQRko3eTBqbnhWYzBJNlBQNmFsczJpMlJnUGdxRGFPWUVGSU1KN0NhNjFwMnZkWWFnZFQ5UHVjTUxPUXE2VDBFZEdR?oc=5",
-      "title": "Bengaluru road works face pressure as aggregate prices rise",
-      "domain": "NYOOOZ",
-      "date": "2026-12-22T10:45:27.000Z",
-      "image": null,
-      "states": [
-        "karnataka"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2TU9uWHZlZ25RbDNRNXBEV0g4UkR0VmU1dEFVMVV1bjZVVWsxWHZiS25zOTlGeVRoRm9ndTQ5dUVqVEVKcHJmeGx0Mjd3NDRxTEJNVHQtb0prRmk0U2xEM1MwODNoY2toMDFN?oc=5",
-      "title": "Wonderla Launches Terrea, Nature-Themed Urban Resort in Bengaluru",
-      "domain": "https://safariindia.com/",
-      "date": "2026-12-22T10:44:34.000Z",
-      "image": null,
-      "states": [
-        "karnataka"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWp2b19HUlpmMUpQUzM2enlfQjh1UHJ1MVBBYklvSUIxTU5DbW1sU3Z5c1hBX0c4WEtrQ2U5WnFzeWYzVU41RlYzbk9qbVBEamt1M0MxbkVUd0oxTXlqTTNDV09jdXBaVnJBLU1IUzBhTkFMY01MdTVNckZpMTVzR0R2RXppb1RNeFFiWEdDY0FSZEdUeVZWSXJaSTA?oc=5",
       "title": "HCLTech and AMD set up AI factory hub in Chennai",
       "domain": "NewsBytes",
@@ -2750,17 +3041,6 @@
       "image": null,
       "states": [
         "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORVhVOC1vS2NMUHRHa0EyTUpZRzdpbDlfN1pxTnVoc1pCd2wwa25HdTYzRXgzNnE5SkZ1eGRmRDZrbWlsODF2aDFKck9UcTBVVDFhd3dJTHJQTU54NWNjOXU3TTBZWDZUWTBObF9PenhmZXk2dXlvd2dFdlg0OWFjVUJkUHBwRlpYWHBBbUlVbU41X0g1TnJHN1h3YnZaekpGSk95eDhMTE5OM0ZHQmVDMUhPdE1SQzUxazNnNWJxeW9uMGF2TUlhb0haWG9kSkVmSDJTcy1UdkoyWkZSOXM2aUprMFN6OVlwVGExNUtIR29YUkxFczBPWVA3aDA4QdIBgwJBVV95cUxQcUxRUmZfUXN5X0dpNEtXaW9lSEt1dFJlMkZqY244b1dPcFI3MHRmanItQmgyaVBmWm1lUG9xVGZPa083aWlwcGZoMERnUk1BODR3UVRKMUlSZ2FKWi1QUTFPU0prVHlEUXZZT2diemVQT1p2MzZYZExKY1lXbFNQT1pQWlExc050R0dGS0tKa2hMSGh2LVRyYVlJS3g3a05kODhNZjlobUpyeXZNcnVzZDJJU0Y2V0k3UlQyakdRMGlCWTBjU0xxdG5yeG5FbTVQbG9RV1lHRkdtRU5oVXZiS1NDdUUxTFF5NWFja051NmJxZW50aUdaXzRQY1IzTmRRNUh3?oc=5",
-      "title": "Gurugram building fire: Police book builder, Haryana government forms four-member panel to probe'lapses'",
-      "domain": "ET Realty",
-      "date": "2026-12-22T10:33:08.000Z",
-      "image": null,
-      "states": [
-        "haryana"
       ],
       "inTitle": true
     },
@@ -2776,17 +3056,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sOEhUcDB5cnFrWjNidi1WQmE0bjl4aXg0RXBEWWxya00wakl4aFRSMHc0SXpUakZCRnR5YTJiY1lyUEJnX3J2RTQ3Z2VDS3M5aVlhMktsQTJVMkQtSmFYU253b0tkRlo3eVAw?oc=5",
-      "title": "ED Attaches ₹16.20 Crore Assets in Gurugram Housing Society Fraud Case",
-      "domain": "The 420.in",
-      "date": "2026-12-22T10:18:09.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVkRIcUZsc3UwNERVRHZBRGd2WDBxYlpGVlRiNHdTNzB4Z0FHZ2VudlBQNi0xb0xkRjYzTWhveFlyLVV3TGNFQjEwdmJ2eUlvNklGUWJ4RWdjeExmYlBVck1lUXdYV0VkcXAzVW5Wa1dUVFEtMGRoSWNTQ2JKMmphN1dTRkYtYlJJN29fMW1tVXE0VEZqNmhzaWVmUEZIQkp5VnNhamNmR2tISzR6NVY1MGItUE5GS0s3UDYySmxsY9IBxgFBVV95cUxQRjBUNVlhTGxwazU5cmpiODdVdEhKTUZ6Y2JYN1hfN1QwdmJaVzdxTWdDZ2F4cmlabDZ1N1BUR1ZZOWQ5M2JqVFBZTEZSWEdXcmlqWmRKNFRGNjVzRkNvTjJwNy00LUVEeHd5MElobHU3aW1lamZXY0FKaGhTWXBWTUlPcm9UUEhKYURtMHpicGh6OWxqWHc0UFI0QllSQWRJWWh4dTQ4Xzh0eGk0UlI1X0puYzlSV0tkQmlIbFBQY0JjN3MwV2c?oc=5",
       "title": "HCLTech, AMD launch AI infrastructure testing hub in Chennai",
       "domain": "The Hindu",
@@ -2794,17 +3063,6 @@
       "image": null,
       "states": [
         "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzV5Y0FZOVVrYlU4WUc1bnIzYk5WaFZMd053WVpCVXZ1ZjRJclNlN3phLW1KZTFZVjJfXzlaN2FvMWIzSXVGOEg1bHJuOGF1S2xuYmtCbmxCZ2xxcHozMzJpUURJODE4ZHZzRm13LS1wS3gzMkpYbnZtU3JoalRER0hQRFRCcF81MkxJQUFLX1Fha2UtR3RVOEIzOXIyZzVzTUQtUnRqaTM2cTYxMV9GcW02ZnN2M2NWY1JkTUpBazZ5U29tM1JWTnVXZkhxWldhMHhKV0p2WC1JU0pD0gHiAUFVX3lxTE9xZGFWMzB3Y3ZXeUpfR09tckRSNWFEUGRjV0VySWQ0alVBdEo0N0E4aGo3d0pmYkRGbDhxQWVvckdtUk9CSEdoeUVBN2h2LXpKVDRBWXZNZjM5azBpOFBuZk8tbGdEcUpsbFpuM2Ftc1lmVkFyVWZYemZlMGZPTDZZb0Q2ZDhkM3otWFdGM0NmZFhxbWpGTlNiZEkwQkF4d29WSkxGSERaMkplQkdmUG9rWnViaF8tOWd0XzJ1SVh3NzRwNjZMazNsN3VCUXJEbHk5bVIzOS1NOTU2cGJzNjRVSFE?oc=5",
-      "title": "Tenneco Clean Air India inaugurates advanced welding lab in Haryana ITI",
-      "domain": "ET Auto",
-      "date": "2026-12-22T10:09:00.000Z",
-      "image": null,
-      "states": [
-        "haryana"
       ],
       "inTitle": true
     },
@@ -2820,39 +3078,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVEtMN05CMFVuWFNiQ0Nvanl6bVdRYjJHYVQ2WXdaMkVoQzREVlBGaFR1VzZCNmRnaG41R3dqWVFOQmdOWk9QR2tjenIxdjBEdDNNamNERFNCTTRVYVk5QXBRaDJ2V29Hd0MzbkM2ZnFUSVNtanlLM1I1WG1mcGdSaUg1dEM0TldZb1owNFRpeGx5X1ZTQXEyMEpoaW41YWlnUFZTOHpfUmlqcThUMEdDQVJCcEpjVTlWRDIzX0lKaUpYOGk4SzVwTGtJdXpTdUNkUnRvRE9iNEFXOG5OSHowczJn0gHnAUFVX3lxTE9vS19BNElSWGRPV24yQy1uNlJQbFE3MXhLbXJ1dFNxZERadDhMR2lWeTdpTjBmc2luQUZoY1N0aXZMdTVpSHRoSzI0cFBBSnFFSDRrOWFUSW52X1NOMWpCMTRWMEZSUmdTQ3d2QmVBU3hfU3VyZjQxdmU2Tm1adW5YTm5jWXpNM01XYldXQXpFdGpfd2NvZXQ1NFpFUTNuVm5TVmY0WmkxaDh5UEpvTEhmTVg3T1BrQUZ4UFZIT3liRTdrY3pNXzRNZGhNc0xmVmkyWTlWUUtsLXdmbU9USWlKZ0RDSkdBdw?oc=5",
-      "title": "Karnataka CM DK Shivakumar appeals to Tamil Nadu to back Mekedatu reservoir project",
-      "domain": "The Economic Times",
-      "date": "2026-12-22T09:37:02.000Z",
-      "image": null,
-      "states": [
-        "karnataka"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYnB4eU4wMjZVSDhuaERCTHpNdkd2OU5LdGpMR05xTTVGQlF2dDJzdFN6WkNWZHhQWERpOFJpNUFfcWdFWW1nRHg3akNtTTh3TEV4QlJvY2x3MzRMNXhFOWNXdGJTWm1NWWtkZVBtOGxjYlBBZmZUQzlEaGkyS29PWDNxNlJHbm9UaXhXU3U5cU9vQU5FTmxINjR1QVh6RGFiLVEyc1llaFVrd0hHM0hfWWdvcDJ1Z1RwRnZEOE4tR0gtT2liUU1vOEV6eXRfd9IB0wFBVV95cUxPYWlyWmN1U29WcUw0SnAxRGpnbVZDZlFka3RHa1B5VG9ndXVUNXkxd2VfZnNlS00yX2ZjXzRtSFp6b2loXzVxTFMyOHlpY0Y3TnAxa1ZTcTJiNk9QVG9QUlBVa3poMXZpT3RXSkVBV293c1hmREZSZDA5blJPbnRUa21rRWROOHZYQk1kTF9TZzR6RXdCQ0hJcGJjczhCYlhoVkF4NkVoYXJIZzhhS1ZjQmY4MGNPVE1xMmN1eXh6WENsRGt6ZE1WcnBiVzc3dGxpVW5v?oc=5",
-      "title": "Gurugram High-Rises Pay Billions In Taxes, Millions In Maintenance, Get ZERO In Safety",
-      "domain": "Times Now",
-      "date": "2026-12-22T09:36:54.000Z",
-      "image": null,
-      "states": [
-        "haryana"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IY0stZjhMS0NJcW1TNklISTBEbVBkWTBDRHFpOFJyZkU1ajBXZXlFclgzUUl6cm85eFRNV1J1V3BZQkJJYVhRWC1qMERqRnZHQ3pCTXdkb3VEWnFZVjFCWFBUUFJ1c19BaGFuSkJUY09ZQU16?oc=5",
-      "title": "Akasa Air Starts Jaipur Flights from Mumbai and Bengaluru",
-      "domain": "https://safariindia.com/",
-      "date": "2026-12-22T09:33:11.000Z",
-      "image": null,
-      "states": [
-        "karnataka"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVjYyU3VMUXlVYW8tRFB3RUhydF8wNnpSYjBZcWhsOFRKc3NvR3FDd1c1a3V5QmR2dEhxdGNheWFWYm5xcG5RLU5oUVlvRTJUX1NLdmQ0Vk9sWkdqamZvZXBpTG1vbzJQTVMxN0lvbm55Z2N2eUtpbUlKbFo2REVqQlZoNXJoMXI0eGhXbkFlaWRVWFZNRzVLd1N3M3l1dURtMVR2WnJqZFF6WjFyWmU0eVJGOE8tZw?oc=5",
       "title": "Modi Praises UP Health Infra, Medical Colleges Rise to 94",
       "domain": "The Chenab Times",
@@ -2862,17 +3087,6 @@
         "uttar-pradesh"
       ],
       "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQLXhlWGZCQ0Zhd3NpNTFFS3U2Z2pCS1laazdLeVVSaTRVT203SGNGVDBmbkp4SkJ4RGQwUC1YbUJsQkI4bVpaRENQVnJzbTBxNnhLN01iTDFacFhMY2Q5Q1VaNTF5M3RjWXVuWlNGdXJLLTlicHRkZ1cxdzJFcndCSjBJeXpONGFTd3QyRkxyX0ZlQzZCSEE3TkdkWWpBLVR4VFp6UWJ1djlsMlBfblJNdUVHT0U5c09wcEpTQUNIR0xMWkp5c1pkOWN4eEM4QVkzaEpCZlZtOGw2U0JJaFZVOENuSk05SXJQbFlIVFRkOA?oc=5",
-      "title": "'Prestigious company name alone isn't enough': Bengaluru woman explains why she quit KPMG within 30 days",
-      "domain": "Business Today",
-      "date": "2026-12-22T09:23:19.000Z",
-      "image": null,
-      "states": [
-        "karnataka"
-      ],
-      "inTitle": true
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQanc1LWJEQzlNWEQ1djNSSHc1MUdsTW1TZW5PbW1iQW9qYnZObGZWZXpyM0ZDLTljVGlJY0hsOFRlWC00LXVBXzJ5NzFNUGhlUm1WbF9GMEZaZXhyX3A2YXpfSHFLNjZMS2NTMjdwdXpOS2xvbUplVi1WSWNyVWZuaE5lUmZqZVdsMl9QRjhIbWFuTTU1UXVuY29jZlNqZWFVOWJqLWQyaTZmUQ?oc=5",
@@ -2908,13 +3122,13 @@
       "inTitle": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUTFfem50Z2dDcHBQR3l0QlE5U2hFMmwwakNjQUNBMUFPNzcwUXdKNWY1RmZ2NkhlZEpWaXd0aHFyOWo0OE9vZHlENzNIelNLazZrMV9rN05sRzAwcVlQQmZiZWVKV01sXy0wS1pGY21IOURJX2VRVDlaUTlnblNpYTlGTnJNNUJUalZlSHh1X0N1LVVaakdQTmRjeHIwNjhVTHM4U0lyLXpCejhtUzdBNmJtaTZobmcxT2N2SjJSdlhvdmhzaDhNSnJnQUJKUjl00gHWAUFVX3lxTE14TDZVUjRINWl3eWpVRFFrNnJJWVMwd004QnZIbGYzQkluZW55OFZsNVVmMnRDNXdiUEtNX2QtaWRSZnNGNFJuZE5nMmlJRm5zaVRtZUEwTmJBUFVkbDBhQjFhUERsZDZmdGc4LUdTVXdHU2Fuc2Q3Njl3d1FrZDgxNjdpVmNfcFcycWw4Q0hGa3Z0a3VmU0gtM0NKY3JxTVVMUnlzMzc0ZkdXUDVnUENCNWE2a1NIeXB5bEhXMENoVDQ0eFFwdUVuV053SEo1dkZYQ29TOGc?oc=5",
-      "title": "Gurugram Fire Tragedy: ILD Builder, Son On The Run; Police Initiate Lookout Circular",
-      "domain": "Republic World",
-      "date": "2026-12-22T09:16:59.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRVo0ZzNKV0NRZExreVcwOHNUQUJyR3NVM3NPbjl1d2dRN0RmRXB6SzNGSEtxdmRXcDFLandJbnNUWEVHVThOaURZaWxISzY0Z1ZwQWNSRkZvY01PeGNTTVljQ1NHR2ZKeUJkLU5EbEtYMGhfaUY0c1pZZDRHZ0l0RmlwVGRVVGJYdHJv?oc=5",
+      "title": "SIT formed to probe Surat factory fire that killed nine workers",
+      "domain": "tennews.in",
+      "date": "2026-12-22T08:27:10.000Z",
       "image": null,
       "states": [
-        "haryana"
+        "gujarat"
       ],
       "inTitle": true
     },
@@ -2952,6 +3166,17 @@
       "inTitle": true
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUlY5M1gxVU9jYTZ4c25rNlAyQ1hjY1hqMDdWWW84MVd4Z0ZEc3dqZUxIUGFKRm5Yd01NcGpiWHVuRWJ1eWp5VXhlMnA1a3FrdmJfOTBHVnIwRjFBbzhFVkNOWkRPQ283LXRmZmI5ajNpa2FZNmhyWnlDdldvN240SnZyaEU5aWhxZUY4QVVReldHbWlXR3MwS294UTl6cEpCWS1McHQxejJfMWFlMmZKeTF3?oc=5",
+      "title": "Indian ethanol producer puts Gujarat plant expansion on hold",
+      "domain": "Quantum Commodity Intelligence",
+      "date": "2026-12-22T08:00:00.000Z",
+      "image": null,
+      "states": [
+        "gujarat"
+      ],
+      "inTitle": true
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpZURrMjd5WUFXdF9wMjRXdFFHbHVmdWRiQlBxYmVROW8wLXhwNmlyc0UxdXlWNTF1Tzh6Rk0yWWZ0ZlhPMnc4NEZBblpvSW4tR2RlUGxHZlh6TjVUdklxdktqT05wM3JERWtNR21JWkhuc2hUaGg1RDhUM0tRcVE?oc=5",
       "title": "Tamil Nadu targets 5,000 MW wind repowering; energy storage schemes expected within a month",
       "domain": "Manufacturing Today India",
@@ -2978,6 +3203,17 @@
       "title": "Chief Minister Shri Bhupendra Patel Launches Viksit Gujarat Semiconductor Policy 2.0",
       "domain": "CMO Gujarat",
       "date": "2026-12-22T07:09:47.000Z",
+      "image": null,
+      "states": [
+        "gujarat"
+      ],
+      "inTitle": true
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMGpDdHFaSEFtOGlKdkFRS3dvSXZ1TC1vRFUtMGUxOXF6UUFCRVBQR1l0WkFPR1JNU2NyZHJKbmtaaXgwaElHRFN0SXh3bnFWMGRpTTNiSUlhSzgtUnFmdzFzUlhKNEFleUI4WHdRek0xV2p5YnZRcmt6Y2tYNkZjczhBbzctN0xDZE9MbV90ci1XdktOMmc0VFhPLUQtLTNvV1prSi1Lc0lLd3lpamRDQmV4YktvMGlwZ3pjY2lzMVA?oc=5",
+      "title": "Gujarat Govt Unveils Semiconductor Policy 2.0 To Build End-To-End Chip Manufacturing Ecosystem",
+      "domain": "Mena FN",
+      "date": "2026-12-22T07:09:01.000Z",
       "image": null,
       "states": [
         "gujarat"
@@ -4284,17 +4520,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOR3dNbXQyT0FfUTc2akpSOWVweVRGMGhLV20zOVVIMnFpME1hUnE2T204MWI3d2tUN2EzU2JQV1ZSVkVuc0NJdEJjZnhsOXFTQUNKOGdOZ0hzM0RSaERxNnBUX2M0UnJ0MExzQzh6c1c3ejFSUk1lSWlfYWxmVjNqdjB4XzJRTFF4Tmx6TTEtb2l5VlZhNnJvX2FlWWlSVFEtdHBmelBMYWh0bnZYYVZrSFlLMDBrNFNYQkw0TkFZQllFcE5tR3VlVVpuUVR5OXRhMldZOXM5Vm1MdnA3dXhzTFpBYkF1WXBIdzBj0gHwAUFVX3lxTE80M3d2Z0xiX3A2MFRiTW9Lenhmc0tYS3d3WjkxaFJud2w0TmRZX2kxbnR3Y05weWxQMUhqUkY3UTJWWG9ud3F4NnNxQTlWcDlGeEFyX0ZCTDVrVVRHWWtHVFpXUXZlSFhLNllLS3ZOQ3E5UGotcDdzOVhpa0QxRWN2MzlndDlHS1lyRUFBdzhIMlVtRVZSNGVybk1BQl9ZajdQVXZ5SW9fXzlxTDdKQkJ6SWcyRzRSZjdJY29uQ3dFZWM5UlJlTUJwZ29wMkRIbjBJLUpSLW84c3RVODYyUWRlamhIWGxJSWhseGNacEpKaA?oc=5",
-      "title": "Quantum leap: AP to unveil indigenous chip, announce foundry in Amaravati today",
-      "domain": "The Times of India",
-      "date": "2026-12-20T17:46:00.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR0JqS1ctNHVpSjhKRUJ6bVFHMHM5U1pmYjI4Ym9ZWFctS2xTcUp1V0xaX0tiWFJPd2xBbTdrNE5DNXpmQjlMNVJScWlZSVBlMjZJSEo0MFZCdTJ5cHRiLTZ4MmdWR2pSaF9XdzlrOGdzTzljaXIxbEplbUg3YUVobDB2aDZCbkVJWDhoTFlOTG5GeF9VLXo1aWo5c0ZwTHQ1NHdsNkxxb3pFelhzRUpLQVcxeDg1aW9QSVNTVkoxZUhnVTFfaE9oQUxVVHlCcGtxRU9FStIB2wFBVV95cUxPNnMxcFoyMXZ1LVJudzFack9jNjRHbVFCdnJucTQ3UlV0LXVCWVRCelVZR1BxTGh6TTBJUDAtWUZwUEd5WU9WcTRZZUxjQk5BTHAtRWRJenVFOFdmUjhxQXpETENkWm9lRXBtZHpoTW5OMmNYaW14NFBoWHZFUVllSlJvMzhaMHVDczBkTlV4VEQzaHNoNGJDRmNCMXltdzE4cVp5ZmNoeDltZ2VzbE91bDVZRXZPQjY4dGtPNjBhRXFuQl91dEd3WGVRRzZQaVMtcEoyVHN4RVIxM2M?oc=5",
       "title": "Efforts initiated to strengthen air cargo infrastructure in Coimbatore",
       "domain": "The Hindu",
@@ -4391,17 +4616,6 @@
       "image": null,
       "states": [
         "uttar-pradesh"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMmJtV2xZcU5LWWRPWWo4ZDNUVmZRLUpZXzgwRFVodjBfRzhIWHFtQVdEUVZBTlhXdFdHaXFJajlsYjZhajd5dS0wUW5LdGFMYk5ncTVwT1c1ekJHbFJJVmoyWWNFTDUya3I2RjE5ZUtrZnlsOURhOE1tdHRDZHpPVENSUTJiNjdIS2FXS1pKYUxYOERHcXF3SzJyOVJRblpnMUs3N2F6MTZxZGpQck9yd1V4bGhDaHc5Tmx2ZTN3TEhoUFBHXzFUNnBIWXdJLWhMT2dYQzk1V05qekpaSlHSAeMBQVVfeXFMUDdNdTFkaE4xN0hRWWozeXpvX3RMY2lMRWtUc0xQd3ZNTVh2VnZzX1FSdVE0SnFDZFVQYTJTa0pDM1VzRURkcWhqSEtMdzYtdE1naVdWN3VYMUdYVTBNTm0zWW5XZGxkS0RXdDU4Wi1UdEJrRWNNQTYwck02S1dxTTZFelpzR1BsNlQwd05wZ2dfWGdjT0FjeERtNkU4dmlUZ2UxUzJ0RDVDREhjaDBESnA2R3Y4Tmh6MVVzNWI2RjJacGNlRHg2c0hQNWNCOTBMQUJwal9TWTRiMHpLTm11ZVpESG8?oc=5",
-      "title": "Andhra Pradesh to unveil India's indigenous quantum chip, announce first exports to US and Europe",
-      "domain": "Moneycontrol.com",
-      "date": "2026-12-20T12:05:43.000Z",
-      "image": null,
-      "states": [
-        "andhra-pradesh"
       ],
       "inTitle": true
     },
@@ -4575,39 +4789,6 @@
       "title": "Gujarat govt unveils GCC 2.0, Fintech policies; targets Rs 20,000-crore investment, 50,000 jobs",
       "domain": "EdexLive",
       "date": "2026-12-20T05:45:00.000Z",
-      "image": null,
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTVpLbExpa1RCdXVJWDF2SWlpSzljTGlIVUFFcUt0QjhjamJkNDNGR1Z5TWZPTUpPYkdxWFZkeVZ5YTdVNHhQaFJVWTNhVC1XcVpPWmpBdnB3c3FIVWxPQXotRkZ3YlFKNjRlWjhhVllmYjl4ZFlPbVlUUnAwV3Rqb0dfazhneHdCSUxRV1lKTDlOYjFYY0JEYVFONWJLXzFlOTU0ckNYOG5SWFhCUjBURHk2NER3M3pu?oc=5",
-      "title": "Video | Sure Fire News | 9 Killed, 11 Injured In Massive Fire At Furniture Factory In Gujarat",
-      "domain": "NDTV",
-      "date": "2026-12-20T05:21:10.000Z",
-      "image": null,
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM3hIbG9pVlVjUDVZUTUzaHNIb0lCcnZRS1Z2eGY3eEl3bUpTeXlmTUVCUzRPYXZSbEFHa2lIRjJhTGh0Tk1ibUctYTdkWkVndlFQd3pRQkxVWlJQd2h4R0c5Q3l0NTB0ZlFqeTlZMDgxcGlRRldvYVhxZk1kU3RjQVZ3M3RiWEFtMTh4WVBQNmFDY3IyQVpXRTZNbnJ6VmJqV0xQb2VxOEM1RWFXU0U2TzJQZHFvWngzNXRqanpSUjRiWTTSAcsBQVVfeXFMTXlfZWlJWnF2WTJkLUhvbEdlQ2J2NHBnUDFFd05CMUJ1TTlmNk12NUFTMkhZU0ZiSFhJMjA5RVdNTEdGRTZqQUtSMXM5NlBRTFNmdnV4VGN0OWRidDRZUEJLSFBZYVA4Q0RFYWNaUXlPNEVJS0NPYkRvRURPSDlZUDFHWDRrZGRiV2FpblNfbjhBb1dYaFFHNEFxM3gyWEx3N1kzUzVUNmpXUUhmOW9LMWF5M1VmV2p5YnRCTVJhZXYyWFJBLXlHc0tjb0k?oc=5",
-      "title": "9 Killed, 11 Injured In Massive Fire At Furniture Factory In Gujarat",
-      "domain": "NDTV",
-      "date": "2026-12-20T04:49:00.000Z",
-      "image": null,
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekV2cFM4XzBPWEFEZ1VReDd1clRvRkRXR2dHWlR6Wm9hQ3gyYkJDNzdyM3ZMb2xlbzVXSXczRE9FNzBnM3VYTGFfQjFGRElnZENWTHZ3UXl0SElpMXh4ZTNmS3pmRE9BZll6aGFYLUdLZUY1WFRfaTFJem9YNGc1ODhqUG54WEI0OUg1V1RwWWtaMDdBemNwV05HVDA0Q2pHcWN0R2pTaXpMRDROWlHSAbMBQVVfeXFMUFMxa3pJdS1uUlRYanZ3YVVoYWZCMFhvTnlNSm9RNjVVMmJfWjZzTDhIZ0gwT1ZnVHI0aldCQXFjTHFacEs3LV9Ib2lCT0NJb09KZ2xZTEJ6RlhsQ2hSdXVwajNVZHBIay15RklxN3lQb25xb1l3N0FlQmZpTEhndlJpeGJTbzNVbFZiOFRPTUJIMzdtTmZTc0ZlbmR1VlNVN3N1aldiS1FJWUZkdjNVTTVDUjg?oc=5",
-      "title": "Nine workers killed as fire engulfs furniture factory in Surat",
-      "domain": "Mathrubhumi English",
-      "date": "2026-12-20T04:38:57.000Z",
       "image": null,
       "states": [
         "gujarat"
@@ -4791,17 +4972,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxYnRLUkVmM2h3c2xibFlWVlItZG9ZYjdmRkZsZ3ExVjZENzNZSF9FVFM3b295NURaaE5mU0ZYcUJIZ0U2TE9LTzM5ckRXWG02TGoyQ19CbE1aeEtmZHVYQ04xRWZ2TWFLTnRyOGVLQjFzZw?oc=5",
-      "title": "Gujarat ATS Uncovers Alleged Terror Conspiracy Targeting Religious Places, Railway Infrastructure",
-      "domain": "The Logical Indian",
-      "date": "2026-12-19T12:58:23.000Z",
-      "image": null,
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQQ05wY3NqbVM3M3JnWkJwYTg4VF9rbVZieVFCNWhRQktHYWJtVWRKd2VwajlkaTI4akhIc255Q0ZTRGo0TmU2RHAzR1dDTnZXX1ZZY1Rad3ZxaGltaXZVMllIYU1iUUprQndLNkI4R1JZZ2RNSEFya2Q1bHYxNlV6WnByMXo3blhkNTJuNkNIUWMtUkluSWhGeHZfTjlhWEZEZ0NzTUtLbDdDaThZeTg2VnczdnBKWnpodEpRbjB3dU9HbjVlaTdZZ2FvNjdQeXhpZEh0WnBDbG14c2wwanZXYmdFZEZDZVBYNmpxZDJ3M1pNWDA3NmZ1TzZ3RlNBSHlpZTF2bjBYTWJROWNyOVlPQ0ZrbVZQclV6bG1HSXc1c0FqT0FmbVJYTDBUam5MamNmcFZXeFZGOXNPa2duTmdFTFlQczBlbWkzZXQxYnBtaWVKWjhFUE1fenQyYS1Edl9zN0dNV01DcVRLUFNIQUliOG5aWjFyRzdNa043dHEyTlVCZklaejFwM3BUaUhsUdIBkwNBVV95cUxOR0VqZWZFbWdYbFh3MG15bTUteVFFenpYbFBXQV8xS0ZsdEJvQ180QWh3QjNMQnR1UU13OFFVVWhLeVBwZ2lXMkFMTEg4Rl81R0VjeTA5T3JFQ1Zna0k0V1NzRjdiQlBtaXhtMDlNRTd0dWVzZXFab0gxOE0yQkI4U2V2VkxwbEd1YV9GUXhmM2VYVU9lcmI2em40MDVsZjdaTTFsOW5kbU1WcWhDVGsybFRGRDZuMlAzNVU3MGxoeGZDb3NSMEdqdGJhUXJ5OHprSzRQazJOVGkxUm1VQTVha0tNM1EyQUlGUEtDSzlZVDllemdpaEt4YnRLdjBWQm9tcFhSTjhSSl9Ec3ZVVXhycFo3Z1ZyQU83ZEtwS3JxTThybWY2clJNaDRPSThSYkVaQWVTU1R1eWtzXzI0XzNfeGFZUHhXQ2FwSWMxbFZoc0U5WFhjdWxEUFFDY29xOV94U3lJTjN3VDc3aERDUTI4MDFqTk81Q3VTeG5iWjF2T0JpeDVWU1kwOTBkQVZoQzBMWnhv?oc=5",
       "title": "A Rs 30 lakh salary may sound lucrative, but is it enough to live comfortably in Mumbai, Bengaluru or Del",
       "domain": "The Times of India",
@@ -4901,17 +5071,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTnFIX0l1RVpHbFVhTENJSVZSa0lfY1N6WmVNVlJmWERDWGp2S2VyRmxVbE96Um9tZFdWN0cxMDBRRFhKeWtyRFlSV2ZoOVlaQS1iX2dzemFQMzVmSWx5d1hUQ1ZORjN1Q1hWSlhZS2V5aS1GQWhVOUxWREl4UkFuLVE4cmlnREl6ckNhWFNuY2J6V1JPZmZibHc2SXV4OGI2eTNlZC1KeFF2T3NlNHc5R2lwWkh6LTMwNHo0TFVTZnhmVnpQcFV1aHRKc3UtY3RiZTllMUU0Tk4tTEc2S1ZVT3RvcmFGdjVJ?oc=5",
-      "title": "Maharashtra CM Projects Rs 11.52 Lakh Crore Investments, 3.64 Lakh Potential Jobs Across 169 Vidarbha Projects",
-      "domain": "KNN India",
-      "date": "2026-12-19T10:50:26.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ2xNTGdhWmRnWDVTQ09oZTZHUUR2blViaW1JTFY3ZzVuYkZnSG5BaGw1bXRyUUxCalVMUjk4Y1lfcDhKUUZrc2RrQzUtcFZ2OC1fLXA0bFBCVndTdEd4c1NLdzdEYW05MmlMRGJGSU82OVBhb1c4T25Ya3U4X2ZKcERRdVBMOUJZc3ZQRGY5VTN6SE9KOGN4eXdtQdIBoAFBVV95cUxNN3hoYWJTdWhmNHRYSDFjNEZRV1dwQlFabWZCWXZNNkJWdzQ1eWtGN1JYUlZON1RPVEtuT21yVGxNT1Q2Y011cUpaM0dKRGJZRDRHNTNYUy1SdWtaSF93Y240MzA5eDdCbXFEa0JRT1NWTjR4OXJWSUZUWjRuSlNjQ1dxQ2Y1SVNfMEthR3RCOFlHU3RXQ3FIM3I0aUdlc1h2?oc=5",
       "title": "MA Siddique To Replace Sai Kumar As Tamil Nadu Chief Secretary: Who Is The 1995-Batch IAS Officer?",
       "domain": "Dynamite News",
@@ -4934,39 +5093,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdm1iWTdxd0ctWTl2RFhzQVlPZnZIMms0Q3g0ZEhlN25reW5kQnhEbDFZNWFpaEI0TUsycU0za0dxaGk4NW9CdnhmeFV2MTVnMFJkcTJDRmhjcGp3YnpBZFg4b1laR2ItYk9IQ0JhdDR1TUFIdm1MNkFROEpDZW1ETEJNOEtXbnJPUnFZU2hBa2JTT0VyZGdoZkhYY0RweWY1eENGSEtpUjlIYlNCU1cyRG5aa0lwVDFZZkctcg?oc=5",
-      "title": "Airport Development Fees Are Capital Receipts; Runways Qualify as Plant & Machinery: ITAT Mumbai",
-      "domain": "TaxGuru",
-      "date": "2026-12-19T10:11:37.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBDZktrSjRabHA2UU1CS1dZcXpQRjVheDM0QXZPWF9YUkVJQ3ZxekZ0eHZBb1BMWlFBeWJ3?oc=5",
-      "title": "Gujarat FDI hits $49.9 billion since 2019; US, Singapore lead",
-      "domain": "Howl.link",
-      "date": "2026-12-19T09:42:11.000Z",
-      "image": null,
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmN3MUZVLVR1UXZ2X0JTbDVUQXU0LXJwd1EtSTNURi1oQURyem1YbXZuVmw3dnRIZlBWRUgydDBnaXZsWlRLMVFQVlhCREg5XzEyaXg3TXMtSGxicTl6VXlNSzRzZWsxTmpzX0o0YnlCM2ZiNU5kYWE3aEZ0SVFxbFpleXVUZnFUb3dGVGo4WXpyYzlFUFJISkZNUV92ZWo1OFhmQ2tvR2YzOHhzZ3ZJU0xVMVcwTVlrWkhXOA?oc=5",
-      "title": "Assigned Keyman Insurance Policy Maturity Proceeds Taxable After 2013 Amendment: ITAT Mumbai",
-      "domain": "TaxGuru",
-      "date": "2026-12-19T09:39:05.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSmt6WFJUN29ONEJ3V0toV1VXX0dWWS1STGhpQ3VNMUpqemFsUUgydE9rOE9CbS1MbUQ2OXFtc0tCNllaUTRJcVNiSnRPM1NMT3dCSE5DRjRVVGFTUFRnd29DSnBGZUZ6bnAtMFBTUEpQVVBRc2hzN3d1eFlNYnE0N090RmlJbHQtaGFQTHZRVk9LQU9EQVNyRTBlWXBZSG5qTVUtYlhZcWQ2bVpTaTFtTjZkRmxWeldLV055MERtN1BEQXEtMm40VnpNbWJfTkw4VnVfdXB30gHbAUFVX3lxTE1LYmw0dW5tUlA4czZjVm1qUWo0OFkzdkpmUS1vYmFYc3lZWXhOdHVveTRDUi1FNkh0T2xBeG1DcDd3QWtXWndZc250ZDdTdk5pUVZmbDZGUmdIaTM1czVacFE5VlVlZjE5VzNBa2Y4aEk1U3UyVU5qZGRyWnZpcHQ0NzZpNFF6bXdxYlgtaDg3MUxCUWZab0hNZ29MOC1UTXU1WUZJR2Y2OHZUQVJ2UnloVEhCWHlWNk9iNkZEQ1VydEdEeGFjRUJsUkxUVUZQZkpZLWd2dTVTMk90bw?oc=5",
       "title": "Birla Estates enters Central Noida; Keystone Realtors to raise ₹405 crore",
       "domain": "ET Realty",
@@ -4978,32 +5104,10 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmtUbnJ4ODBGVXBNelQ3UjdFanUtX0FxZGF1OXpRRFQ1VDhreFQwdEdueGRiRHpiSzBHSnRGb1A4TUtJb2ZzTjRtVTAySlBLREwzMHFQdmNoLWpGZkZMR0hPY2pKU0hfYnQ3ekJ4cmdKdDFzOUtDM3U5RHFQZnRKTVZLYUxJZHpEazU0Z3IzcWhkQ3liQjJ1cXZn0gGfAUFVX3lxTFBBbnA5MjdZVUFmcnpyYnFwOHBYVkU3dy1uRWZoRi0zcDNqdC1jTjBLQVV3TzczdzJiaGNUMHpvRHdvTDVwU2V2R0ROOWRfMUxWUUtfOURrWUswam5BU09BYmlSNU1ZVzhvYTl4V0lsM041T0RUclZWckV6b2lNa1pIcFlKRWIxcUlKQ201bTFqck9sdTFoeFJITXNIdkNSNA?oc=5",
-      "title": "Pune mayor orders closure of Yerawada hot-mix plant | Tap to know more | Inshorts",
-      "domain": "Inshorts",
-      "date": "2026-12-19T09:22:39.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVNiM1djcUhRODItV281NF9vbFJrMnVKRXJ6cHFCMk1JMTN2MnhPTDVpU09RRlNSd3QwWktGZlhTbl9pLThfS2t5R2FoZGJTbGUtdUZJNHNMalJmcF9taWkzU2pOMmxIVE1MM01DaUVwZVVLQVVYX25uYzFyYW9OdzFJMVZPMDRQaDZOVGNFSGtzanpTVDVRNkExVFRleXVSTHA4aGZRODhnNFNWVlhsS9IBtwFBVV95cUxPZU1DUk1ybTBUaVlxMjZvS01YSW02TUZuaXlaWXhsUzFIcWxoZHNPSUxMajhsRDVOLUpMSTFGczJPdjZHUUw3aGI5QjVnVFM3WFVoaWZkTHdXeDFNSUdXN3JiVkltbTdEUi1kbEpBVk1WakFXVWpuVnVIVUliRzUzYlY0cjloQU5YMExBZVo3VmhOb2dHTnhMUklDclZiRk82VExIbTN2MDZwZ2JNSFJ2a2p4UGY1WFU?oc=5",
       "title": "Tamil Nadu had the laws, inspectors and warnings. A new government report reveals how 18 migrant workers died anyway",
       "domain": "The Indian Express",
       "date": "2026-12-19T08:46:50.000Z",
-      "image": null,
-      "states": [
-        "tamil-nadu"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaWdvSjkwMk5jaXBHU0RDaXN6VW1SV19wYkgxRHdua2lPY19SRWw2SGNtNFlRUjAxTWFSbkpPMl96SE1CVW1TMlM2Y29aNWY4NTZJOWtRQzdhd21SQ0ZWUnFCMGFuajUzUUpfcVlhY1l0YzZKUXVycEt2T2ppeUFldHVaUHIzSFE3c3BUb0FzZFRzcG9mX2tWVHI2Skczc2ZFWF82MlpMV25TbmdJYzFMY2xYUGwzVG5GRmtRRUMyVzRKeldfRDBzR0ppd1LSAdIBQVVfeXFMT3BhYnh0UkF6WlY4VjBFZjJVM1FsLWNVMkJuRWgwckM0N2tJeXdqOVJjOElxdldWZmZpdFM4UU4yNzdUN3kyc1p6Ry1Oc01ZZUJIQjhZVTZSTWNHaXh5M2FIenE0ekdlUWtVV0Q1ZVprd0VFQlluTElHdzlLaU1acG43bDdLQnBHX2txbm1hWGFYS3o5bkJoRHdXM0duSTlBZEdrSTB3WFJsSnR1M1JNVFdIUkFHN0ZOR2p5SmZrTUwzQmY0bHhzekNNS3RlWC1WZDNn?oc=5",
-      "title": "BPCL gets Tamil Nadu notices proposing ₹3,306 crore VAT penalty",
-      "domain": "ET EnergyWorld",
-      "date": "2026-12-19T08:40:17.000Z",
       "image": null,
       "states": [
         "tamil-nadu"
@@ -5033,94 +5137,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX1ZMTkNKZGNnc0t4NXVvSUlDenBVa2Z6S055Z1FjWlpwYlk3QXhHaFdlYXkyOE9vanQ5R1hDS3h4dXZTbkROb3VfUlhzaGFrdkhuSmNkWkZTNGlZR1ppQW92dm1FN2RONlFFajVuUXU5bi1RMENEd2t0Zk9JV1BmVjJxQXIxTEN6azBTNVp0cERCUDgzblBYZWdCYVRqVXBsOFR5cWFxSkpYUTc5aGNUdmpVYnU4OVlEeG1VZ2hjY3JmQkwzTHc?oc=5",
-      "title": "Gujarat ATS Uncovers Alarming Details in Suspects’ Chats; Temple and Railway Infrastructure Mentioned",
-      "domain": "Connect Gujarat -",
-      "date": "2026-12-19T07:26:42.000Z",
-      "image": null,
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPX0E1c0pqTW9pTE5nR0FJelo3b3d3bmFhSXRWSWd2UVNEME81aHhWRThMQ0YyNWxmeFMxcy1XdmdieUV3SWlWS200NUg5VjY0N3IxcVV6Tml0RDRUUlJwQi1NLWlTYnRORTV0T3FxY2xwVXdaZ2FEYjd5ZWxEXzQwUkpremdHUW5uaUNjLW1Wd0ZsVU1LWXlVVW01VDhEUDliS1ljRE9sS2NyVU5yNHR4WFg4MmVlczFDbWp2bGVCc1MzS245RFkzbDh2ZWgzdmVKUThfeWtObGVpU2NpUmRVZjBJUlZ0RDVDaHpVelZqQnVWMldZQ2VZSGE5R2gtS2laU3NpVVA5dw?oc=5",
-      "title": "Devendra Fadnavis invites global Hindu entrepreneurs to invest in Maharashtra, targets USD 1 trillion economy by 2030",
-      "domain": "Mid-Day",
-      "date": "2026-12-19T06:51:00.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVjUzOGlxWDdRYmRXZXM5WFFuVlJDRXJ3TUd0QXY1cXNjTmJnWlJvNXZ3RFRtMmNBSGtpd21UYjNzSkVHbENhYnZJUF9HdmRwTEJSX3VWRGJQaWtmd3dIQi1waDM0MHo4TUtTa1ppUEoxVE9BbUpBNFFMeFBmRVVKSVFoV19xZTFjY2JVMVFZclZ5d0VNaVpxVGNLYWVSTGV6d3JuRHA0Z0VTOXhOS184QUtra1p5TE5vRnhkWmREWFFReFk2SmxiZTNuUDhSTXk0NjVJMzROUkNnMzVKc3E3QmxiT1hfSVFiQXVsT0JRX0RoRktaYVdB0gH8AUFVX3lxTE5oSTkwVnJtWjExWDdaYW5xNXo0VzdEMWdCZ2lHWjc0ZFdzcGY3Rm5ZUFVORk9DNG1nLWdtUU9mbEZjTkZMRlo3cHlLZmtTd09DWXBGaWdiQnRTcFg1dEp2Vmp6ZkpHVk5vd24xMnhlNTVadlBsS0pIVHpUUjJTdllldUt1a25lVEQxcU5YT0RmcGtfeXU5Z1c1clE0blhLcXFIREhGVDFOQmxZd3pnMlZGVjM2b3gxMjRYTXNiOTJqTUNGeElqdElQNU5LcVBmLWNaVUl0d3lTUnJISDBVV2JiTFZvaHl6a2dBY0x1TVBzSnZGRVMtbDhZNzhWMQ?oc=5",
-      "title": "Fadnavis invites global Hindu entrepreneurs to invest in Maharashtra; calls for ethical AI use",
-      "domain": "ET Government",
-      "date": "2026-12-19T06:33:54.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5MWHl3MWNNZjFPR2FNWjJMYVY1RVB1UVAybkF4SlpsRi11bzZDSDBaRkQzdjVrNmQtTlR3?oc=5",
-      "title": "Neral–Shirur Highway: ₹13,800-Crore Route to Decongest the Mumbai–Pune Expressway - INFRA TALKS",
-      "domain": "Howl.link",
-      "date": "2026-12-19T06:29:58.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWGNGeDh3b1RJRFVfd3VlQm5fcTdUZm82ZHhJRkt3WU5QX2pCMkhXTDkzcEY2WUpiRlRueUxhbkFSM1ppZVNvWUhrOUQ3RGZTdFpCV1hKTXhpcUhrRTVuVzN1cnU2Z0VBZ1Q1MmlIdnU5bXBYMzBzTGk4c3BpWXpLNUxFSEt1Sm50X1cyTkFtWFYzWi1FZDVRUHpxUEhZQdIBngFBVV95cUxNWGNGeDh3b1RJRFVfd3VlQm5fcTdUZm82ZHhJRkt3WU5QX2pCMkhXTDkzcEY2WUpiRlRueUxhbkFSM1ppZVNvWUhrOUQ3RGZTdFpCV1hKTXhpcUhrRTVuVzN1cnU2Z0VBZ1Q1MmlIdnU5bXBYMzBzTGk4c3BpWXpLNUxFSEt1Sm50X1cyTkFtWFYzWi1FZDVRUHpxUEhZQQ?oc=5",
-      "title": "JSW Severfield Structures Operationalises Gujarat Plant Phase I, Begins Phase II",
-      "domain": "SMEStreet",
-      "date": "2026-12-19T05:09:06.000Z",
-      "image": null,
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzdVNUJrUWNSdFFBVldKaTNoTEVKZGt5RmZQSVFkSGdBaGIzNTY0ajZSZldObDU1NmtXSlpPSnVndVJzeFlLREVEbEs1emVCUnh3THNrWWJlNEpJUVhhUWdXMnhGcjVUVkxONlVVY1ctS24zcnQzN2k4eUNNZU1yR1NPY3IwWVRXTDFQVDVVa0Nrd3dkZU9JNmFPT2UtMGlzQkVKUDI5Ry1OajJBTzBYMlA3ZU03QQ?oc=5",
-      "title": "OBSC Perfection to Invest ₹50 Crore in Maharashtra Manufacturing Facility",
-      "domain": "Machine Maker",
-      "date": "2026-12-19T04:59:06.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0tSMm5aVktFMkJ2cmdTcFBoaUhJWlAwbzR3YXpVaE1nY3lHQ0J6Z3NERmpkZTBCbzhuMk1IVTFJalFSYjMtdnVSZExnN0xJRlVOWkY1X2hPc2J1RkRZa21Ta0xHTGdxb3drRTlDZncya1FSdl9ZNkgxZVNwdVVjZlN2dnN1ZGdWbjBUNkdtQTJuMExYSHowM3NBbm4tbnk0MkQ5cFYzbWY0eG1adUc00gGvAUFVX3lxTE5DS1IyblpWS0UyQnZyZ1NwUGhpSElaUDBvNHdhelVoTWdjeUdDQnpnc0RGamRlMEJvOG4yTUhVMUlqUVJiMy12dVJkTGc3TElGVU5aRjVfaE9zYnVGRFlrbVNrTEdMZ3Fvd2tFOUNmdzJrUVJ2X1k2SDFlU3B1VWNmU3Z2c3VkZ1ZuMFQ2R21BMm4wTFhIejAzc0Fubi1ueTQyRDlwVjNtZjR4bVp1RzQ?oc=5",
-      "title": "Mahindra Scorpio Lifestyler Spied Near Pune Plant - Massive Road Presence",
-      "domain": "RushLane",
-      "date": "2026-12-19T03:56:20.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTUNNb2preFBYZmxTWGZfMXhjd01aQnNKWGlERy1OV2tHRE1LZE5EYnMwel9IX2RGY3gwb2FqWEFRN2ZRaTM2V1F0cjBJQkZEbU1rMkJxdlI2Z2xyTjE1ZTdhdkJrU1AxdEY4QUdiZVh3aXM1VDJoZzZ6Um81Zmt6WDlDd0lOZnl4Zk10aFFBU21UZzN2U19TcTk5SkpsZ2tTZEZ5ZDlZQTdsNFpSOHJUaFpPbHoyLWdLU2ZkddIBwwFBVV95cUxPRnI4N1Q1UkFFS2hpb0JyYmpmdVFBSVgxSC1iRjVUM1lpMmpDczVnSnhjWnlPUzM4aThnQVdVUDR0bkJiUmNmQXREZ2JzUEpyNXR2T19JdUM5VnNxWE9QNXlKU0FmX0pva2tNREo1eWZNcGNzVlZvejBCX1hUUm1XQ2wwcnJCVFZRUURxVTNyWWh0YkdxWE1zY1JQUzAyVHhNWXBOeC0zdWxZS2FqbTJfU040ai1jcFpYQTBOTHhpTGRLNXM?oc=5",
-      "title": "Government rolls out fintech policies for Gujarat, targets Rs 20,000-crore investment, 50,000 jobs",
-      "domain": "The Indian Express",
-      "date": "2026-12-19T03:47:53.000Z",
-      "image": null,
-      "states": [
-        "gujarat"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdkJBUEd0MV9oSzZfOHZBVXRiUG80dFNmN21kOGhmTkdremV1MEtwUlVzS2FXQ29XZmkyMy1FWi1nZHE2V0MwVXhlQ0VoMkVwelhKZWNHbDJ1OFlhVTRRYlBEOVpLZzJSeVdGSnEzY3o1V0pjbktyaVJpdlZfbjR4dlNKeWlGdlZmMl83cms1VkpDd3lpSWtuei1nZDhmaXFvWFV3N3BCVkZiNk9FTHZiT3VfMmxqbTRwak16em1nNXhjdw?oc=5",
       "title": "The Metro Effect: Will Lucknow and Kanpur See a New Property Growth Cycle?",
       "domain": "Realty Plus Magazine",
@@ -5130,28 +5146,6 @@
         "uttar-pradesh"
       ],
       "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSkoyT3B4Q19nQ18yNXBBbEpEVWxfXzRXU3NWa3N0azNiZkEtSG1xUlotcG13NzFJQzQ3RXlUbE5uem90azlhbTd0OUJvcGFHRTNoTDE0WTdseWtsajBzV3hmbmoxaW9SaFYyVE1Qek9aZ3Zoak4zdzhhU3RpWUxldlpwS09nTXRaUnc?oc=5",
-      "title": "Honda ADV160 Adventure Scooter Showcased in Pune",
-      "domain": "Machine Maker",
-      "date": "2026-12-19T00:53:21.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkZFUEVGNjFIZzV2eERaOTlyV2pGSXhRRkpsMmcycTlIQnNjaVVNUkptY1NDemJUeVFPR2s5NndINUFkRFM4dUhRSTExN285UlZOVnpKUkJ6elR1TGpLTVA0Z1NUTmc1ZGZPT25ZWDNGcWdhUnhEanhrV0RnU2wxNGVLakFxOHExb1Vn?oc=5",
-      "title": "Budget, ballots & beyond: 5 forces that will shape 2027",
-      "domain": "PressReader",
-      "date": "2026-12-18T23:02:11.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": false
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWUJhWDNDckE2SHFvUFpPa21Mby1WTEQxb1hKMHdsQm1hYTNjUE5FLVFhUVhNZ3RKVy0tMnlFZVNIYXlndl9OVjZTRG9pcS1mUHppQVJyRUJDTjZmX2NKOGZKWjA2dXdhVTg3LUQzVXdRVWhSRUJnWjIweV83eUw5Zk5nRmpVMEw2T1BGUWVoenBMamdKZGJINFBkQ19vb1FVa3ZET3ZCbnhfSjRjZ25kZzZMTGR0cThPSVhiRm9GWHE0MUhGRkpEU0dyZ9IB0AFBVV95cUxQZTJnYU9VZVVrcGZOdlVMNHhMUm80Qmh5TlVUUU1aQXZUVzVoLTFZSTJESjRhQjNxd1hNbzRuRkM0Q1ZiRUw2ZWoyeWlUSnRHTXFzTTlDWm9IR3hCU1RjWmR2YVlMcGtKQ0l0TDZScU1sWVJDZThVNHpXSmVPaWR1YVM0UjJ1anpBOUVPZVA1STlNMEZMaHkwLXFEaF90Y2ZMM08yTHl4NWNUNFJVS2Q1WEtlSlZucEFFS2ZERGN4M3UtSm14RFV6RTJUczd2SXFI?oc=5",
@@ -5198,17 +5192,6 @@
       "inTitle": true
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNLXhIOU9SZ0NqS3ZpRXFWaE9XQ1psRXNoU2YzN2I0ckJSSUM2ckNaeXVDeUd1NTFzdmpzWFd6UWtmd1ByQ1NQWF9RTkZueE5HUTdTaEtLLXBrdDZSYWpjeUlSYXR1VGVVSzFWWkpUbmFKZzA5VGxtRlpBZlg2dW1iYjJhN0hRYzQybWxLSFJsSGlrX0lTNVFnUmRCaGpYS0haa0t6SWtIMzQ0T0JUWm1lNG84d1hwb2dzVk50SjV0ZXpXNkltMWY0Uk5WMTlIdGEzeTZjYmt2VFp6RkM0MUhUMDBDOTFBTDBpdVZkVGJIQ3R1b0JwQ3lSbDV3T3hwbzI0a19sZXItQnI?oc=5",
-      "title": "Maharashtra legislature winter session prorogued; Budget session to begin in Mumbai on March 1",
-      "domain": "Mid-Day",
-      "date": "2026-12-18T17:17:00.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaDAxYTBtVDhNLS1aNmk2TFNLdVdvYnFib0p0ZC1YWVpRTm1sS01TemFHWU12bGRDeFNGM0RBZHNHOVFkOG52WnFET1FNQ191RnMwQ0ZWdU12NXI5dlliUHFOSlRGMy1FbkRrNGh2YW5fdktWb2JsOUNFWlUyR09jdDNlU3JwdlJHN05Fa0tsRnA2YktoYVhIRW5oV3VNZEtIVkN3LXg4N1lSSWowcTdTZjRvMGJobGpSbjlWNVVvb1c0ODUxcy1YUmE3QTBSaElWcWZHU250V1JHVXQzdTBQei13R1V1TDJBSmfSAe8BQVVfeXFMTUpnZnYweUxfdUxCLVpFT3BnVE5ybksxLThYVndUNkdnVDBnemFtWmEyRmlKU21KaVh5dEtVZHcxdTZtbW1pWTZrdzA3SHBaTlRUNEg0aWJqNEcybEttVmVaOGhWRnhXdUJkcy1QMjFzZ2VPNGRiNUZEN25QMGk5MnJkZHZnRlBXNVVYb2E3LWNOVGNhUGNrVXJ4SXdwM1Fsa2dyMmVzSEwzakxjQ0sxY00xU01ESzViWU5VSTJsTUdZblFqaW0wZnBMSVFVd1RVRk1QazhWMk13SVQ1aFFMbnRqUnBkY2hqam85SDZkVGs?oc=5",
       "title": "UP bets on AI, industry-linked education and skilled workforce to power trillion-dollar economy",
       "domain": "The Statesman",
@@ -5229,28 +5212,6 @@
         "uttar-pradesh"
       ],
       "inTitle": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaXBuQzF0UW5ENVpVOXV3N3lRSWtEd1djVW9VX2YxZjRMcWtJZDlkX09pbGdzM3J6dnM0cmJvOFg1TEtac2ZTMWFaWXBIMUNyeU83dlhoeENzbU1UOFZSQkZialMzLS01M2NhMlpxUlM1RTh1WXZ0cF9xSktscFhvWUs1SDM1RFc0SW1MRWtjZHdGNWgxSmZWbHhNdFNNTjJ4MS1CWGpwQ0w5R1U1QW5Nd1J30gG3AUFVX3lxTE1iZUQ0VWZRbTcwR0djWlVhb1hTU2VyWGNXcjVYcEZyQjlOTmVKaGtHTlhRdHJ6OW93ZWtnbVczR2NuVXdfNU9zWDBtRjR1bFZaWlVXeWN2cFR4Zmx6T0Z3WlJHNkdVUWVsUE1XWFlfSzNCUWZHNXBLNURCM1JOOWc0cEJwMng0a3I4TlBYYjRLRjc2SmM5ZmtKUEk5Ni1wSWs0Nkl4dlVqT3FMSHFJUndaRXUzLXR6RQ?oc=5",
-      "title": "Maharashtra legislature”s winter session concludes; Budget sitting from March 1",
-      "domain": "ThePrint",
-      "date": "2026-12-18T13:45:04.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNnBwVExDT1d5ZWIwdmVZWEZDMWQxZ1VmbDFudXMxWmZnS2g5ZjNFOTZlQXZkeFM4NWF3WXVSaTNlS3JMbG9YX3BCQ3cyMDFMTE1YS2pWcmJyUmFPa2pvQ25rbXpfSktTMkpTOXowUkh1d1BvVXJHMG0wVHlDOXVtQU1JNmFLXzY4VkxSZDRaOUEwNFR1U0RrXzA3UDd1dw?oc=5",
-      "title": "10 ways Amazon is supporting communities in Maharashtra",
-      "domain": "About Amazon India",
-      "date": "2026-12-18T10:12:04.000Z",
-      "image": null,
-      "states": [
-        "maharashtra"
-      ],
-      "inTitle": true
     }
   ]
 }
